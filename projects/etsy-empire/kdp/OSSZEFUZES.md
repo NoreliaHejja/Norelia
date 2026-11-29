@@ -20,6 +20,7 @@ Szabály: a hosszú könyv „közbenső” napjain (amikor nem készül kész k
 | 6 | következő 3–4 új Etsy-termék tematikus csomagja | Etsy | – | – |
 
 ## KDP-kapu (Nóra, 2026-11-14) – minden összefűzött könyvre is
+- **Kifestő (Nóra, 2026-11-29):** minden kép a JOBB (páratlan) oldalon, üres hátoldallal; páros oldalszámmal zár (`jobb_oldalra`, `paros_vege` a `scripts/kdp_books.py`-ban).
 - Trim (8.5x11) a KDP-ben pontosan ugyanaz; borító = 2×8,5 + 0,25 + oldal×0,002252 × 11,25 in (`kdp_cover.py`), pdfinfo-val ellenőrizve.
 - Belív: a lap szélétől 0,25 in-en belül nincs tinta (fehér háttér, keret és kép is a margón belül); kontaktlapon + pixel-ellenőrzéssel.
 - Feltöltési lap: `KDP_FELTOLTES.pdf` nagy betűvel: `python3 scripts/kdp_lap.py kdp/<slug>/KDP_FELTOLTES.md`.

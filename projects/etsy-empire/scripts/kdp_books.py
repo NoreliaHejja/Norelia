@@ -53,6 +53,19 @@ def render(src: Path, dest: Path):
     return n
 
 
+def jobb_oldalra(pages):
+    """Kifestő-szabály (Nóra, 2026-11-29): minden kép a JOBB (páratlan) oldalra kerül, a hátoldala üres.
+    Ha a következő oldal páros (bal) lenne, előbb egy üres oldalt szúr be."""
+    if len(pages) % 2 == 1:
+        pages.append("<div class='page'></div>")
+
+
+def paros_vege(pages):
+    """A könyv páros oldalszámmal zárjon (a KDP úgyis kiegészíti)."""
+    if len(pages) % 2 == 1:
+        pages.append("<div class='page'></div>")
+
+
 def foot(t="AureliaVenn"):
     return f"<div class='foot'>{t}</div>"
 
@@ -143,9 +156,12 @@ def coloring():
                  "Try your colors on this page first.</p><div style='display:grid;grid-template-columns:repeat(4,1fr);gap:.2in;margin-top:.3in'>"
                  + "".join("<div class='box' style='height:1.2in'></div>" for _ in range(12)) + "</div></div>")
     for p in imgs[:24]:
+        jobb_oldalra(pages)
         pages.append(f"<div class='page'><div class='img'><img src='../../linework/{p.name}'></div>{foot()}</div>")
         pages.append("<div class='page'></div>")
+    jobb_oldalra(pages)
     pages.append("<div class='page center'><h1>Great job!</h1><p class='sub'>You finished your Christmas coloring book.</p><div class='box' style='width:5in'>Signed by Santa's helper: <div class='line'></div></div></div>")
+    paros_vege(pages)
     out = KDP / slug / "tmp" / "interior.html"; html(pages, out)
     return slug, render(out, KDP / slug / "interior.pdf")
 

@@ -15,7 +15,7 @@ kdp.amazon.com → Create → **Paperback** (~15 perc)
 | AI-generated content | **Yes** – Images: AI-generated; Text: AI-assisted |
 | ISBN | Free KDP ISBN |
 | Print options | **Black & white interior, white paper**, Trim **8.5 x 11 in**, **No bleed**, Glossy cover |
-| Manuscript | `interior.pdf` (52 oldal) |
+| Manuscript | `interior.pdf` (54 oldal, minden kép a jobb oldalon) |
 | Cover | Upload a cover you already have → `cover.pdf` |
 | Price | **6.99 USD** (Amazon.com); többi piac: automatikus |
 | Expanded distribution | Off |

@@ -13,7 +13,7 @@ kdp.amazon.com → Create → **Paperback**. Sprache: **Deutsch**; Hauptmarktpla
 | Keywords (7) | malbuch weihnachten kinder; malbuch ab 2 jahre; ausmalbuch kleinkinder; nikolaus geschenk kinder; weihnachtsgeschenk kleinkind; malbuch weihnachten ab 3; adventskalender füllung |
 | AI-generated content | Yes – Images: AI-generated; Text: AI-assisted |
 | Print | Black & white, white paper, 8.5 x 11 in, No bleed, Glossy |
-| Manuscript | interior.pdf (52 oldal) |
+| Manuscript | interior.pdf (54 oldal, minden kép a jobb oldalon) |
 | Cover | cover.pdf |
 | Price | **6,99 €** (Amazon.de, inkl. MwSt.); többi piac: automatikus |
 

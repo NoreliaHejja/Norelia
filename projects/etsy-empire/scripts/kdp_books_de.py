@@ -10,7 +10,7 @@ Német naptár: hétfővel kezdődő hét, német hónapnevek. Szövegek: termé
 import json, sys, datetime, calendar
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from kdp_books import KDP, html, render, maze_svg, wordsearch, dots_svg, lineart, foot  # noqa: E402
+from kdp_books import KDP, html, render, jobb_oldalra, paros_vege, maze_svg, wordsearch, dots_svg, lineart, foot  # noqa: E402
 
 MONATE = ["", "Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
@@ -33,9 +33,12 @@ def malbuch():
                  "Probiere deine Farben zuerst hier aus.</p><div style='display:grid;grid-template-columns:repeat(4,1fr);gap:.2in;margin-top:.3in'>"
                  + "".join("<div class='box' style='height:1.2in'></div>" for _ in range(12)) + "</div></div>")
     for p in imgs[:24]:
+        jobb_oldalra(pages)
         pages.append(f"<div class='page'><div class='img'><img src='../../linework/{p.name}'></div>{foot()}</div>")
         pages.append("<div class='page'></div>")
+    jobb_oldalra(pages)
     pages.append("<div class='page center'><h1>Super gemacht!</h1><p class='sub'>Du hast dein ganzes Weihnachts-Malbuch ausgemalt.</p><div class='box' style='width:5in'>Unterschrift vom Weihnachtswichtel: <div class='line'></div></div></div>")
+    paros_vege(pages)
     out = KDP / slug / "tmp" / "interior.html"; html(pages, out)
     return slug, render(out, KDP / slug / "interior.pdf")
 
