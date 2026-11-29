@@ -18,6 +18,12 @@ Termék nyelve: US English. Riport Nórának: magyarul, tömören.
 | Emily reel (9:16 felirat) | `scripts/reel_overlay.sh`; videókönyvtár: `marketing_szovegek/emily_videok.json` |
 | posztcsomag | `social_poster.py` |
 
+## RITMUS (Nóra, 2026-11-29) – felülírja a lenti listing-darabszámokat
+- **Napi 3 új listing**, csak keresett témában: következő szezon (jan.: New Year/téli/hóember-kit · febr.: Valentin · húsvét: nyuszi), + napi 1 horgolás. Egyedi, kevéssé keresett printable nincs. Ok: 98 listing nov.-ben ≈ 22 € díj, kevés hozam (`ceg/naplo.md` 11-29).
+- **Napi 5 Alura-optimalizálás** a legtöbbet megtekintett listingeken (top 50), Nóra jóváhagyta.
+- **Árak:** bestseller kitek 5,99 €, csomag 9,99 € (Christmas Kindness Mega Bundle #4628243037). Cél: decemberben pozitív Etsy-egyenleg.
+- **Ribblr** (horgolásminták 2. csatornája, Nóra tölti fel): csomag `bolt/ribblr/`.
+
 ## ÉLETTEL TELI KÉPEK + VIDEÓ (Nóra, 2026-11-29) – felülírja a 2026-11-22-es „csak a termék, tiszta háttér” borítószabályt
 - „Most minden termék egysíkú lett.” → Minden új és minden fogyó/hirdetett termékhez: **2 életképes AI-fotó** (Higgsfield nano_banana_2, a termék saját képe image_references-ként: gyerekek/család/osztály használja a kinyomtatott lapokat, meleg, szezonális hangulat) **+ 1 rövid videó** (seedance_2_5, omni_reference, start_image = a legjobb életkép, 6 s, 720p, hang nélkül, 1:1; ≈ 42 kredit). A Higgsfield-kreditek erre valók.
 - Elhelyezés: az 1. kép marad (bestseller és futó borító-teszt miatt), az életképek a 2–3. helyre, a videó az Etsy listing-videóba (`POST /shops/{shop}/listings/{id}/videos`).
