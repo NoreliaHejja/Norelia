@@ -11,8 +11,8 @@
  "tagline_de": "Flache Teile in festen Maschen (Kopf, Körper, Arme, Beine), zusammengenäht, mit weißen Details. Ca. 1,5 Stunden.",
  "level_en": "2/6 – Easy",
  "level_de": "2/6 – Leicht",
- "size_en": "approx. 9 cm wide × 11 cm tall (3.5 × 4.3 in) with worsted yarn",
- "size_de": "ca. 9 cm breit × 11 cm hoch mit mittelstarkem Garn",
+ "size_en": "approx. 9–10 cm wide × 9–10 cm tall (3.5–4 in) with worsted yarn",
+ "size_de": "ca. 9–10 cm breit × 9–10 cm hoch mit mittelstarkem Garn",
  "hook": "4 mm (US G/6)",
  "gauge_en": "Not critical. Keep stitches firm.",
  "gauge_de": "Nicht entscheidend. Fest häkeln.",
@@ -157,8 +157,8 @@
    "text_de": "Die Beine an Reihe 6 des Körpers nähen: eines am linken, eines am rechten Rand."
   },
   {
-   "text_en": "With white yarn, embroider two eyes and a smile on round 2 of the head, two buttons on rows 2 and 4 of the body, and a zigzag line across the end of each arm and leg.",
-   "text_de": "Mit weißem Garn zwei Augen und ein Lächeln auf Runde 2 des Kopfes sticken, zwei Knöpfe auf Reihe 2 und 4 des Körpers und eine Zickzacklinie am Ende jedes Arms und Beins."
+   "text_en": "With white yarn, embroider two eyes on round 2 of the head (upper half, 3 sts apart) and a smile on round 2 (lower half), two buttons on rows 2 and 4 of the body, and a zigzag line across the end of each arm and leg.",
+   "text_de": "Mit weißem Garn zwei Augen auf Runde 2 des Kopfes (obere Hälfte, 3 M Abstand) und ein Lächeln auf Runde 2 (untere Hälfte) sticken, zwei Knöpfe auf Reihe 2 und 4 des Körpers und eine Zickzacklinie am Ende jedes Arms und Beins."
   },
   {
    "text_en": "Hanging loop: ch 12 at the top of round 3 of the head and sl st back into the same st. Happy hooking!",
@@ -176,9 +176,9 @@
      "de": "≈ 9 cm"
     },
     "h": {
-     "hu": "≈ 11 cm",
-     "en": "≈ 11 cm (4.3 in)",
-     "de": "≈ 11 cm"
+     "hu": "≈ 9–10 cm",
+     "en": "≈ 9–10 cm (3.5–4 in)",
+     "de": "≈ 9–10 cm"
     }
    },
    "cap_hu": "Kész forma",
