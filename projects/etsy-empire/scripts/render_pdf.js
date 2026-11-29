@@ -65,7 +65,7 @@ async function main() {
     });
     const overflow = report.filter(r => r.over > 1);
 
-    await page.pdf({ path: out, width: '8.5in', height: '11in', printBackground: true });
+    await page.pdf({ path: out, width: process.env.PDF_W || '8.5in', height: process.env.PDF_H || '11in', printBackground: true });
 
     console.log(`\n=== ${path.basename(src)} ===  pages: ${report.length}`);
     if (overflow.length) {
