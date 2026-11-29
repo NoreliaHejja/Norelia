@@ -241,14 +241,16 @@ def shape(kind, lang, **k):
               + f'<circle cx="210" cy="44" r="18" fill="#e8eef5" stroke="{S}" stroke-width="2"/>'
               + dim(104, 266, 316, 266, k["w"]) + dim(340, 55, 340, 244, k["h"], 26))
     elif kind == "gingerbread":
+        # v2 (2026-11-29): kerek fej, álló ovális test, kerek végű ovál karok/lábak (a test mögé varrva)
         C = "#c68a52"
-        b += (f'<circle cx="210" cy="70" r="34" fill="{C}" stroke="{S}" stroke-width="2"/>'
-              f'<rect x="178" y="104" width="64" height="70" rx="10" fill="{C}" stroke="{S}" stroke-width="2"/>'
-              f'<rect x="128" y="110" width="52" height="24" rx="12" fill="{C}" stroke="{S}" stroke-width="2"/><rect x="240" y="110" width="52" height="24" rx="12" fill="{C}" stroke="{S}" stroke-width="2"/>'
-              f'<rect x="180" y="172" width="24" height="60" rx="12" fill="{C}" stroke="{S}" stroke-width="2"/><rect x="216" y="172" width="24" height="60" rx="12" fill="{C}" stroke="{S}" stroke-width="2"/>'
-              f'<circle cx="198" cy="64" r="4" fill="#fff"/><circle cx="222" cy="64" r="4" fill="#fff"/><path d="M198,80 Q210,90 222,80" stroke="#fff" stroke-width="3" fill="none"/>'
-              f'<circle cx="210" cy="124" r="4" fill="#fff"/><circle cx="210" cy="144" r="4" fill="#fff"/>'
-              + dim(128, 256, 292, 256, k["w"]) + dim(330, 36, 330, 232, k["h"], 26))
+        limb = lambda cx, cy, rot: f'<ellipse cx="{cx}" cy="{cy}" rx="27" ry="17" transform="rotate({rot} {cx} {cy})" fill="{C}" stroke="{S}" stroke-width="2"/>'
+        b += (limb(150, 132, 20) + limb(270, 132, -20) + limb(190, 214, 70) + limb(230, 214, -70)
+              + f'<ellipse cx="210" cy="150" rx="34" ry="48" fill="{C}" stroke="{S}" stroke-width="2"/>'
+              f'<circle cx="210" cy="72" r="34" fill="{C}" stroke="{S}" stroke-width="2"/>'
+              f'<circle cx="198" cy="66" r="4" fill="#fff"/><circle cx="222" cy="66" r="4" fill="#fff"/><path d="M198,82 Q210,92 222,82" stroke="#fff" stroke-width="3" fill="none"/>'
+              + "".join(f'<circle cx="210" cy="{y}" r="4" fill="#fff"/>' for y in (128, 150, 172))
+              + "".join(f'<path d="M{x-8},{y} l4,-5 l4,5 l4,-5 l4,5" transform="rotate({r} {x} {y})" stroke="#fff" stroke-width="2" fill="none"/>' for x, y, r in ((134, 140, 110), (286, 140, -110), (182, 234, 160), (238, 234, -160)))
+              + dim(118, 262, 302, 262, k["w"]) + dim(330, 38, 330, 244, k["h"], 26))
     elif kind == "turtle":
         G = "#8fbf6a"; L2 = "#c9e3a8"
         b += (f'<ellipse cx="120" cy="190" rx="16" ry="22" fill="{L2}" stroke="{S}" stroke-width="2"/><ellipse cx="300" cy="190" rx="16" ry="22" fill="{L2}" stroke="{S}" stroke-width="2"/>'

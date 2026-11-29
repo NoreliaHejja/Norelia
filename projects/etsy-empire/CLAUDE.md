@@ -18,9 +18,15 @@ Termék nyelve: US English. Riport Nórának: magyarul, tömören.
 | Emily reel (9:16 felirat) | `scripts/reel_overlay.sh`; videókönyvtár: `marketing_szovegek/emily_videok.json` |
 | posztcsomag | `social_poster.py` |
 
+## ÉLETTEL TELI KÉPEK + VIDEÓ (Nóra, 2026-11-29) – felülírja a 2026-11-22-es „csak a termék, tiszta háttér” borítószabályt
+- „Most minden termék egysíkú lett.” → Minden új és minden fogyó/hirdetett termékhez: **2 életképes AI-fotó** (Higgsfield nano_banana_2, a termék saját képe image_references-ként: gyerekek/család/osztály használja a kinyomtatott lapokat, meleg, szezonális hangulat) **+ 1 rövid videó** (seedance_2_5, omni_reference, start_image = a legjobb életkép, 6 s, 720p, hang nélkül, 1:1; ≈ 42 kredit). A Higgsfield-kreditek erre valók.
+- Elhelyezés: az 1. kép marad (bestseller és futó borító-teszt miatt), az életképek a 2–3. helyre, a videó az Etsy listing-videóba (`POST /shops/{shop}/listings/{id}/videos`).
+- Hűség: a kinyomtatott lapok a referencia szerint; horgolás/varrás kész darabja a minta méretarányos vázlatához kötve (szemsűrűség, forma). Minden ilyen listing leírásába: „Lifestyle photos are AI-generated mockups …”.
+- Első kör (2026-11-29): 8 karácsonyi listing + Gingerbread Man; képek: `bolt/eletkepek/<listing_id>/`.
+
 ## KÉTHETES TESZT (Nóra, 2026-11-23; eltolva 2026-11-26: nov. 26 → dec. 9, kiértékelés dec. 10) – felülír minden lenti ritmust
 - **Naponta 1 szabásminta** (`szabas/README.md`, `szabas/SOR.md`) **+ 2 horgolásminta** (`horgolas/README.md`) **+ 2 PDF printable** (lenti szabályok). Napi 5 optimalizálás marad. A termékcsaládokat később szétválogatjuk (külön bolt / rovat).
-- Horgolás most tesztelő nélkül is élesíthető (Nóra döntése), DE: az 1. kép saját, a mintához hű SÉMA-rajz (PIL, „diagram” felirattal; AI-illusztráció nem, mert díszesebbet mutat, mint ami a mintából kijön), + mintaoldal + tartalom (`scripts/build_crochet_listing_images.py`); AI-*fotó* kész darabról tilos. A leírásban: „New pattern. Photos are illustrations; a maker-tested photo will be added.” A szemszám-kapu kötelező. Tesztelői fotó, ha jön, utólag kerül fel.
+- Horgolás most tesztelő nélkül is élesíthető (Nóra döntése), DE: az 1. kép saját, a mintához hű SÉMA-rajz (PIL, „diagram” felirattal; AI-illusztráció nem, mert díszesebbet mutat, mint ami a mintából kijön), + mintaoldal + tartalom (`scripts/build_crochet_listing_images.py`); AI-*fotó* a kész darabról 2026-11-29 óta MEHET (Nóra), de csak a minta méretarányos vázlatához kötve (forma, szemsűrűség), és az 1–2. képre; a leírásban: „The photos are AI-generated illustrations of the finished piece …; a maker-tested photo will be added.” A szemszám-kapu kötelező. Tesztelői fotó, ha jön, utólag kerül fel.
 - Dec. 10: kiértékelés termékcsaládonként (megtekintés, kedvelés, eladás / listing) → Nóra dönt a folytatásról.
 
 ## HORGOLÁSMINTÁK + NAPI 2 PRINTABLE (Nóra, 2026-11-23) – a fenti kéthetes teszt idejére felfüggesztve
