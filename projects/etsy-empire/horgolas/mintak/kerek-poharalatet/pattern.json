@@ -19,9 +19,9 @@
  "gauge_en": "Not critical; work tightly so it lies flat.",
  "materials": [
   {
-   "text_hu": "Közepes vastagságú pamutfonal, kb. 15 g, bármilyen színben",
-   "text_en": "Worsted cotton yarn, about 15 g, any colour",
-   "text_de": "Mittelstarkes Baumwollgarn, ca. 15 g, beliebige Farbe"
+   "text_hu": "Közepes vastagságú pamutfonal, kb. 15–20 g, bármilyen színben",
+   "text_en": "Worsted cotton yarn, about 15–20 g, any colour",
+   "text_de": "Mittelstarkes Baumwollgarn, ca. 15–20 g, beliebige Farbe"
   },
   {
    "text_hu": "4 mm horgolótű, varrótű, olló",
@@ -73,7 +73,7 @@
      "label_hu": "3. kör",
      "label_en": "Round 3",
      "hu": "1 lsz. *1 rp, 1 szap.* A *-tól *-ig ismételd még 5-ször. Zárd a kört 1 ksz-mel az első rp-ba.",
-     "en": "Ch 1. *Sc in the next 1 sts, inc in the next st.* Repeat from * to * 5 more times. Join with a sl st to the first sc.",
+     "en": "Ch 1. *Sc in the next st, inc in the next st.* Repeat from * to * 5 more times. Join with a sl st to the first sc.",
      "count": 18,
      "prev": 12,
      "change": 6,
@@ -116,12 +116,34 @@
     {
      "label_hu": "7. kör",
      "label_en": "Round 7",
+     "label_de": "Runde 7",
+     "hu": "1 lsz. *5 rp, 1 szap.* A *-tól *-ig ismételd még 5-ször. Zárd a kört 1 ksz-mel az első rp-ba.",
+     "en": "Ch 1. *Sc in the next 5 sts, inc in the next st.* Repeat from * to * 5 more times. Join with a sl st to the first sc.",
+     "de": "1 Lm. *1 fM in die nächsten 5 M, 2 fM in die nächste M.* Von * bis * noch 5-mal wiederholen. Mit 1 Km in die erste fM schließen.",
+     "count": 42,
+     "prev": 36,
+     "change": 6
+    },
+    {
+     "label_hu": "8. kör",
+     "label_en": "Round 8",
+     "label_de": "Runde 8",
+     "hu": "1 lsz. *6 rp, 1 szap.* A *-tól *-ig ismételd még 5-ször. Zárd a kört 1 ksz-mel az első rp-ba.",
+     "en": "Ch 1. *Sc in the next 6 sts, inc in the next st.* Repeat from * to * 5 more times. Join with a sl st to the first sc.",
+     "de": "1 Lm. *1 fM in die nächsten 6 M, 2 fM in die nächste M.* Von * bis * noch 5-mal wiederholen. Mit 1 Km in die erste fM schließen.",
+     "count": 48,
+     "prev": 42,
+     "change": 6
+    },
+    {
+     "label_hu": "9. kör",
+     "label_en": "Round 9",
      "hu": "Szegély: minden szembe 1 ksz, lazán. Vágd el a fonalat.",
      "en": "Edging: sl st loosely in each st around. Fasten off.",
-     "count": 36,
-     "prev": 36,
+     "count": 48,
+     "prev": 48,
      "change": 0,
-     "label_de": "Runde 7",
+     "label_de": "Runde 9",
      "de": "Abschluss: locker 1 Km in jede Masche. Faden abschneiden."
     }
    ],
@@ -159,7 +181,9 @@
      18,
      24,
      30,
-     36
+     36,
+     42,
+     48
     ]
    },
    "cap_hu": "Horgolásrajz körönként (a 7. kör ksz-szegély)",

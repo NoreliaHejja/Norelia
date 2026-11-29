@@ -19,9 +19,9 @@
  "gauge_en": "15 hdc = 10 cm (4 in)",
  "materials": [
   {
-   "text_hu": "Közepes vastagságú 100% pamutfonal, kb. 45 g",
-   "text_en": "Worsted 100% cotton yarn, about 45 g",
-   "text_de": "Mittelstarkes Garn aus 100 % Baumwolle, ca. 45 g"
+   "text_hu": "Közepes vastagságú 100% pamutfonal, kb. 55 g",
+   "text_en": "Worsted 100% cotton yarn, about 55 g",
+   "text_de": "Mittelstarkes Garn aus 100 % Baumwolle, ca. 55 g"
   },
   {
    "text_hu": "4,5 mm horgolótű, varrótű, olló",
@@ -58,15 +58,15 @@
      "de": "32 Lm anschlagen. 1 hStb in die 3. Lm ab Nadel und in jede weitere Lm. Wenden."
     },
     {
-     "label_hu": "2–22. sor",
-     "label_en": "Rows 2–22",
-     "hu": "2 lsz, minden szembe 1 fp. Fordítsd meg.",
-     "en": "Ch 2, hdc in each st across. Turn.",
+     "label_hu": "2–26. sor",
+     "label_en": "Rows 2–26",
+     "hu": "2 lsz (nem számít szemnek), minden szembe 1 fp. Fordítsd meg. (25 sor)",
+     "en": "Ch 2 (does not count as a st), hdc in each st across. Turn. (25 rows)",
      "count": 30,
      "prev": 30,
      "change": 0,
-     "label_de": "Reihen 2–22",
-     "de": "2 Lm, 1 hStb in jede Masche. Wenden."
+     "label_de": "Reihen 2–26",
+     "de": "2 Lm (zählen nicht als Masche), 1 hStb in jede Masche. Wenden. (25 Reihen)"
     }
    ],
    "title_de": "Spültuch"

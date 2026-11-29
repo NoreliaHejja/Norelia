@@ -26,9 +26,9 @@
   "ch",
   "sl st",
   "MR",
-  "hdc",
   "dc",
-  "st"
+  "st",
+  "tr"
  ],
  "notes": [
   {
@@ -44,9 +44,9 @@
     {
      "label_en": "Round 1",
      "label_de": "Runde 1",
-     "en": "Make a magic ring. Into the ring work: ch 3 (counts as dc), 3 dc, 3 hdc, ch 1, 1 dc (this is the point), ch 1, 3 hdc, 3 dc, ch 3, sl st into the ring. (14 sts, not counting the ch-1s)",
-     "de": "Fadenring. In den Ring arbeiten: 3 Lm (zählen als Stb), 3 Stb, 3 hStb, 1 Lm, 1 Stb (die Spitze), 1 Lm, 3 hStb, 3 Stb, 3 Lm, 1 Km in den Ring. (14 M ohne die einzelnen Lm)",
-     "count": 14
+     "en": "Make a magic ring. Into the ring work: ch 3, 3 tr, 4 dc, ch 1, 1 tr (this is the point), ch 1, 4 dc, 3 tr, ch 3, sl st into the ring. (15 sts, not counting the chains)",
+     "de": "Fadenring. In den Ring arbeiten: 3 Lm, 3 DStb, 4 Stb, 1 Lm, 1 DStb (die Spitze), 1 Lm, 4 Stb, 3 DStb, 3 Lm, 1 Km in den Ring. (15 M ohne die Luftmaschen)",
+     "count": 15
     },
     {
      "label_en": "Shaping",
