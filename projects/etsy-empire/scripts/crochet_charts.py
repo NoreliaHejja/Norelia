@@ -179,7 +179,7 @@ def heart_chart(lang):
     outline = " ".join(f"{heart(math.radians(d))[0]:.1f},{heart(math.radians(d))[1]:.1f}" for d in range(0, 361, 3))
     body = f'<polygon points="{outline}" fill="#fbe9ec" stroke="#e8b9c2" stroke-width="1.5"/>'
     ring = (C[0], C[1] + 30); body += f'<circle cx="{ring[0]}" cy="{ring[1]}" r="12" fill="none" stroke="{INK}" stroke-width="1.4" stroke-dasharray="3 3"/>'
-    seq = ["c3", "dc", "dc", "dc", "hdc", "hdc", "hdc", "ch", "tip", "ch", "hdc", "hdc", "hdc", "dc", "dc", "dc", "c3"]
+    seq = ["c3", "tr", "tr", "tr", "dc", "dc", "dc", "dc", "ch", "tip", "ch", "dc", "dc", "dc", "dc", "tr", "tr", "tr", "c3"]  # v2 (2026-11-29): magasabb ívek, hegyes csúcs
     ts = [math.radians(22 + (338 - 22) * i / (len(seq) - 1)) for i in range(len(seq))]
     for kind, t in zip(seq, ts):
         ox, oy = heart(t); dx, dy = ox - ring[0], oy - ring[1]; L_ = math.hypot(dx, dy); ux, uy = dx / L_, dy / L_
@@ -192,12 +192,13 @@ def heart_chart(lang):
         else:
             body += f'<path d="M{sx:.1f},{sy:.1f}L{ex:.1f},{ey:.1f}" stroke="{col}" stroke-width="1.6"/>'
             px, py = -uy, ux; body += f'<path d="M{ex - px * 6:.1f},{ey - py * 6:.1f}L{ex + px * 6:.1f},{ey + py * 6:.1f}" stroke="{col}" stroke-width="1.6"/>'
-            if kind in ("dc", "tip"):
-                mx, my = sx + (ex - sx) * .55, sy + (ey - sy) * .55; body += f'<path d="M{mx - px * 5 - ux * 3:.1f},{my - py * 5 - uy * 3:.1f}L{mx + px * 5 + ux * 3:.1f},{my + py * 5 + uy * 3:.1f}" stroke="{col}" stroke-width="1.4"/>'
+            if kind in ("dc", "tr", "tip"):
+                for fr in ((.45, .65) if kind in ("tr", "tip") else (.55,)):
+                    mx, my = sx + (ex - sx) * fr, sy + (ey - sy) * fr; body += f'<path d="M{mx - px * 5 - ux * 3:.1f},{my - py * 5 - uy * 3:.1f}L{mx + px * 5 + ux * 3:.1f},{my + py * 5 + uy * 3:.1f}" stroke="{col}" stroke-width="1.4"/>'
     body += sym("sl", C[0], C[1] + 8, 0, 8)
-    body += text(W / 2, H - 14, {"hu": "3 lsz, 3 ep, 3 fp, 1 lsz, 1 ep (csúcs, piros), 1 lsz, 3 fp, 3 ep, 3 lsz, ksz",
-                                 "en": "ch 3, 3 dc, 3 hdc, ch 1, 1 dc (point, red), ch 1, 3 hdc, 3 dc, ch 3, sl st",
-                                 "de": "3 Lm, 3 Stb, 3 hStb, 1 Lm, 1 Stb (Spitze, rot), 1 Lm, 3 hStb, 3 Stb, 3 Lm, Km"}[lang], 10)
+    body += text(W / 2, H - 14, {"hu": "3 lsz, 3 kp, 4 ep, 1 lsz, 1 kp (csúcs, piros), 1 lsz, 4 ep, 3 kp, 3 lsz, ksz",
+                                 "en": "ch 3, 3 tr, 4 dc, ch 1, 1 tr (point, red), ch 1, 4 dc, 3 tr, ch 3, sl st",
+                                 "de": "3 Lm, 3 DStb, 4 Stb, 1 Lm, 1 DStb (Spitze, rot), 1 Lm, 4 Stb, 3 DStb, 3 Lm, Km"}[lang], 10)
     return svg(W, H, body)
 
 
