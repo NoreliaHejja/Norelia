@@ -72,7 +72,7 @@ Az eddigi 2 Etsy-eladás mindkettője a Kindness Elf Kit (#4586400098) volt: 46 
 
 ## Szabályok (kötelező)
 - **Etsy: automatikus élesítés** (Nóra döntése, 2026-11-10): jóváhagyás nélkül megy ki, ha a minőségi kapu átment (OVERFLOW: none, kontaktlap rendben, uploader-ellenőrzés hibátlan). Kétes minőség → `status: javitando`, nem tölt fel. Költség: 0,20 $/listing (+ 4 havonta megújítás).
-- **Minden más kifelé menő dolog** (social poszt, e-mail, KDP) továbbra is Nóra jóváhagyásával.
+- **Marketing (Nóra, 2026-11-29: „MINDIG ENGEDÉLYEZEM, kimehetnek a pinek, a Metricool és minden marketing”):** Pinterest-pin, Metricool-ütemezés és minden marketingposzt jóváhagyás nélkül mehet (AI-közléssel). E-mail küldés és KDP továbbra is Nóra jóváhagyásával.
 - **KDP-kapu (Nóra, 2026-11-14):** borító és belív mérete pontosan a KDP-ben választott trim szerint, semmi nem lóg ki a keretből (0,25 in biztonsági sáv), feltöltési lap Arial 16 pt (Nóra, 2026-11-29), tágabb sorközű PDF-ben (`scripts/kdp_lap.py`). Részletek: `books/SOROZAT.md` „KDP-kapu”.
 - **Kifestők (Nóra, 2026-11-29):** minden kifestőkép a JOBB (páratlan) oldalra kerül, hátoldala üres; a könyv páros oldalszámmal zár. Generátorban: `jobb_oldalra(pages)` a kép elé, `paros_vege(pages)` a végére (`scripts/kdp_books.py`). Oldalszám-változásnál a papírborító gerince: `scripts/kdp_cover_respine.py`.
 - **Kindle e-könyv borító (2026-11-17):** min. 625 × 1000 px, max. 10 000 px, JPG RGB, ajánlott 2560 px magas → `scripts/kdp_ebook_cover.py` (minden kdp/ csomagba `ebook-cover.jpg`). Részletek: `books/SOROZAT.md` KDP-kapu.
