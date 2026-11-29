@@ -1,0 +1,161 @@
+{
+ "slug": "granny-square-basket",
+ "statusz": "kesz",
+ "langs": [
+  "en",
+  "de"
+ ],
+ "name_en": "Granny Square Basket – Crochet Pattern",
+ "name_de": "Granny-Square-Korb – Häkelanleitung",
+ "tagline_en": "Five classic granny squares joined into an open box basket with a sturdy single-crochet rim. About 3 hours.",
+ "tagline_de": "Fünf klassische Granny Squares, zu einem offenen Korb zusammengenäht, mit festem Rand. Ca. 3 Stunden.",
+ "level_en": "3/6 – Easy+",
+ "level_de": "3/6 – Leicht+",
+ "size_en": "approx. 13 × 13 × 13 cm (5 in cube) with worsted cotton held double",
+ "size_de": "ca. 13 × 13 × 13 cm mit doppeltem mittelstarkem Baumwollgarn",
+ "hook": "5 mm (US H/8)",
+ "gauge_en": "One 4-round square = about 13 cm with yarn held double.",
+ "gauge_de": "Ein Quadrat mit 4 Runden = ca. 13 cm mit doppeltem Faden.",
+ "materials": [
+  {
+   "text_en": "Worsted cotton yarn held double, about 150 g in total (use 2–4 colours for a scrappy look)",
+   "text_de": "Mittelstarkes Baumwollgarn doppelt, insgesamt ca. 150 g (2–4 Farben für einen bunten Look)"
+  },
+  {
+   "text_en": "5 mm hook, tapestry needle, scissors",
+   "text_de": "Häkelnadel 5 mm, Wollnadel, Schere"
+  }
+ ],
+ "abbr": [
+  "ch",
+  "sl st",
+  "dc",
+  "sc",
+  "MR",
+  "st"
+ ],
+ "notes": [
+  {
+   "text_en": "Start: each square begins with a magic ring at its centre. Make 5 squares: 1 base + 4 sides.",
+   "text_de": "Anfang: Jedes Quadrat beginnt mit einem Fadenring in der Mitte. 5 Quadrate häkeln: 1 Boden + 4 Seiten."
+  },
+  {
+   "text_en": "Change colour at the start of any round for stripes. The ch 3 at the start of a round counts as a dc.",
+   "text_de": "Für Streifen am Rundenanfang die Farbe wechseln. Die 3 Lm am Rundenanfang zählen als Stb."
+  },
+  {
+   "text_en": "Bigger basket: add a 5th and 6th round to each square (one more 3-dc group per side each round); about 17 cm per side.",
+   "text_de": "Größerer Korb: jedem Quadrat eine 5. und 6. Runde geben (pro Runde eine 3-Stb-Gruppe mehr pro Seite); ca. 17 cm pro Seite."
+  }
+ ],
+ "sections": [
+  {
+   "title_en": "Granny square (make 5)",
+   "title_de": "Granny Square (5x)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "en": "Magic ring. Ch 3 (counts as dc), 2 dc, ch 2, *3 dc, ch 2* 2 more times. Join with a sl st to the top of ch 3.",
+     "de": "Fadenring. 3 Lm (zählen als Stb), 2 Stb, 2 Lm, *3 Stb, 2 Lm* noch 2-mal. Mit 1 Km in die 3. Lm schließen.",
+     "count": 12,
+     "label_de": "Runde 1"
+    },
+    {
+     "label_en": "Round 2",
+     "en": "Sl st into the first corner space. Ch 3, 2 dc, ch 2, 3 dc in the same space (corner). In every other corner space: 3 dc, ch 2, 3 dc. Ch 1 between the corner groups. Join with a sl st.",
+     "de": "Mit Km in den ersten Eckbogen. 3 Lm, 2 Stb, 2 Lm, 3 Stb in denselben Bogen (Ecke). In jeden weiteren Eckbogen: 3 Stb, 2 Lm, 3 Stb. Zwischen den Eckgruppen 1 Lm. Mit 1 Km schließen.",
+     "count": 24,
+     "label_de": "Runde 2",
+     "prev": 12,
+     "change": 12
+    },
+    {
+     "label_en": "Round 3",
+     "en": "Sl st into the first corner space. Ch 3, 2 dc, ch 2, 3 dc in the same space (corner). In every other corner space: 3 dc, ch 2, 3 dc. Ch 1 between all groups; along each side work 3 dc in every ch-1 space (1 group(s) per side). Join with a sl st.",
+     "de": "Mit Km in den ersten Eckbogen. 3 Lm, 2 Stb, 2 Lm, 3 Stb in denselben Bogen (Ecke). In jeden weiteren Eckbogen: 3 Stb, 2 Lm, 3 Stb. Zwischen allen Gruppen 1 Lm; an den Seiten in jeden 1-Lm-Bogen 3 Stb (1 Gruppe(n) pro Seite). Mit 1 Km schließen.",
+     "count": 36,
+     "label_de": "Runde 3",
+     "prev": 24,
+     "change": 12
+    },
+    {
+     "label_en": "Round 4",
+     "en": "Sl st into the first corner space. Ch 3, 2 dc, ch 2, 3 dc in the same space (corner). In every other corner space: 3 dc, ch 2, 3 dc. Ch 1 between all groups; along each side work 3 dc in every ch-1 space (2 group(s) per side). Join with a sl st. Fasten off. Make 5 squares.",
+     "de": "Mit Km in den ersten Eckbogen. 3 Lm, 2 Stb, 2 Lm, 3 Stb in denselben Bogen (Ecke). In jeden weiteren Eckbogen: 3 Stb, 2 Lm, 3 Stb. Zwischen allen Gruppen 1 Lm; an den Seiten in jeden 1-Lm-Bogen 3 Stb (2 Gruppe(n) pro Seite). Mit 1 Km schließen. Faden abschneiden. 5 Quadrate häkeln.",
+     "count": 48,
+     "label_de": "Runde 4",
+     "prev": 36,
+     "change": 12
+    }
+   ]
+  },
+  {
+   "title_en": "Rim (after joining)",
+   "title_de": "Rand (nach dem Zusammennähen)",
+   "rows": [
+    {
+     "label_en": "Top edge",
+     "label_de": "Oberer Rand",
+     "en": "Join yarn at the top of one side. Ch 1, sc in each dc and each ch-1 space along all 4 sides (about 14 sc per side), join. Work 2 more rounds of sc. Fasten off.",
+     "de": "Garn oben an einer Seite anschlingen. 1 Lm, 1 fM in jedes Stb und jeden 1-Lm-Bogen an allen 4 Seiten (ca. 14 fM pro Seite), schließen. Noch 2 Runden fM. Faden abschneiden."
+    }
+   ]
+  }
+ ],
+ "finishing": [
+  {
+   "text_en": "Join: lay the base square in the middle and sew one side square to each of its 4 edges along round 4 with a whip stitch through the back loops.",
+   "text_de": "Zusammennähen: Das Bodenquadrat in die Mitte legen und an jede seiner 4 Kanten ein Seitenquadrat entlang Runde 4 im Überwendlingsstich durch die hinteren Maschenglieder nähen."
+  },
+  {
+   "text_en": "Fold the sides up and sew the 4 corner seams, matching round 4 to round 4 from the base to the top.",
+   "text_de": "Die Seiten hochklappen und die 4 Ecknähte schließen, Runde 4 an Runde 4 vom Boden bis oben."
+  },
+  {
+   "text_en": "Work the rim, weave in all ends on the inside. Happy hooking!",
+   "text_de": "Den Rand häkeln, alle Fäden innen vernähen. Viel Spaß beim Häkeln!"
+  }
+ ],
+ "figures": [
+  {
+   "fn": "shape",
+   "args": {
+    "kind": "basket",
+    "d": {
+     "hu": "≈ 13 cm",
+     "en": "≈ 13 cm (5 in)",
+     "de": "≈ 13 cm"
+    },
+    "h": {
+     "hu": "≈ 13 cm",
+     "en": "≈ 13 cm",
+     "de": "≈ 13 cm"
+    },
+    "base": {
+     "hu": "alj: 1 négyzet",
+     "en": "base: 1 granny square",
+     "de": "Boden: 1 Granny Square"
+    },
+    "handles": "no"
+   },
+   "cap_hu": "Kész forma",
+   "cap_en": "Finished shape",
+   "cap_de": "Fertige Form"
+  },
+  {
+   "fn": "granny_chart",
+   "args": {
+    "rounds": 4
+   },
+   "cap_hu": "Négyzet",
+   "cap_en": "Square: corners 3 dc, ch 2, 3 dc; ch 1 between groups",
+   "cap_de": "Quadrat: Ecken 3 Stb, 2 Lm, 3 Stb; 1 Lm zwischen den Gruppen"
+  }
+ ],
+ "legend": [
+  "ch",
+  "sl",
+  "dc",
+  "mr"
+ ]
+}

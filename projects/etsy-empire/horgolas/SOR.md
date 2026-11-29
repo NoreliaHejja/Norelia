@@ -10,9 +10,9 @@ Max. 6 minta lehet egyszerre `tesztre_var` állapotban.
 | 2b | crochet-snowflake-ornament | Easy Crochet Snowflake (3 kör) | könnyű | 3,99 € | kész, feltöltésre vár (2026-11-24) |
 | 2c | crochet-heart-applique | Easy Crochet Heart Applique (1 kör) | könnyű | 2,99 € | kész, feltöltésre vár (2026-11-24) |
 | 3 | gingerbread-man-ornament | Mini Gingerbread Man Ornament | kezdő | 2,99 € | ÉLES 2026-11-28 #4627372952 |
-| 4 | – | Small Amigurumi Turtle (12 cm) | kezdő+ | 5,49 € | ötlet |
+| 4 | – | Small Amigurumi Turtle (12 cm) | kezdő+ | 5,49 € | ÉLES 2026-11-29 #4628069294 |
 | 5 | chunky-beanie | Chunky Beanie (felnőtt S/M/L) | kezdő | 4,49 € | ÉLES 2026-11-28 #4627372906 |
-| 6 | – | Granny Square Basket | kezdő+ | 4,49 € | ötlet |
+| 6 | – | Granny Square Basket | kezdő+ | 3,99 € | ÉLES 2026-11-29 #4628058159 |
 
 ## Magyar tesztcsomag – 6 nehézségi szint (Nóra, 2026-11-24)
 Magyar + angol PDF (`<slug>-HU.pdf`, `<slug>-EN.pdf`), „TESZTVÁLTOZAT” felirattal. Mindegyik szemszáma generátorral ellenőrizve.

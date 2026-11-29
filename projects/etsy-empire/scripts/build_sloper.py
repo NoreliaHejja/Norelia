@@ -150,7 +150,22 @@ def draft_tote(m):
     return [body, pocket, st]
 
 
-DRAFTS = {"skirt_block": draft_skirt_block, "aline_skirt": draft_aline_skirt, "circle_skirt": draft_circle_skirt, "rect_skirt": draft_rect_skirt, "stocking": draft_stocking, "tote": draft_tote}
+# Borítékos párnahuzat (2026-11-29): 3 méret 40/45/50 cm (16/18/20 in), méretkulcs a SIZES csípőértékéből.
+PILLOW = {94: ("S", 40.0), 100: ("M", 45.0), 108: ("L", 50.0)}
+
+
+def draft_pillow(m):
+    """Eleje (1 db) + két hátlap (átfedéssel). Kész méret = betét mérete (feszes huzat). Varrásráhagyás nélkül; a hátlapok szegélye benne."""
+    name, A = PILLOW[m["hip"]]
+    front = dict(name="front", outline=[(0, 0), (A, 0), (A, A), (0, A), (0, 0)], darts=[], hipline=None,
+                 grain=((A * 0.5, 3), (A * 0.5, A - 3)), fold=False, cut="1", w=A, h=A, size=name, A=A)
+    bh = round(A * 0.62 + 2.5, 1)          # hátlap magassága: kb. 62% + 2,5 cm szegély → kb. 24% átfedés
+    back = dict(name="back", outline=[(0, 0), (A, 0), (A, bh), (0, bh), (0, 0)], darts=[], hipline=((0, 2.5), (A, 2.5)),
+                grain=((A * 0.5, 4), (A * 0.5, bh - 3)), fold=False, cut="2", w=A, h=bh, overlap=round(2 * (bh - 2.5) - A, 1))
+    return [front, back]
+
+
+DRAFTS = {"skirt_block": draft_skirt_block, "aline_skirt": draft_aline_skirt, "circle_skirt": draft_circle_skirt, "rect_skirt": draft_rect_skirt, "stocking": draft_stocking, "tote": draft_tote, "pillow": draft_pillow}
 
 
 def layout(p):
@@ -236,6 +251,8 @@ def main():
     # méretek ellenőrzése: kész derék/csípő vs. táblázat
     for s in p["sizes"]:
         pcs = DRAFTS[p["type"]](SIZES[s], **p.get("params", {}))
+        if p["type"] == "pillow":
+            f, bk = pcs; print(f"{f['size']}: huzat {f['A']:.0f}×{f['A']:.0f} cm; hátlap {bk['w']:.0f}×{bk['h']} cm (2 db), szegély 2,5 cm, átfedés {bk['overlap']} cm"); continue
         if p["type"] == "tote":
             b, pk, st = pcs; print(f"{b['size']}: kész táska {b['W']:.0f}×{b['H']:.0f} cm, talp {b['D']:.0f} cm; szabott test {b['w']:.0f}×{b['h']:.0f} cm (= szél.+talp × mag.+talp/2); zseb {pk['w']}×{pk['h']}; fül 10×{st['strap']:.0f}"); continue
         if p["type"] == "stocking":

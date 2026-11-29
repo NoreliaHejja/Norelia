@@ -249,9 +249,18 @@ def shape(kind, lang, **k):
               f'<circle cx="198" cy="64" r="4" fill="#fff"/><circle cx="222" cy="64" r="4" fill="#fff"/><path d="M198,80 Q210,90 222,80" stroke="#fff" stroke-width="3" fill="none"/>'
               f'<circle cx="210" cy="124" r="4" fill="#fff"/><circle cx="210" cy="144" r="4" fill="#fff"/>'
               + dim(128, 256, 292, 256, k["w"]) + dim(330, 36, 330, 232, k["h"], 26))
+    elif kind == "turtle":
+        G = "#8fbf6a"; L2 = "#c9e3a8"
+        b += (f'<ellipse cx="120" cy="190" rx="16" ry="22" fill="{L2}" stroke="{S}" stroke-width="2"/><ellipse cx="300" cy="190" rx="16" ry="22" fill="{L2}" stroke="{S}" stroke-width="2"/>'
+              f'<path d="M330,170 L352,176 L330,184 Z" fill="{L2}" stroke="{S}" stroke-width="2"/>'
+              f'<path d="M110,180 Q110,70 210,66 Q310,70 310,180 Z" fill="{G}" stroke="{S}" stroke-width="2"/>'
+              + "".join(f'<path d="M{x},{y} l18,-12 l18,12 l-6,18 h-24 z" fill="none" stroke="{S}" stroke-width="1.2" opacity=".6"/>' for x, y in ((150, 120), (192, 100), (234, 120), (172, 150), (214, 150)))
+              + f'<rect x="104" y="176" width="212" height="12" rx="6" fill="{L2}" stroke="{S}" stroke-width="2"/>'
+              f'<circle cx="80" cy="150" r="30" fill="{L2}" stroke="{S}" stroke-width="2"/><circle cx="70" cy="142" r="4" fill="#222"/>'
+              + dim(50, 236, 352, 236, k["w"]) + dim(380, 66, 380, 212, k["h"], 26))
     elif kind == "basket":
         b += (f'<path d="M90,70 L330,70 L330,240 Q330,250 320,250 L100,250 Q90,250 90,240z" fill="{F}" stroke="{S}" stroke-width="2"/>'
-              f'<rect x="130" y="82" width="40" height="14" rx="7" fill="white" stroke="{S}"/><rect x="250" y="82" width="40" height="14" rx="7" fill="white" stroke="{S}"/>'
+              + ('' if k.get("handles") == "no" else f'<rect x="130" y="82" width="40" height="14" rx="7" fill="white" stroke="{S}"/><rect x="250" y="82" width="40" height="14" rx="7" fill="white" stroke="{S}"/>')
               + "".join(f'<path d="M92,{y}L328,{y}" stroke="{SOFT}" stroke-dasharray="2 4"/>' for y in range(110, 240, 12))
               + text(210, 238, k["base"], 10) + dim(90, 272, 330, 272, k["d"]) + dim(350, 70, 350, 250, k["h"], 26))
     return svg(W, H, b)
