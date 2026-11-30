@@ -234,3 +234,4 @@
 - 2026-11-30 · Nóra 5 megvásárolt mintát töltött fel (Chloe Dress, Heatherly Sweater – Mon Petit Violon; Bikini Top – Raveled Stitch; 2 Circulo e-book). Licenc: csak a kész darab eladása engedélyezett, a minta továbbadása/átírása nem → PDF-termék belőlük NEM készül. Tanulság: horgolas/TANULSAGOK-referenciak.md.
 - 2026-11-30 · Nóra +5 vásárolt mintát töltött fel (Lorelai, Savanna, Rosebud Raglan, Cloud, Valentina), kérte az eladásukat új képekkel. Mind tiltja a minta továbbadását → elutasítva; javaslat: saját top-down raglan/yoke top saját számításokkal.
 - 2026-11-30 · +4 referencia-minta (válltáska, mesh crop top, Eloise, top+szoknya szett): mind tiltja a minta eladását → csak tanulság. Legjobb saját irány: zsinórfonalas válltáska (méretezés nélkül, kezdőbarát, tavaszi trend).
+- 2026-11-30 · Nóra jóváhagyta: saját zsinórfonalas válltáska (P3, 4,99 €) a következő horgolásnapon a nyuszival, utána saját raglan top (P4, 5,99 €). Idegen mintát nem árulunk.
