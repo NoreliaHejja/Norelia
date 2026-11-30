@@ -26,3 +26,13 @@
 | 70-es stílusú top / ruha | nagy kockázat, tesztelő kell | parkoló |
 
 Kapu minden új mintára: szemszám-kapu + független számolás + méretarányos vázlat + AI-fotó csak a vázlathoz kötve.
+
+## 2. kör (Nóra töltötte fel, 2026-11-30) – licenc-ellenőrzés
+| Minta | Tervező | Licenc a PDF-ben | Eladhatjuk a mintát? |
+|---|---|---|---|
+| Chloe Dress | Mon Petit Violon Designs © 2020 | „You can't modify, resell or share this pattern, but you may sell finished items made from it.” | NEM (csak kész darab) |
+| Heatherly Sweater | Mon Petit Violon Designs © 2023 | ugyanez | NEM (csak kész darab) |
+| Summer Festival Bikini Top | Raveled Stitch | nincs engedély → alap szerzői jog | NEM |
+| Spring e-book (6 minta), Around the World – Trancoso | Circulo | nincs viszonteladási engedély | NEM |
+**Szabály:** a megvásárolt „újrafelhasználás” itt a KÉSZ DARAB eladását engedi, a minta (PDF) továbbadását, átírását, „új képekkel” való árulását nem. AI-fotó sem készülhet az ő dizájnjukról mint saját termékről.
+**Amit tanulunk (technika, trend):** gyerekruha shell/cluster mintával több méretben (Chloe); front post öltéses pulóver (Heatherly); egyszerű dc-téglalap + kötő zsinór bikinifelső (nyári trend, márc.–jún.); Circulo: diagramos csipkeruhák, haladó szint, nagy munka. → Saját, egyszerű, egyméretes nyári darab (pl. saját tervezésű bralette/tote/kalap) tesztelővel, febr.–márc. élesítéssel.
