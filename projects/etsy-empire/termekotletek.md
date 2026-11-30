@@ -45,7 +45,7 @@ Hét minden napján: 2 új termék (a két legfelső „ötlet” sor) + 1 kieg�
 | B2 | 2027 Budget Planner (printable + Google Sheets) | budget tracker = trend | 3,99 € | kész 2026-11-29 #4628069410 (Sheets nélkül) |
 | B3 | Mom Mental Load / ADHD-friendly Weekly Reset Planner | ADHD planner = trend | 5,90 € | ötlet |
 | B4 | New Year Goals & Vision Board for Kids and Family | jan. | 3,99 € | kész 2026-11-29 #4628069374 |
-| B5 | Valentine's Day Kids Classroom Cards | jan. végén kell élesíteni | 3,90 € | ötlet |
+| B5 | Valentine's Day Kids Classroom Cards | jan. végén kell élesíteni | 3,99 € | kész (2026-11-30, #4628774452) |
 
 ## Printify (POD) – egyszerű termékek, ha a Printify-kapcsolat megvan
 Családi karácsonyi pólók/pulcsik **névvel** (perszonalizálható), „Cat Mom” bögre, karácsonyi gyerek-pulcsi. Feltétel: Printify API-token.
