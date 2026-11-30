@@ -36,3 +36,8 @@ Kapu minden új mintára: szemszám-kapu + független számolás + méretarányo
 | Spring e-book (6 minta), Around the World – Trancoso | Circulo | nincs viszonteladási engedély | NEM |
 **Szabály:** a megvásárolt „újrafelhasználás” itt a KÉSZ DARAB eladását engedi, a minta (PDF) továbbadását, átírását, „új képekkel” való árulását nem. AI-fotó sem készülhet az ő dizájnjukról mint saját termékről.
 **Amit tanulunk (technika, trend):** gyerekruha shell/cluster mintával több méretben (Chloe); front post öltéses pulóver (Heatherly); egyszerű dc-téglalap + kötő zsinór bikinifelső (nyári trend, márc.–jún.); Circulo: diagramos csipkeruhák, haladó szint, nagy munka. → Saját, egyszerű, egyméretes nyári darab (pl. saját tervezésű bralette/tote/kalap) tesztelővel, febr.–márc. élesítéssel.
+
+## 3. kör (2026-11-30) – licenc: mind tiltja a minta továbbadását
+Lorelai Top (cait.crochet ©2021: „not to share this pattern… either for free or for sale”), Savanna Top (©Alyona.She), Rosebud Raglan (Knits 'N Knots ©2019: „Distribution… in whole or in part… not allowed”), Cloud Sweater (Katerina), Valentina Sweater. Kész darab eladható (kreditálással), a minta nem.
+Nóra kérte, hogy „új képekkel” mégis legyen belőlük termék (vállalja a felelősséget) → NEM csináljuk: szerzői jogsértés, Etsy-bolttiltás kockázata az egész boltra.
+Technika-tanulság (szabadon használható, nem védett): top-down raglan és kerek vállrész (round yoke) pozitív bőséggel (~10 cm); test laposan, ujj körben; csipke-motívum ujjvégen; DK/light worsted pamut (milk cotton) a tavaszi topokhoz.
