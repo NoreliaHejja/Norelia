@@ -41,3 +41,12 @@ Kapu minden új mintára: szemszám-kapu + független számolás + méretarányo
 Lorelai Top (cait.crochet ©2021: „not to share this pattern… either for free or for sale”), Savanna Top (©Alyona.She), Rosebud Raglan (Knits 'N Knots ©2019: „Distribution… in whole or in part… not allowed”), Cloud Sweater (Katerina), Valentina Sweater. Kész darab eladható (kreditálással), a minta nem.
 Nóra kérte, hogy „új képekkel” mégis legyen belőlük termék (vállalja a felelősséget) → NEM csináljuk: szerzői jogsértés, Etsy-bolttiltás kockázata az egész boltra.
 Technika-tanulság (szabadon használható, nem védett): top-down raglan és kerek vállrész (round yoke) pozitív bőséggel (~10 cm); test laposan, ujj körben; csipke-motívum ujjvégen; DK/light worsted pamut (milk cotton) a tavaszi topokhoz.
+
+## 4. kör (2026-11-30) – licenc
+| Minta | Licenc | Eladhatjuk? |
+|---|---|---|
+| Crochet shoulder bag (zsinórfonal, 3 mm poliészter zsinór, 5 mm tű, ~41×31 cm) | „Please do not reproduce, distribute, translate, sell or change the pattern or photos… Feel free to sell your finished products.” | NEM |
+| Mesh Crochet Crop Top (@Bresellsseashells) | nincs engedély → alap szerzői jog | NEM |
+| Eloise (Jessica Bertolina ©) | „agree not to distribute… either for free or for sale” | NEM |
+| Crochet top and skirt set (TheSweetestCrochetPT, régi Bernat-minta újrakiadása) | a kiadó Etsy-boltja árulja → nem szabad | NEM |
+Technika-tanulság: zsinórfonalas, sc-alapú geometrikus válltáska (trend: tavasz–nyár, kezdőbarát, méretezés nélkül!) – EZ a legjobb saját-terv irány; háló (mesh) crop top 2-es súlyú pamutból 3,5 mm-es tűvel; négyzet-motívumos szett (gauge = motívumméret, tűmérettel méretezve).
