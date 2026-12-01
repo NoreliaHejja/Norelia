@@ -8,7 +8,7 @@
  "series": "Gentle Life Guides",
  "price_paperback": "10.99 EUR",
  "price_kindle": "4.99 EUR",
- "color": "#6F8F72",
+ "color": "#5E8A6E",
  "chapters": [
   "01-start.md",
   "02-share.md",
@@ -34,5 +34,6 @@
  ],
  "series_key": "mom",
  "status": "kész",
- "cover_style": "editorial"
+ "cover_style": "typo",
+ "cover_motif": "sprig"
 }

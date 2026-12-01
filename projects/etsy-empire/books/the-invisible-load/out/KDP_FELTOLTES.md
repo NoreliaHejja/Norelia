@@ -14,7 +14,7 @@ Két külön feltöltés ugyanazzal az adattal: **Paperback** és **Kindle eBook
 | AI-generated content | **Yes** – Text: AI-assisted (edited); Images: AI-generated |
 | **Trim size** | **6 x 9 in** – a KDP-ben PONTOSAN ezt válaszd, különben a borító/belív mérete hibás lesz |
 | Paperback | **Black & white**, white paper, no bleed, matte cover; `interior.pdf` (60 oldal) + `cover.pdf`; ár **10.99 $** |
-| Kindle | `book.epub` (színes képekkel) + `front.jpg` borító; ár **4.99 $** (70% royalty sáv: 2,99–9,99 $); **KDP Select: IGEN** (Kindle Unlimited, csak Amazon – Draft2Digital csak eladási küszöb felett, lásd ceg/projektek/kdp-feltoltesi-sor.md) |
+| Kindle | `book.epub` (színes képekkel) + `ebook-cover.jpg` borító; ár **4.99 $** (70% royalty sáv: 2,99–9,99 $); **KDP Select: IGEN** (Kindle Unlimited, csak Amazon – Draft2Digital csak eladási küszöb felett, lásd ceg/projektek/kdp-feltoltesi-sor.md) |
 
 ## Description
 It's 10:40 at night. The house is finally quiet, and your mind starts reading out a list nobody else is keeping: the permission slip, the dentist, the birthday present, the milk, your mother's medication.

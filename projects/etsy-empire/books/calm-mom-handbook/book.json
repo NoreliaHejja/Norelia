@@ -39,5 +39,6 @@
  "series_key": "yell",
  "status": "kész",
  "price_hardcover": "22.99",
- "cover_style": "editorial"
+ "cover_style": "typo",
+ "cover_motif": "heart"
 }

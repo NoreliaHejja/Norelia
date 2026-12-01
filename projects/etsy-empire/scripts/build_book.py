@@ -182,8 +182,11 @@ def cover(folder: Path, b, pages, art: Path):
         return o + [c]
     SAFE = 0.5  # KDP: szöveg min. 0,125 in-re a vágóéltől; mi 0,5 in-t tartunk (Nóra, 2026-11-17)
     m = int((0.125 + SAFE) * DPI); bx0, bx1 = fx0 + m, W - m
-    ed = b.get("cover_style") == "editorial"  # Nóra, 2026-12-01: teljes kép, talpas cím, doboz nélkül
-    if ed:
+    ed = b.get("cover_style") in ("editorial", "typo")  # Nóra, 2026-12-01: doboz nélküli borítók
+    if b.get("cover_style") == "typo":  # tipográfiai, AI-kép nélkül (Nóra, 2026-12-01)
+        sys.path.insert(0, str(ROOT / "scripts")); from cover_typo import front as ty_front
+        img.paste(ty_front(b["title"], b.get("cover_sub", b["subtitle"]), b["author"], b.get("cover_motif", "heart"), b["color"], W=fw, H=Hh, safe=m, cx=int(TW * DPI / 2), side=int(SAFE * DPI)), (fx0, 0))
+    elif ed:
         sys.path.insert(0, str(ROOT / "scripts")); from cover_editorial import front as ed_front
         img.paste(ed_front(art, b["title"], b.get("cover_sub", b["subtitle"]), b["author"], W=fw, H=Hh, safe=m, cx=int(TW * DPI / 2), side=int(SAFE * DPI)), (fx0, 0))
     ft = ImageFont.truetype(FX, 150); tl = wrap(b["title"], ft, bx1 - bx0 - 100)

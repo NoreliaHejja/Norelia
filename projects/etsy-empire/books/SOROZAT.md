@@ -120,3 +120,7 @@ Cél: a könyv valóban segítsen, és vigye tovább az olvasót a sorozat köve
 - Kép: lehetőleg FOTÓREALISZTIKUS, meleg fényű jelenet (nano_banana_2, 2:3), a felső 35% nyugodt, sötétebb háttér (fal, ég, ablak) a címnek; prompt: „photorealistic editorial book cover photograph, calm empty upper third for title”.
 - Tanulság (Aurelia Venn Publishing, 2026-12-01): a szép borító elad, de ha a belső nem teljesíti az ígéretet, 3 csillag jön → a borító csak azt ígérje, ami a belívben van.
 - Szerzői név: a „Clara Whitfield” foglalt (gyógynövényes AI-könyvek, B0DTYGPCW5) → ÚJ ÁLNÉV: **Clara Linden** (Nóra, 2026-12-01); minden új és még fel nem töltött könyv "author": "Clara Linden", "cover_style": "editorial". Az „Aurelia Venn” név könyvszerzőként ne legyen (idegen „Aurelia Venn Publishing” gyenge értékelésekkel).
+
+## BORÍTÓ: „typo” (Nóra, 2026-12-01, felülírja az editorialt): „ne legyen sötét a teteje, könyvborítósabb, ne legyen AI-hatása”
+- Világos papírhatású háttér, felül vékony színsáv + „A GENTLE LIFE GUIDE”, nagy talpas cím (utolsó sor a könyv színében), vonal, dőlt alcím, egyszerű vonalas motívum (heart / sprig / star / candle / house), szerző alul. AI-kép a borítón NINCS.
+- book.json: "cover_style": "typo", "cover_motif": "<motívum>", "color": "#…". Generátor: `scripts/cover_typo.py` (build_book.py + hardcover_cover.py hívja). Minta: `books/borito-minta-typo.png`.

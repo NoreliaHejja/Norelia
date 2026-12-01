@@ -56,8 +56,11 @@ def main(folder, Win, Hin):
     fs = ImageFont.truetype(FB, 54); sl = wrapt(b.get("cover_sub", b["subtitle"]), fs, bx1 - bx0 - 120)
     bh = 70 + len(tl) * 170 + len(sl) * 72 + 50
     ty0 = edge
-    ed = b.get("cover_style") == "editorial"
-    if ed:
+    ed = b.get("cover_style") in ("editorial", "typo")
+    if b.get("cover_style") == "typo":
+        sys.path.insert(0, str(ROOT / "scripts")); from cover_typo import front as ty_front
+        img.paste(ty_front(b["title"], b.get("cover_sub", b["subtitle"]), b["author"], b.get("cover_motif", "heart"), b["color"], W=fw, H=H, safe=edge, cx=int(TW * DPI / 2), side=hinge), (fx0, 0))
+    elif ed:
         sys.path.insert(0, str(ROOT / "scripts")); from cover_editorial import front as ed_front
         img.paste(ed_front(folder / "img" / "cover.png", b["title"], b.get("cover_sub", b["subtitle"]), b["author"], W=fw, H=H, safe=edge, cx=int(TW * DPI / 2), side=hinge), (fx0, 0))
     if not ed:
