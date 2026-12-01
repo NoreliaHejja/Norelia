@@ -128,3 +128,4 @@ Cél: a könyv valóban segítsen, és vigye tovább az olvasót a sorozat köve
 ## BORÍTÓ: „photo” (Nóra, 2026-12-01, referencia: „Helping Mom” – Michael Crawford; felülírja a typo-t, a typo a tartalék)
 - Teljes kifutó, VALÓSÁGHŰ fotó (film-hatás, természetes fény, arc nem látszik, a felső ~40% nyugodt, elmosott háttér), fent a szerző (Clara Linden), alatta nagy fehér talpas, nagybetűs cím, kis fehér alcím; csak enyhe árnyalás a szöveg mögött (nincs sötét sáv). Generátor: `scripts/cover_photo.py`.
 - book.json: "cover_style": "photo", "cover_prompt": "…" → kép: `books/<slug>/img/cover-photo.jpg` (nano_banana_2, 2:3, upscale 2k). Ha nincs fotó, a build a typo-borítót használja.
+- **3D látványterv (Nóra, 2026-12-01):** minden könyvhöz `python3 scripts/book_mockup_3d.py books/<slug>/out/ebook-cover.jpg bolt/pinek/konyvek/<név>-3d.jpg "#gerincszín" "#háttér"` (AI nélkül, perspektivikus előlap + gerinc + lapél + árnyék) → pin, Instagram, Amazon A+.
