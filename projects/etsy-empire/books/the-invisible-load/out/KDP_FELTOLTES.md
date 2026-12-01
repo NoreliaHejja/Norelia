@@ -8,7 +8,7 @@ Két külön feltöltés ugyanazzal az adattal: **Paperback** és **Kindle eBook
 | Title | Who Takes Care of Mom? |
 | Subtitle | A 30-Day Reset for Women Carrying the Invisible Load: Share the Mental Work, End the Quiet Burnout and Find Yourself Again |
 | Series | Gentle Life Guides |
-| Author (pen name) | Clara Whitfield |
+| Author (pen name) | Clara Linden |
 | Categories | Family & Relationships › Parenting › Motherhood / Self-Help › Stress Management / Family & Relationships › Marriage & Long Term Relationships |
 | Keywords (7) | mental load book; invisible load; mom burnout; default parent; household division of labor; marriage help for moms; self care for moms |
 | AI-generated content | **Yes** – Text: AI-assisted (edited); Images: AI-generated |
@@ -42,4 +42,4 @@ Start tonight with one page and a pen. Feel lighter by the weekend.
 
 This book is not a substitute for medical or psychological advice.
 
-(~9884 szó)
+(~9885 szó)

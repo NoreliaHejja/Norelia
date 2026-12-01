@@ -8,7 +8,7 @@ Három feltöltés ugyanazzal az adattal: **Paperback**, **Hardcover** és **Kin
 | Title | Ich wollte nicht schreien |
 | Subtitle | Ein liebevoller Begleiter für Mütter, die ihre Kinder über alles lieben und trotzdem laut werden: Ruhigere Tage, freundlichere Worte und die Versöhnung, die heilt |
 | Series | Gentle Life Guides |
-| Author (pen name) | Clara Whitfield |
+| Author (pen name) | Clara Linden |
 | Categories | Ratgeber › Familie › Erziehung / Ratgeber › Psychologie & Lebenshilfe › Gefühle / Ratgeber › Familie › Mutter & Kind |
 | Keywords (7) | nicht mehr schreien Kinder; Wut als Mutter; bedürfnisorientierte Erziehung Buch; gelassen erziehen; Erziehen ohne Schimpfen Ratgeber; Mama Ratgeber Geduld; Elternratgeber Wutanfall |
 | AI-generated content | **Yes** – Text: AI-assisted (edited); Images: AI-generated |
@@ -42,4 +42,4 @@ Stell dir einen Abend vor, an dem du die Ruhige bist. Fang heute mit einer Seite
 
 Dieses Buch ersetzt keine fachliche Hilfe. Wenn du in einer Krise bist, wende dich bitte an den Notruf 112 oder die TelefonSeelsorge (0800 111 0 111).
 
-(~23471 szó)
+(~23470 szó)

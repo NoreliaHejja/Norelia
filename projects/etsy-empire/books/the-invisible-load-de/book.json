@@ -4,7 +4,7 @@
  "title": "Und wer kümmert sich um Mama?",
  "subtitle": "Der 30-Tage-Neustart für Frauen, die den Mental Load tragen: Die unsichtbare Arbeit teilen, die stille Erschöpfung beenden und sich selbst wiederfinden",
  "cover_sub": "Für die Frau, die an alles denkt",
- "author": "Clara Whitfield",
+ "author": "Clara Linden",
  "series": "Gentle Life Guides",
  "price_paperback": "10.99 EUR",
  "price_kindle": "4.99 EUR",
@@ -33,5 +33,6 @@
   "Ratgeber › Partnerschaft & Beziehung"
  ],
  "series_key": "mom",
- "status": "kész"
+ "status": "kész",
+ "cover_style": "editorial"
 }

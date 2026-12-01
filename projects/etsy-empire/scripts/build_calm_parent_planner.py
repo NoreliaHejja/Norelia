@@ -57,7 +57,7 @@ def main():
     pg.append(f"""<div class="page">{page_head("Keep going", "You are not a bad parent", "heart")}
 <div class="box"><h3>Looking back after 30 days</h3>{L(4)}</div><div class="box"><h3>What my child noticed</h3>{L(3)}</div>
 <div class="card warm"><h3>Please note</h3><div class="mini">This planner is a self-help tool, not therapy or medical advice. If you feel you might hurt your child or yourself, get help now: US 988 (call or text) or Childhelp 1-800-422-4453; UK Samaritans 116 123; in an emergency call your local emergency number.</div></div>
-<div class="card warm" style="margin-bottom:.15in"><h3>Want the whole story?</h3><div class="mini">This planner is a companion to <b>I Didn't Mean to Yell</b> by Clara Whitfield (Gentle Life Guides), a gentle guide for parents who lose their temper and want to do better. Available on Amazon.</div></div>
+<div class="card warm" style="margin-bottom:.15in"><h3>Want the whole story?</h3><div class="mini">This planner is a companion to <b>I Didn't Mean to Yell</b> by Clara Linden (Gentle Life Guides), a gentle guide for parents who lose their temper and want to do better. Available on Amazon.</div></div>
 {footer(NAME, "For personal use only · © AureliaVenn")}</div>""")
     html = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{NAME}</title><link rel="stylesheet" href="../../assets/base.css"><style>{CSS}</style></head><body>{"".join(pg)}</body></html>'
     (OUT / f"{SLUG}.html").write_text(html, encoding="utf-8")

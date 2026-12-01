@@ -8,7 +8,7 @@ Két külön feltöltés ugyanazzal az adattal: **Paperback** és **Kindle eBook
 | Title | Und wer kümmert sich um Mama? |
 | Subtitle | Der 30-Tage-Neustart für Frauen, die den Mental Load tragen: Die unsichtbare Arbeit teilen, die stille Erschöpfung beenden und sich selbst wiederfinden |
 | Series | Gentle Life Guides |
-| Author (pen name) | Clara Whitfield |
+| Author (pen name) | Clara Linden |
 | Categories | Ratgeber › Familie › Mutter & Kind / Ratgeber › Psychologie & Lebenshilfe › Stress / Ratgeber › Partnerschaft & Beziehung |
 | Keywords (7) | Mental Load Buch; Mental Load Mutter; Erschöpfung Mutter; gerechte Arbeitsteilung Familie; Mama Burnout Ratgeber; Familienalltag organisieren; Selbstfürsorge für Mütter |
 | AI-generated content | **Yes** – Text: AI-assisted (edited); Images: AI-generated |
@@ -42,4 +42,4 @@ Fang heute Abend mit einem Blatt und einem Stift an.
 
 Dieses Buch ersetzt keine ärztliche oder psychologische Beratung.
 
-(~9375 szó)
+(~9376 szó)

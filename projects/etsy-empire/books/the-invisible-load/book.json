@@ -3,7 +3,7 @@
  "title": "Who Takes Care of Mom?",
  "subtitle": "A 30-Day Reset for Women Carrying the Invisible Load: Share the Mental Work, End the Quiet Burnout and Find Yourself Again",
  "cover_sub": "For the woman who remembers everything",
- "author": "Clara Whitfield",
+ "author": "Clara Linden",
  "series": "Gentle Life Guides",
  "price_paperback": "10.99",
  "price_kindle": "4.99",
@@ -32,5 +32,6 @@
   "Family & Relationships › Marriage & Long Term Relationships"
  ],
  "series_key": "mom",
- "status": "kész"
+ "status": "kész",
+ "cover_style": "editorial"
 }

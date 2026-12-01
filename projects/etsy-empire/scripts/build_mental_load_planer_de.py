@@ -48,7 +48,7 @@ def main():
     pg.append(f"""<div class="page">{page_head("Jeden Sonntag", "Familien-Check-in", "check")}
 <div class="two"><div class="box"><h3>Termine dieser Woche</h3>{L(5)}</div><div class="box"><h3>Wer übernimmt was diese Woche</h3>{L(5)}</div></div>
 <div class="box"><h3>Was gut lief</h3>{L(2)}</div><div class="box"><h3>Was wir nächste Woche ändern</h3>{L(2)}</div>
-<div class="card warm" style="margin-bottom:.15in"><h3>Mehr dazu?</h3><div class="mini">Dieser Planer begleitet das Buch <b>„Und wer kümmert sich um Mama?”</b> von Clara Whitfield (Gentle Life Guides), einen sanften Ratgeber zur unsichtbaren Last. Erhältlich bei Amazon.</div></div>
+<div class="card warm" style="margin-bottom:.15in"><h3>Mehr dazu?</h3><div class="mini">Dieser Planer begleitet das Buch <b>„Und wer kümmert sich um Mama?”</b> von Clara Linden (Gentle Life Guides), einen sanften Ratgeber zur unsichtbaren Last. Erhältlich bei Amazon.</div></div>
 {footer(NAME, "Nur für den privaten Gebrauch · © AureliaVenn")}</div>""")
     html = f'<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>{NAME}</title><link rel="stylesheet" href="../../assets/base.css"><style>{CSS}</style></head><body>{"".join(pg)}</body></html>'
     (OUT / f"{SLUG}.html").write_text(html, encoding="utf-8")

@@ -59,7 +59,7 @@ def main():
     pg.append(f"""<div class="page">{page_head("Every Sunday", "Weekly family check-in", "check")}
 <div class="two"><div class="box"><h3>This week's appointments</h3>{L(5)}</div><div class="box"><h3>Who owns what this week</h3>{L(5)}</div></div>
 <div class="box"><h3>What went well</h3>{L(2)}</div><div class="box"><h3>What we change next week</h3>{L(2)}</div>
-<div class="card warm" style="margin-bottom:.15in"><h3>Want the whole story?</h3><div class="mini">This planner is a companion to <b>Who Takes Care of Mom?</b> by Clara Whitfield (Gentle Life Guides), a gentle guide to the invisible load. Available on Amazon.</div></div>
+<div class="card warm" style="margin-bottom:.15in"><h3>Want the whole story?</h3><div class="mini">This planner is a companion to <b>Who Takes Care of Mom?</b> by Clara Linden (Gentle Life Guides), a gentle guide to the invisible load. Available on Amazon.</div></div>
 {footer(NAME, "For personal use only · © AureliaVenn")}</div>""")
     html = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{NAME}</title><link rel="stylesheet" href="../../assets/base.css"><style>{CSS}</style></head><body>{"".join(pg)}</body></html>'
     (OUT / f"{SLUG}.html").write_text(html, encoding="utf-8")

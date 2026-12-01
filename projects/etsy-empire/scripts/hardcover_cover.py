@@ -56,14 +56,19 @@ def main(folder, Win, Hin):
     fs = ImageFont.truetype(FB, 54); sl = wrapt(b.get("cover_sub", b["subtitle"]), fs, bx1 - bx0 - 120)
     bh = 70 + len(tl) * 170 + len(sl) * 72 + 50
     ty0 = edge
-    d.rounded_rectangle((bx0, ty0, bx1, ty0 + bh), 50, fill=(255, 252, 245))
-    y = ty0 + 55
-    for t in tl: d.text(((bx0 + bx1) // 2, y), t, font=ft, fill="#1F2A44", anchor="ma"); y += 170
-    for t in sl: d.text(((bx0 + bx1) // 2, y), t, font=fs, fill=color, anchor="ma"); y += 72
-    cx = (bx0 + bx1) // 2
-    ab1 = H - edge; ab0 = ab1 - int(.45 * DPI)
-    d.rounded_rectangle((cx - 560, ab0, cx + 560, ab1), 40, fill=(255, 252, 245))
-    d.text((cx, (ab0 + ab1) // 2), b["author"].upper(), font=ImageFont.truetype(FB, 70), fill="#1F2A44", anchor="mm")
+    ed = b.get("cover_style") == "editorial"
+    if ed:
+        sys.path.insert(0, str(ROOT / "scripts")); from cover_editorial import front as ed_front
+        img.paste(ed_front(folder / "img" / "cover.png", b["title"], b.get("cover_sub", b["subtitle"]), b["author"], W=fw, H=H, safe=edge, cx=int(TW * DPI / 2), side=hinge), (fx0, 0))
+    if not ed:
+      d.rounded_rectangle((bx0, ty0, bx1, ty0 + bh), 50, fill=(255, 252, 245))
+      y = ty0 + 55
+      for t in tl: d.text(((bx0 + bx1) // 2, y), t, font=ft, fill="#1F2A44", anchor="ma"); y += 170
+      for t in sl: d.text(((bx0 + bx1) // 2, y), t, font=fs, fill=color, anchor="ma"); y += 72
+      cx = (bx0 + bx1) // 2
+      ab1 = H - edge; ab0 = ab1 - int(.45 * DPI)
+      d.rounded_rectangle((cx - 560, ab0, cx + 560, ab1), 40, fill=(255, 252, 245))
+      d.text((cx, (ab0 + ab1) // 2), b["author"].upper(), font=ImageFont.truetype(FB, 70), fill="#1F2A44", anchor="mm")
     # hátsó borító szövege
     bxl, bxr = edge, sx0 - hinge
     y = edge + int(.2 * DPI); fr = ImageFont.truetype(FR, 46)

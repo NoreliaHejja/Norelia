@@ -106,7 +106,7 @@ def backmatter(b, folder: Path) -> str:
     for k, v in S.items():
         if k != key and k not in me.get("next", []):
             out.append(f"- {t(k)}: {v['hook_' + L]}")
-    out += ["", ("Alle Bände findest du auf Amazon unter „Clara Whitfield“." if de else "You can find every guide on Amazon by searching for \"Clara Whitfield\"."), "",
+    out += ["", ("Alle Bände findest du auf Amazon unter „Gentle Life Guides“." if de else "You can find every guide on Amazon by searching for \"Gentle Life Guides\"."), "",
             "## Eine kleine Bitte" if de else "## A Small Favor", "",
             ("Wenn dir auch nur eine Seite dieses Buches geholfen hat, würdest du eine ehrliche Bewertung auf Amazon hinterlassen? Es dauert eine Minute und hilft anderen Menschen, ein Buch zu finden, das ihnen vielleicht auch hilft." if de else
              "If even one page of this book helped you, would you consider leaving an honest review on Amazon? It takes a minute, and it helps someone else find a book that might help them too."),
@@ -182,18 +182,23 @@ def cover(folder: Path, b, pages, art: Path):
         return o + [c]
     SAFE = 0.5  # KDP: szöveg min. 0,125 in-re a vágóéltől; mi 0,5 in-t tartunk (Nóra, 2026-11-17)
     m = int((0.125 + SAFE) * DPI); bx0, bx1 = fx0 + m, W - m
+    ed = b.get("cover_style") == "editorial"  # Nóra, 2026-12-01: teljes kép, talpas cím, doboz nélkül
+    if ed:
+        sys.path.insert(0, str(ROOT / "scripts")); from cover_editorial import front as ed_front
+        img.paste(ed_front(art, b["title"], b.get("cover_sub", b["subtitle"]), b["author"], W=fw, H=Hh, safe=m, cx=int(TW * DPI / 2), side=int(SAFE * DPI)), (fx0, 0))
     ft = ImageFont.truetype(FX, 150); tl = wrap(b["title"], ft, bx1 - bx0 - 100)
     fs = ImageFont.truetype(FB, 54); sl = wrap(b.get("cover_sub", b["subtitle"]), fs, bx1 - bx0 - 120)
     bh = 70 + len(tl) * 170 + len(sl) * 72 + 50
     ty0 = int((0.125 + SAFE) * DPI)
-    d.rounded_rectangle((bx0, ty0, bx1, ty0 + bh), 50, fill=(255, 252, 245))
-    y = ty0 + 55
-    for t in tl: d.text(((bx0 + bx1) // 2, y), t, font=ft, fill="#1F2A44", anchor="ma"); y += 170
-    for t in sl: d.text(((bx0 + bx1) // 2, y), t, font=fs, fill=color, anchor="ma"); y += 72
-    fa = ImageFont.truetype(FB, 70)
-    ab1 = Hh - int((0.125 + SAFE) * DPI); ab0 = ab1 - int(.45 * DPI)
-    d.rounded_rectangle((fx0 + fw // 2 - 560, ab0, fx0 + fw // 2 + 560, ab1), 40, fill=(255, 252, 245))
-    d.text((fx0 + fw // 2, (ab0 + ab1) // 2), b["author"].upper(), font=fa, fill="#1F2A44", anchor="mm")
+    if not ed:
+        d.rounded_rectangle((bx0, ty0, bx1, ty0 + bh), 50, fill=(255, 252, 245))
+        y = ty0 + 55
+        for t in tl: d.text(((bx0 + bx1) // 2, y), t, font=ft, fill="#1F2A44", anchor="ma"); y += 170
+        for t in sl: d.text(((bx0 + bx1) // 2, y), t, font=fs, fill=color, anchor="ma"); y += 72
+        fa = ImageFont.truetype(FB, 70)
+        ab1 = Hh - int((0.125 + SAFE) * DPI); ab0 = ab1 - int(.45 * DPI)
+        d.rounded_rectangle((fx0 + fw // 2 - 560, ab0, fx0 + fw // 2 + 560, ab1), 40, fill=(255, 252, 245))
+        d.text((fx0 + fw // 2, (ab0 + ab1) // 2), b["author"].upper(), font=fa, fill="#1F2A44", anchor="mm")
     bx = int((0.125 + SAFE + .05) * DPI); y = int((0.125 + SAFE + .2) * DPI); fr = ImageFont.truetype(FR, 46)
     for para in b["back"].split("|"):
         for t in wrap(para, fr, int((TW - 2 * SAFE - 0.1) * DPI)): d.text((bx, y), t, font=fr, fill="white"); y += 66

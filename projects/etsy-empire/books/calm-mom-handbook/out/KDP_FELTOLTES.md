@@ -8,7 +8,7 @@ Három feltöltés ugyanazzal az adattal: **Paperback**, **Hardcover** és **Kin
 | Title | I Didn't Mean to Yell |
 | Subtitle | A Gentle Guide for Moms Who Love Their Kids Fiercely and Lose Their Temper Anyway: Calmer Days, Kinder Words and the Repair That Heals |
 | Series | Gentle Life Guides |
-| Author (pen name) | Clara Whitfield |
+| Author (pen name) | Clara Linden |
 | Categories | Family & Relationships › Parenting › General / Self-Help › Anger Management / Family & Relationships › Parenting › Motherhood |
 | Keywords (7) | how to stop yelling at kids; mom rage; gentle parenting book; calm parenting; yell less love more; parenting books for moms; positive discipline |
 | AI-generated content | **Yes** – Text: AI-assisted (edited); Images: AI-generated |
@@ -42,4 +42,4 @@ Imagine a bedtime where you're the calm one. Start with one page tonight.
 
 This book is not a substitute for professional help. If you are in crisis, please contact your local emergency number or a crisis line.
 
-(~24164 szó)
+(~24163 szó)

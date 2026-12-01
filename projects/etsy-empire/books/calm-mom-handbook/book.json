@@ -3,7 +3,7 @@
  "title": "I Didn't Mean to Yell",
  "subtitle": "A Gentle Guide for Moms Who Love Their Kids Fiercely and Lose Their Temper Anyway: Calmer Days, Kinder Words and the Repair That Heals",
  "cover_sub": "For every mom who loves fiercely and snaps anyway",
- "author": "Clara Whitfield",
+ "author": "Clara Linden",
  "series": "Gentle Life Guides",
  "price_paperback": "14.99",
  "price_kindle": "5.99",
@@ -38,5 +38,6 @@
  ],
  "series_key": "yell",
  "status": "kész",
- "price_hardcover": "22.99"
+ "price_hardcover": "22.99",
+ "cover_style": "editorial"
 }

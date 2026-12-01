@@ -1,6 +1,6 @@
 # Gentle Life Guides – tartalmas (high-content) könyvsorozat
 
-Nóra döntése (2026-11-12): angol (német fordítás jan.-tól), 6x9 papírkönyv ff belívvel + Kindle EPUB színes képekkel, írói álnév: **Clara Whitfield**, sorozat: **Gentle Life Guides**. Cél 90–120 oldal / könyv.
+Nóra döntése (2026-11-12): angol (német fordítás jan.-tól), 6x9 papírkönyv ff belívvel + Kindle EPUB színes képekkel, írói álnév: ~~Clara Whitfield~~ → **Clara Linden** (Nóra, 2026-12-01; a Whitfield név foglalt; a már kiadott Still Lit / Noch brennt das Licht / Wonder / Staunen Whitfield néven maradnak), sorozat: **Gentle Life Guides**. Cél 90–120 oldal / könyv.
 
 ## Minőségi szabályok
 - Célterjedelem: **12 000–16 000 szó** könyvenként (+ munkalapok, napló). 10 000 szó alatt NEM kész.
@@ -119,4 +119,4 @@ Cél: a könyv valóban segítsen, és vigye tovább az olvasót a sorozat köve
 - Teljes kifutó kép, NINCS fehér doboz. Fent sötét átmenet, rajta nagy, talpas, NAGYBETŰS cím (Caladea Bold), vékony arany vonal, kis talpas alcím; alul ritkított szerzőnév. Generátor: `scripts/cover_editorial.py` (minta: `books/borito-minta-editorial.png`).
 - Kép: lehetőleg FOTÓREALISZTIKUS, meleg fényű jelenet (nano_banana_2, 2:3), a felső 35% nyugodt, sötétebb háttér (fal, ég, ablak) a címnek; prompt: „photorealistic editorial book cover photograph, calm empty upper third for title”.
 - Tanulság (Aurelia Venn Publishing, 2026-12-01): a szép borító elad, de ha a belső nem teljesíti az ígéretet, 3 csillag jön → a borító csak azt ígérje, ami a belívben van.
-- Szerzői név: a „Clara Whitfield” foglalt (gyógynövényes AI-könyvek, B0DTYGPCW5) → új álnév kell, Nóra választja (jelöltek: Clara Linden, Lena Ashford, Hanna Wilder, Clara Wren). Az „Aurelia Venn” név könyvszerzőként ne legyen (idegen „Aurelia Venn Publishing” gyenge értékelésekkel).
+- Szerzői név: a „Clara Whitfield” foglalt (gyógynövényes AI-könyvek, B0DTYGPCW5) → ÚJ ÁLNÉV: **Clara Linden** (Nóra, 2026-12-01); minden új és még fel nem töltött könyv "author": "Clara Linden", "cover_style": "editorial". Az „Aurelia Venn” név könyvszerzőként ne legyen (idegen „Aurelia Venn Publishing” gyenge értékelésekkel).

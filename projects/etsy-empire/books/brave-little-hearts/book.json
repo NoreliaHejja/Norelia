@@ -3,7 +3,7 @@
  "title": "Brave Little Hearts",
  "subtitle": "How to Help Your Anxious Child Feel Safe, Name Their Worries and Grow Courage One Small Step at a Time (Ages 4–10)",
  "cover_sub": "For every parent of a big-hearted worrier",
- "author": "Clara Whitfield",
+ "author": "Clara Linden",
  "series": "Gentle Life Guides",
  "price_paperback": "15.99",
  "price_hardcover": "23.99",
@@ -20,5 +20,6 @@
   "04-back.md"
  ],
  "series_key": "brave",
- "status": "folyamatban 1/3"
+ "status": "folyamatban 1/3",
+ "cover_style": "editorial"
 }
