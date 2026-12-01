@@ -40,6 +40,7 @@
   "Ratgeber › Familie › Mutter & Kind"
  ],
  "status": "kész",
- "cover_style": "typo",
- "cover_motif": "heart"
+ "cover_style": "photo",
+ "cover_motif": "heart",
+ "cover_prompt": "Photorealistic book cover photograph, natural documentary style, shot on 50mm film: a young mother seen from behind, kneeling on a sunlit kitchen floor hugging her small child, warm golden late-afternoon window light, soft natural colors, real skin and fabric texture, slight film grain. The upper 40 percent of the frame is calm, softly out of focus (sky, trees, window or wall) for a title. No text, no logos, faces not visible."
 }

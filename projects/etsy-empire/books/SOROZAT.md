@@ -124,3 +124,7 @@ Cél: a könyv valóban segítsen, és vigye tovább az olvasót a sorozat köve
 ## BORÍTÓ: „typo” (Nóra, 2026-12-01, felülírja az editorialt): „ne legyen sötét a teteje, könyvborítósabb, ne legyen AI-hatása”
 - Világos papírhatású háttér, felül vékony színsáv + „A GENTLE LIFE GUIDE”, nagy talpas cím (utolsó sor a könyv színében), vonal, dőlt alcím, egyszerű vonalas motívum (heart / sprig / star / candle / house), szerző alul. AI-kép a borítón NINCS.
 - book.json: "cover_style": "typo", "cover_motif": "<motívum>", "color": "#…". Generátor: `scripts/cover_typo.py` (build_book.py + hardcover_cover.py hívja). Minta: `books/borito-minta-typo.png`.
+
+## BORÍTÓ: „photo” (Nóra, 2026-12-01, referencia: „Helping Mom” – Michael Crawford; felülírja a typo-t, a typo a tartalék)
+- Teljes kifutó, VALÓSÁGHŰ fotó (film-hatás, természetes fény, arc nem látszik, a felső ~40% nyugodt, elmosott háttér), fent a szerző (Clara Linden), alatta nagy fehér talpas, nagybetűs cím, kis fehér alcím; csak enyhe árnyalás a szöveg mögött (nincs sötét sáv). Generátor: `scripts/cover_photo.py`.
+- book.json: "cover_style": "photo", "cover_prompt": "…" → kép: `books/<slug>/img/cover-photo.jpg` (nano_banana_2, 2:3, upscale 2k). Ha nincs fotó, a build a typo-borítót használja.

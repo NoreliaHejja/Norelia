@@ -33,6 +33,7 @@
  ],
  "series_key": "mom",
  "status": "kész",
- "cover_style": "typo",
- "cover_motif": "sprig"
+ "cover_style": "photo",
+ "cover_motif": "sprig",
+ "cover_prompt": "Photorealistic book cover photograph, natural documentary style, shot on 50mm film: a woman seen from behind at a kitchen table in the evening with a cup of tea, a fridge covered with family notes softly blurred, warm lamp light, soft natural colors, real skin and fabric texture, slight film grain. The upper 40 percent of the frame is calm, softly out of focus (sky, trees, window or wall) for a title. No text, no logos, faces not visible."
 }

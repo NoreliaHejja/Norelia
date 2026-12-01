@@ -56,8 +56,12 @@ def main(folder, Win, Hin):
     fs = ImageFont.truetype(FB, 54); sl = wrapt(b.get("cover_sub", b["subtitle"]), fs, bx1 - bx0 - 120)
     bh = 70 + len(tl) * 170 + len(sl) * 72 + 50
     ty0 = edge
-    ed = b.get("cover_style") in ("editorial", "typo")
-    if b.get("cover_style") == "typo":
+    ed = b.get("cover_style") in ("editorial", "typo", "photo")
+    photo = folder / "img" / "cover-photo.jpg"
+    if b.get("cover_style") == "photo" and photo.exists():  # fotós borító, „Helping Mom” minta (Nóra, 2026-12-01)
+        sys.path.insert(0, str(ROOT / "scripts")); from cover_photo import front as ph_front
+        img.paste(ph_front(photo, b["title"], b.get("cover_sub", b["subtitle"]), b["author"], W=fw, H=H, safe=edge, cx=int(TW * DPI / 2), side=hinge), (fx0, 0))
+    elif b.get("cover_style") in ("typo", "photo"):
         sys.path.insert(0, str(ROOT / "scripts")); from cover_typo import front as ty_front
         img.paste(ty_front(b["title"], b.get("cover_sub", b["subtitle"]), b["author"], b.get("cover_motif", "heart"), b["color"], W=fw, H=H, safe=edge, cx=int(TW * DPI / 2), side=hinge), (fx0, 0))
     elif ed:
