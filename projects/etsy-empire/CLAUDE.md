@@ -24,6 +24,10 @@ Termék nyelve: US English. Riport Nórának: magyarul, tömören.
 - **Árak:** bestseller kitek 5,99 €, csomag 9,99 € (Christmas Kindness Mega Bundle #4628243037). Cél: decemberben pozitív Etsy-egyenleg.
 - **Ribblr** (horgolásminták 2. csatornája, Nóra tölti fel): csomag `bolt/ribblr/`.
 
+## SOCIAL: TIKTOK AZ ELSŐDLEGES (Nóra, 2026-12-01)
+- A social csatorna a **TikTok**: napi 2 függőleges (9:16) videó Emily-rutinban (18:30, 21:30), IG/FB Reel keresztposzttal. A Pinterest háttércsatorna, napi 1 pin. Karácsony után 2027-es tervezők, dec. 16-tól Valentin.
+- Minden új termékvideó 9:16-ban is készüljön (vagy ffmpeg-gel 1:1-ből elmosott háttérrel).
+
 ## ÉLETTEL TELI KÉPEK + VIDEÓ (Nóra, 2026-11-29) – felülírja a 2026-11-22-es „csak a termék, tiszta háttér” borítószabályt
 - „Most minden termék egysíkú lett.” → Minden új és minden fogyó/hirdetett termékhez: **2 életképes AI-fotó** (Higgsfield nano_banana_2, a termék saját képe image_references-ként: gyerekek/család/osztály használja a kinyomtatott lapokat, meleg, szezonális hangulat) **+ 1 rövid videó** (seedance_2_5, omni_reference, start_image = a legjobb életkép, 6 s, 720p, hang nélkül, 1:1; ≈ 42 kredit). A Higgsfield-kreditek erre valók.
 - Elhelyezés: az 1. kép marad (bestseller és futó borító-teszt miatt), az életképek a 2–3. helyre, a videó az Etsy listing-videóba (`POST /shops/{shop}/listings/{id}/videos`).
