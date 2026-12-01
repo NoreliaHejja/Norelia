@@ -27,7 +27,7 @@ def main():
     c = Image.new("RGB", (2000, 2000), BG); d = ImageDraw.Draw(c)
     d.text((1000, 140), "What's included", font=ImageFont.truetype(FB, 86), fill=RED, anchor="mm")
     items = ["PDF pattern in English (US terms)", "PDF pattern in German (Deutsch)", "UK + Hungarian abbreviation table", "Stitch count for every round",
-             f'Hook: {p["hook"]}', f'Size: {p["size_en"].split(" with")[0]}', f'Skill level: {p["level_en"]}']
+             f'Hook: {p["hook"]}', f'Size: {p["size_en"].split(" with")[0].rstrip(",")}', f'Skill level: {p["level_en"]}']
     for i, t in enumerate(items): d.text((200, 380 + i * 190), "✓  " + t, font=ImageFont.truetype(FR, 58), fill=(40, 40, 40))
     c.save(k / "03-included.jpg", quality=92); print("OK", k)
 

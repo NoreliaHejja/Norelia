@@ -86,7 +86,7 @@ def upload(folder: Path, data: dict) -> str:
 
         nice = e["title"].split(",")[0].translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss", "Ä": "Ae", "Ö": "Oe", "Ü": "Ue"})).replace("?", "").replace("&", "and").strip().replace(" ", "-")[:40].rstrip("-")  # Etsy: túl hosszú fájlnév → 400 (2026-11-18)
         for f in data.get("files", []):
-            fname = (Path(f).name if f.endswith(".png") else
+            fname = (Path(f).name if f.endswith((".png", ".xlsx", ".docx")) else  # Office-fájl: eredeti név (2026-12-01)
                      (f"{nice}-English.zip" if f.endswith("-English.zip") else f"{nice}-Deutsch.zip" if f.endswith("-Deutsch.zip") else f"{nice}-US-Letter.zip" if f.endswith("-US-Letter.zip") else f"{nice}-A4.zip" if f.endswith("-A4.zip") else f"{nice}-PNG-files.zip") if f.endswith(".zip") else
                      f"{nice}-A4.pdf" if f.endswith("-A4.pdf") else
                      f"{nice}-Hyperlinked.pdf" if data.get("digital_planner") else  # kattintható tervező (2026-12-01)
