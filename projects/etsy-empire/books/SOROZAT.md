@@ -114,3 +114,9 @@ Cél: a könyv valóban segítsen, és vigye tovább az olvasót a sorozat köve
 - **Keménytáblás borító (2026-11-17):** a 6x9-es keménytáblás tábla-mérete a KDP-nél 6.14x9.21 (80 oldal: 13,944 × 10,417 in); a generátor ezt automatikusan kezeli. `python3 scripts/hardcover_cover.py books/<slug> <W> <H>` – W×H a KDP-től (hibaüzenet vagy Cover Calculator); ráhajtás = (H − trim_h)/2, gerinc a maradék; szöveg ≥ ráhajtás + 0,5 in a széltől és ≥ 0,65 in a gerinctől. Noch brennt das Licht (81 old.): 13,946 × 10,417 in.
 - **Oldalszám/lábléc (2026-11-17):** min. 0,5 in-re a lap aljától (0,25 in-nél a keménytáblás Print Previewer „text outside the margins” hibát ad); a kdp_check 0,45 in-es szélső sávot ellenőriz.
 - **Előlap:** cím- és szerzőmező ≥0,5 in-re a vágóéltől (a szerzőmező alja is).
+
+## ÚJ BORÍTÓSTÍLUS: „editorial” (Nóra, 2026-12-01; minta: a jól eladó, fotós borítójú könyvek)
+- Teljes kifutó kép, NINCS fehér doboz. Fent sötét átmenet, rajta nagy, talpas, NAGYBETŰS cím (Caladea Bold), vékony arany vonal, kis talpas alcím; alul ritkított szerzőnév. Generátor: `scripts/cover_editorial.py` (minta: `books/borito-minta-editorial.png`).
+- Kép: lehetőleg FOTÓREALISZTIKUS, meleg fényű jelenet (nano_banana_2, 2:3), a felső 35% nyugodt, sötétebb háttér (fal, ég, ablak) a címnek; prompt: „photorealistic editorial book cover photograph, calm empty upper third for title”.
+- Tanulság (Aurelia Venn Publishing, 2026-12-01): a szép borító elad, de ha a belső nem teljesíti az ígéretet, 3 csillag jön → a borító csak azt ígérje, ami a belívben van.
+- Szerzői név: a „Clara Whitfield” foglalt (gyógynövényes AI-könyvek, B0DTYGPCW5) → új álnév kell, Nóra választja (jelöltek: Clara Linden, Lena Ashford, Hanna Wilder, Clara Wren). Az „Aurelia Venn” név könyvszerzőként ne legyen (idegen „Aurelia Venn Publishing” gyenge értékelésekkel).
