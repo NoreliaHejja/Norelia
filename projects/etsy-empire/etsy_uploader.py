@@ -89,6 +89,7 @@ def upload(folder: Path, data: dict) -> str:
             fname = (Path(f).name if f.endswith(".png") else
                      (f"{nice}-English.zip" if f.endswith("-English.zip") else f"{nice}-Deutsch.zip" if f.endswith("-Deutsch.zip") else f"{nice}-US-Letter.zip" if f.endswith("-US-Letter.zip") else f"{nice}-A4.zip" if f.endswith("-A4.zip") else f"{nice}-PNG-files.zip") if f.endswith(".zip") else
                      f"{nice}-A4.pdf" if f.endswith("-A4.pdf") else
+                     f"{nice}-Hyperlinked.pdf" if data.get("digital_planner") else  # kattintható tervező (2026-12-01)
                      {"-EN.pdf": f"{nice}-English.pdf", "-DE.pdf": f"{nice}-Deutsch.pdf", "-HU.pdf": f"{nice}-Magyar.pdf"}.get(f[-7:], f"{nice}-US-Letter.pdf"))  # nyelvi utótag (2026-11-29)
             with open(folder / f, "rb") as fh:
                 r = requests.post(f"{API}/shops/{shop}/listings/{listing_id}/files", headers=h,
