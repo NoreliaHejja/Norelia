@@ -36,7 +36,8 @@ Csomagok: `projects/etsy-empire/books/_zip/2026-11-23/` (ha a konténer újraind
 | 9 | Familienplaner 2027 | amazon.de | januári csúcs | nov. 24–30 | ☐ |
 | 10 | 2027 Family Planner | amazon.com | januári csúcs | nov. 24–30 | ☐ |
 | 11–15 | I Didn't Mean to Yell (EN), Busy Family Planner DE, Large Print Word Search, Self-Compassion Journal, Pet Care Journal | – | örökzöld | dec. 1–7 | ☐ |
-| később | Haustier-Gesundheitsheft, Who Takes Care of Mom?, Brave Little Hearts + DE-k | – | örökzöld | dec. 8-tól | ☐ |
+| 16–20 | **Brave Little Hearts (EN, kész: _zip/brave-en-kdp.zip)**, I Didn't Mean to Yell DE, The Invisible Load (EN+DE), Haustier-Gesundheitsheft | amazon.com/.de | örökzöld; jan. iskolakezdés | dec. 8–14 | ☐ |
+| később | Who Takes Care of Mom?, Kleine mutige Herzen (Brave DE) | – | örökzöld | dec. 15-től | ☐ |
 
 Ami már fent van (Nóra jelöli): ______________________________
 
