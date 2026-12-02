@@ -42,4 +42,4 @@ Imagine a bedtime where you're the calm one. Start with one page tonight.
 
 This book is not a substitute for professional help. If you are in crisis, please contact your local emergency number or a crisis line.
 
-(~24163 szó)
+(~24161 szó)

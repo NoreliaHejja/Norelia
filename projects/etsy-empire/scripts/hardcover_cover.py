@@ -86,6 +86,20 @@ def main(folder, Win, Hin):
     bxe, bye = sx0 - hinge, H - edge
     assert y < bye - int(1.2 * DPI) - 30, "HIBA: a hátsó szöveg belelóg a vonalkód-területbe"
     d.rectangle((bxe - int(2 * DPI), bye - int(1.2 * DPI), bxe, bye), fill="white")
+    # gerincfelirat (Nóra, 2026-12-02: „ha elég vastag, a gerincen is legyen cím és szerző”):
+    # felülről lefelé olvasható; cím fent, szerző lent; 0,1 in szabad hely a gerinc két szélén, a ráhajtás + 0,5 in-en belül
+    if spine >= 0.3:
+        sp = Image.new("RGB", (H, sx1 - sx0), color); sd = ImageDraw.Draw(sp)
+        fh = min(int((spine - 0.2) * DPI * 0.62), int(0.32 * DPI))
+        ftt, fta = ImageFont.truetype(FX, fh), ImageFont.truetype(FB, int(fh * 0.75))
+        cy = sp.height // 2; top, bot = edge, H - edge
+        sd.text((bot, cy), b["author"].upper(), font=fta, fill="white", anchor="rm")
+        aw = sd.textlength(b["author"].upper(), font=fta)
+        title = b["title"].upper()
+        while sd.textlength(title, font=ftt) > (bot - top) - aw - int(0.4 * DPI) and ftt.size > 20:
+            ftt = ImageFont.truetype(FX, ftt.size - 2)
+        sd.text((top, cy), title, font=ftt, fill="white", anchor="lm")
+        img.paste(sp.rotate(-90, expand=True), (sx0, 0))
     od = folder / "out"
     img.save(od / "cover-hardcover.pdf", "PDF", resolution=DPI)
     # oldalméret pontosan a KDP által kért W x H (a pixelkerekítés miatti 0,001 in eltérés nélkül)

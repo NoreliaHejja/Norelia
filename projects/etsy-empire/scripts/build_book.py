@@ -216,7 +216,9 @@ def cover(folder: Path, b, pages, art: Path):
     d.rectangle((bxe - int(2 * DPI), bye - int(1.2 * DPI), bxe, bye), fill="white")
     if pages >= 100:  # KDP: gerincszöveg csak 100+ oldaltól, 0,0625 in szabad hellyel mindkét oldalon (Nóra, 2026-11-14)
         sp = Image.new("RGB", (Hh, int(spine * DPI)), color); sd = ImageDraw.Draw(sp)
-        sd.text((Hh // 2, sp.height // 2), f"{b['title'].upper()}   ·   {b['author'].upper()}", font=ImageFont.truetype(FB, int((spine - 0.14) * DPI * 0.95)), fill="white", anchor="mm")
+        fsz = int((spine - 0.14) * DPI * 0.95); cy = sp.height // 2; top, bot = int((0.125 + SAFE) * DPI), Hh - int((0.125 + SAFE) * DPI)
+        sd.text((bot, cy), b["author"].upper(), font=ImageFont.truetype(FB, int(fsz * 0.8)), fill="white", anchor="rm")  # szerző lent, cím fent (Nóra, 2026-12-02)
+        sd.text((top, cy), b["title"].upper(), font=ImageFont.truetype(FB, fsz), fill="white", anchor="lm")
         img.paste(sp.rotate(-90, expand=True), (fx0 - int(spine * DPI), 0))
     od = folder / "out"
     img.save(od / "cover.pdf", "PDF", resolution=DPI)
