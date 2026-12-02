@@ -1,6 +1,5 @@
 # Chapter 3: The Alarm in Your Child's Body
 
-![](ch3.jpg)
 
 When your child panics about a spider on the wall, it is tempting to think they are being dramatic. They aren't. Something real is happening in their body, and it is the same thing that happens to you when you hear brakes screech behind you on the road. Understanding it changes how you respond, and once your child understands it too, many children start to feel less afraid of the fear itself.
 
@@ -107,7 +106,6 @@ That's what progress looks like at the start. Not a cured fear, just one small m
 
 # Chapter 4: The Reassurance Trap
 
-![](ch4.jpg)
 
 This is the chapter many parents find hardest to read, because it asks you to change some of the most loving things you do. Stay with me. It is also the chapter that changes the most.
 
@@ -228,7 +226,6 @@ Circle one medium item. That's your first change.
 
 # Chapter 5: What to Say When Your Child Is Scared
 
-![](ch5.jpg)
 
 You have the idea now: acceptance plus confidence, body first and words second, no endless reassurance. This chapter turns those ideas into everyday language. When you are tired and your child is upset, you won't have time to think up the perfect sentence. So here are sentences to borrow.
 

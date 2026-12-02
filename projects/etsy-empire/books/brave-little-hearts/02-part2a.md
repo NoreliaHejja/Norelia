@@ -145,7 +145,6 @@ Write the top three on a card and put it in the calm box. Those are your child's
 
 # Chapter 7: Worry Time and the Worry Monster
 
-![](ch7.jpg)
 
 In Chapter 1 you started Worry Time. This chapter makes it stronger. It also introduces a playful idea many families love: giving the worry a character, so your child can talk back to it.
 

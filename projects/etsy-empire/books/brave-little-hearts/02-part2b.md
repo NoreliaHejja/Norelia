@@ -1,6 +1,5 @@
 # Chapter 8: The Bravery Ladder
 
-![](ch8.jpg)
 
 If you take only one tool from this book, take this one. Gradually facing fears, in small planned steps, is at the heart of the approaches child psychologists use for anxiety. In therapy it's often called "exposure." With children it works best as a ladder: a set of small steps from "a little bit scary" to "the big goal," climbed one rung at a time.
 
@@ -136,7 +135,6 @@ Aim for practice three to five times a week, a few minutes each time. Short and 
 
 # Chapter 9: Thinking Like a Detective
 
-![](ch9.jpg)
 
 Anxious thoughts feel like facts. "I'll fail." "Nobody likes me." "Something bad will happen to Mom." Children over about six or seven can learn to treat these thoughts not as facts but as guesses, and to check the evidence like a detective. Younger children can benefit too, in simpler ways.
 
@@ -222,7 +220,6 @@ Use it at Worry Time two or three times a week. Keep the filled-in sheets; over 
 
 # Chapter 10: When Worry Looks Like Anger
 
-![](ch10.jpg)
 
 Not every anxious child looks anxious. Some look angry: they shout, slam doors, refuse, hit out or melt down over what seems like nothing. Parents and teachers often see "bad behavior" when the real driver is fear.
 

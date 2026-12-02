@@ -168,7 +168,6 @@ Write the numbers down. Most parents underestimate their progress. The child who
 
 # Chapter 2: Normal Worry or Something More?
 
-![](ch2.jpg)
 
 Every child is afraid of something. Fear of the dark, of monsters, of dogs, of thunder, of being away from mom or dad: these are part of growing up. So how do you know when your child's worries are just part of childhood and when they need more support?
 
