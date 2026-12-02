@@ -96,8 +96,9 @@
     {
      "label_en": "Top edge",
      "label_de": "Oberer Rand",
-     "en": "Join yarn at the top of one side. Ch 1, sc in each dc and each ch-1 space along all 4 sides (15 sc per side: 12 dc + 3 ch-1 spaces), join. Work 2 more rounds of sc. Fasten off.",
-     "de": "Garn oben an einer Seite anschlingen. 1 Lm, 1 fM in jedes Stb und jeden 1-Lm-Bogen an allen 4 Seiten (15 fM pro Seite: 12 Stb + 3 Lm-Bögen), schließen. Noch 2 Runden fM. Faden abschneiden."
+     "en": "Join yarn at the top of one side. Ch 1, sc in each dc, each ch-1 space and each corner ch-2 space along all 4 sides (17 sc per side: 12 dc + 3 ch-1 spaces + 2 corner spaces), join. (68 sc) Work 2 more rounds of sc. Fasten off.",
+     "de": "Garn oben an einer Seite anschlingen. 1 Lm, 1 fM in jedes Stb, jeden 1-Lm-Bogen und jeden 2-Lm-Eckbogen an allen 4 Seiten (17 fM pro Seite: 12 Stb + 3 Lm-Bögen + 2 Eckbögen), schließen. (68 fM) Noch 2 Runden fM. Faden abschneiden.",
+     "count": 68
     }
    ]
   }

@@ -15,8 +15,8 @@
  "size_hu": "kb. 20 × 20 cm",
  "size_en": "approx. 20 × 20 cm (8 × 8 in)",
  "hook": "4,5 mm",
- "gauge_hu": "15 fp = 10 cm",
- "gauge_en": "15 hdc = 10 cm (4 in)",
+ "gauge_hu": "15 fp és 11 sor = 10 cm",
+ "gauge_en": "15 hdc and 11 rows = 10 cm (4 in)",
  "materials": [
   {
    "text_hu": "Közepes vastagságú 100% pamutfonal, kb. 55 g",
@@ -58,15 +58,15 @@
      "de": "32 Lm anschlagen. 1 hStb in die 3. Lm ab Nadel und in jede weitere Lm. Wenden."
     },
     {
-     "label_hu": "2–26. sor",
-     "label_en": "Rows 2–26",
-     "hu": "2 lsz (nem számít szemnek), minden szembe 1 fp. Fordítsd meg. (25 sor)",
-     "en": "Ch 2 (does not count as a st), hdc in each st across. Turn. (25 rows)",
+     "label_hu": "2–22. sor",
+     "label_en": "Rows 2–22",
+     "hu": "2 lsz (nem számít szemnek), minden szembe 1 fp. Fordítsd meg. (21 sor) Akkor állj meg, amikor a darab olyan magas, mint amilyen széles, kb. 20 cm.",
+     "en": "Ch 2 (does not count as a st), hdc in each st across. Turn. (21 rows) Stop when the piece is as tall as it is wide, about 20 cm.",
      "count": 30,
      "prev": 30,
      "change": 0,
-     "label_de": "Reihen 2–26",
-     "de": "2 Lm (zählen nicht als Masche), 1 hStb in jede Masche. Wenden. (25 Reihen)"
+     "label_de": "Reihen 2–22",
+     "de": "2 Lm (zählen nicht als Masche), 1 hStb in jede Masche. Wenden. (21 Reihen) Aufhören, wenn das Stück so hoch wie breit ist, ca. 20 cm."
     }
    ],
    "title_de": "Spültuch"
@@ -142,5 +142,5 @@
  "tagline_de": "Gerade Reihen aus halben Stäbchen mit Rand. Ca. 1,5 Stunden.",
  "level_de": "2/6 – Anfänger",
  "size_de": "ca. 20 × 20 cm",
- "gauge_de": "15 hStb = 10 cm"
+ "gauge_de": "15 hStb und 11 Reihen = 10 cm"
 }

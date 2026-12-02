@@ -32,7 +32,7 @@ def coasters():
         [flat("Close", "Schließen", 6, "Fold flat and work 6 sc through both layers. Fasten off with a long tail.", "Flach legen und 6 fM durch beide Lagen häkeln. Langen Faden lassen.")]
     muzzle = rows([(*R(1), "mr", 6, "", ""), (*R(2), "incall", 0, "", ""),
                    (*R(3), "even", 0, "Sl st into the next st and fasten off with a long tail.", "1 Km in die nächste M, langen Faden lassen.")])
-    dog_ear = rows([(*R(1), "mr", 6, "", ""), (*R(2), "inc", 1, "", ""), (*R(3, 6), "even", 0, "(4 rounds)", "(4 Runden)")]) + \
+    dog_ear = rows([(*R(1), "mr", 6, "", ""), (*R(2), "inc", 2, "", ""), (*R(3, 6), "even", 0, "(4 rounds)", "(4 Runden)")]) + \
         [flat("Close", "Schließen", 4, "Fold flat and work 4 sc through both layers. Fasten off with a long tail.", "Flach legen und 4 fM durch beide Lagen häkeln. Langen Faden lassen.")]
     frog_eye = rows([(*R(1), "mr", 6, "Use white.", "In Weiß."), (*R(2), "incall", 0, "", ""),
                      (*R(3), "cc", ("green", "Grün"), "Sl st into the next st and fasten off with a long tail.", "1 Km in die nächste M, langen Faden lassen.")])

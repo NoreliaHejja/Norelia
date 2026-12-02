@@ -255,19 +255,19 @@
     {
      "label_en": "Round 2",
      "label_de": "Runde 2",
-     "en": "*Sc in the next 1 st, inc.* Repeat 3 times.",
-     "de": "*1 fM in die nächste M, 1 Zunahme.* 3-mal wiederholen.",
-     "count": 9,
+     "en": "*Sc in the next 2 sts, inc.* Repeat 2 times.",
+     "de": "*1 fM in die nächsten 2 M, 1 Zunahme.* 2-mal wiederholen.",
+     "count": 8,
      "prev": 6,
-     "change": 3
+     "change": 2
     },
     {
      "label_en": "Rounds 3–6",
      "label_de": "Runden 3–6",
      "en": "Sc in each st around. (4 rounds)",
      "de": "1 fM in jede M. (4 Runden)",
-     "count": 9,
-     "prev": 9,
+     "count": 8,
+     "prev": 8,
      "change": 0
     },
     {
