@@ -18,6 +18,16 @@ Termék nyelve: US English. Riport Nórának: magyarul, tömören.
 | Emily reel (9:16 felirat) | `scripts/reel_overlay.sh`; videókönyvtár: `marketing_szovegek/emily_videok.json` |
 | posztcsomag | `social_poster.py` |
 
+## ÚJ IRÁNY: ENGEDÉLYEZETT ÖRÖKZÖLD „RENDSZER-TERMÉKEK” (Nóra, 2026-12-02) – FELÜLÍR MINDEN LENTI RITMUST
+Ok: az Etsy 2026-10-22-i AI-szabálya (Seller Handbook „Important updates to AI use on Etsy”).
+- **TILOS (Etsy, Payhip, mindenhol):** AI-val írt **minta** (horgolás, kötés, varrás), **recept**, „hogyan csináld” útmutató/e-könyv, ötletgyűjtemény mint fő termék. Horgolás- és szabásminta-gyártás **leállítva**; a meglévő mintákat és a Toddler Recipe Cards-ot inaktiválni kell. Ribblr és TPT csatorna **ELVETVE** (mindkettő tiltja az AI-tartalmat).
+- **SZABAD (ezt gyártjuk):** eszköz, nem útmutató – tervező, követőlap, munkalap, táblázat/Excel/Sheets, sablon, kitölthető PDF, dátum nélküli (örökzöld). Ár 9,99–29,99 $, cél-átlag 15 $.
+- **Sor (rangsor):** 1) Családi otthonszervező rendszer 19,99 $ · 2) Dátum nélküli ADHD-barát digitális tervező 17,99 $ · 3) Háziállat egészségügyi füzet 9,99–12,99 $ (KDP papír is) · 4) Kisvállalkozói Excel-kitek (kutyasétáltatás/kisállat-felügyelet, otthoni gyerekfelügyelet, háztartási takarítás) 19,99–29,99 $ · 5) Óvodás előkészítő munkalap-csomag (teszt 9,99 $ → 19,99–24,99 $) · 6) Költségvetési táblázat 12,99 $. Napi: 2 örökzöld + 1 szezonális listing.
+- **Képek:** 1. kép = valódi PDF-előnézet (nem AI-életkép). AI-életkép csak AI-közléssel; valósághű AI-ember helyett inkább kéz nélküli, asztalon fekvő lapok (Kalifornia SB 1050, 2027-01-01-től jelölés kell). Fizikai (POD) terméknél az Etsy 2027 elejétől szerkesztetlen valódi fotót kér (POD-ra eltérő szabály: ellenőrizni).
+- **Feltöltés:** `etsy_uploader.py --feltolt` **--aktival NÉLKÜL** (piszkozat); Nóra élesít (robot-listing tilalom miatt). A 2026-11-10-i automatikus élesítési kivétel ezzel megszűnik.
+- **Csatornák:** Etsy (fő) + **Payhip** (saját bolt, 5%, EU-áfát intézi; TikTok/Pinterest link ide) + KDP (papír változat). Ugyanazokból a fájlokból.
+- **Leírás:** „Designed by AureliaVenn with the help of AI tools” + Nóra szerepe (válogat, ellenőriz, jóváhagy).
+
 ## RITMUS (Nóra, 2026-11-29) – felülírja a lenti listing-darabszámokat
 - **Napi 3 új listing**, csak keresett témában: következő szezon (jan.: New Year/téli/hóember-kit · febr.: Valentin · húsvét: nyuszi), + napi 1 horgolás. Egyedi, kevéssé keresett printable nincs. Ok: 98 listing nov.-ben ≈ 22 € díj, kevés hozam (`ceg/naplo.md` 11-29).
 - **Napi 5 Alura-optimalizálás** a legtöbbet megtekintett listingeken (top 50), Nóra jóváhagyta.

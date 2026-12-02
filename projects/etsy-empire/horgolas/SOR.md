@@ -1,5 +1,7 @@
 # Horgolásminta-sor
 
+> **LEÁLLÍTVA (Nóra, 2026-12-02):** az Etsy 2026-10-22-i szabálya tiltja az AI-val írt mintákat, a Ribblr is. Új minta csak saját/tesztelő által kidolgozott és valóban lefotózott darabbal. A meglévő 13 élő mintát inaktiválni kell.
+
 Állapot: `tesztre_var` → `tesztelés alatt (név, dátum)` → `javitas` → `kesz` (élesítve, Etsy #).
 Max. 6 minta lehet egyszerre `tesztre_var` állapotban.
 
