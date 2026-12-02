@@ -16,6 +16,7 @@ ABBR = {  # kulcs: (US, UK, DE, HU, EN magyarázat, DE magyarázat)
     "dc": ("dc", "tr", "Stb", "ep", "double crochet", "Stäbchen"),
     "tr": ("tr", "dtr", "DStb", "kp", "treble crochet (yarn over twice)", "Doppelstäbchen"),
     "sc2tog": ("sc2tog", "dc2tog", "2 fM zus abm", "2 rp összehorg.", "single crochet 2 together (decrease)", "2 feste Maschen zusammen abmaschen (Abnahme)"),
+    "sc3tog": ("sc3tog", "dc3tog", "3 fM zus abm", "3 rp összehorg.", "single crochet 3 together (double decrease)", "3 feste Maschen zusammen abmaschen"),
     "inc": ("inc", "inc", "zun", "szap.", "2 sc in the same stitch (increase)", "2 fM in eine Masche (Zunahme)"),
     "MR": ("MR", "MR", "MR", "varázsgyűrű", "magic ring", "Fadenring"),
     "st": ("st(s)", "st(s)", "M", "szem", "stitch(es)", "Masche(n)"),
@@ -24,7 +25,7 @@ ABBR = {  # kulcs: (US, UK, DE, HU, EN magyarázat, DE magyarázat)
 }
 ABBR_HU = {  # magyar rövidítés + magyarázat
     "ch": ("lsz", "láncszem"), "sl st": ("ksz", "kúszószem (hamis láncszem)"), "sc": ("rp", "rövidpálca"), "hdc": ("fp", "félpálca"),
-    "dc": ("ep", "egyráhajtásos pálca"), "tr": ("kp", "kétráhajtásos pálca"), "sc2tog": ("fogy", "fogyasztás: 2 rövidpálca összehorgolva"), "inc": ("szap", "szaporítás: 2 rövidpálca ugyanabba a szembe"),
+    "dc": ("ep", "egyráhajtásos pálca"), "tr": ("kp", "kétráhajtásos pálca"), "sc2tog": ("fogy", "fogyasztás: 2 rövidpálca összehorgolva"), "sc3tog": ("3fogy", "3 rövidpálca összehorgolva"), "inc": ("szap", "szaporítás: 2 rövidpálca ugyanabba a szembe"),
     "MR": ("vgy", "varázsgyűrű"), "st": ("szem", "szem(ek)"), "BLO": ("hsz", "csak a hátsó szálba"), "FLO": ("esz", "csak az elülső szálba"),
 }
 T = {

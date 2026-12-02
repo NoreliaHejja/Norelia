@@ -1,0 +1,361 @@
+{
+ "slug": "animal-face-coasters",
+ "statusz": "kesz",
+ "langs": [
+  "en",
+  "de"
+ ],
+ "name_en": "Funny Animal Face Coasters – Crochet Pattern",
+ "name_de": "Lustige Tiergesicht-Untersetzer – Häkelanleitung",
+ "tagline_en": "Four cheerful coasters in one pattern: cat, bear, dog and frog. A simple round base with ears, muzzles and embroidered faces. About 45 minutes each.",
+ "tagline_de": "Vier fröhliche Untersetzer in einer Anleitung: Katze, Bär, Hund und Frosch. Ein einfacher runder Untersetzer mit Ohren, Schnauzen und aufgestickten Gesichtern. Ca. 45 Minuten pro Stück.",
+ "level_en": "2/6 – Easy",
+ "level_de": "2/6 – Leicht",
+ "size_en": "approx. 11 cm (4.3 in) across, without ears, with worsted cotton and a 4 mm hook",
+ "size_de": "ca. 11 cm Durchmesser ohne Ohren, mit mittelstarkem Baumwollgarn und Häkelnadel 4 mm",
+ "hook": "4 mm (US G/6)",
+ "gauge_en": "Not critical. Work tightly so the coaster lies flat.",
+ "gauge_de": "Nicht entscheidend. Fest häkeln, damit der Untersetzer flach liegt.",
+ "materials": [
+  {
+   "text_en": "Worsted cotton yarn, about 20 g per coaster: grey or orange (cat), light brown (bear), cream (dog), green (frog); small amounts of white, cream, brown and pink",
+   "text_de": "Mittelstarkes Baumwollgarn, ca. 20 g pro Untersetzer: grau oder orange (Katze), hellbraun (Bär), creme (Hund), grün (Frosch); Reste in Weiß, Creme, Braun und Rosa"
+  },
+  {
+   "text_en": "Black yarn or embroidery thread for the faces, 4 mm hook, tapestry needle, stitch marker",
+   "text_de": "Schwarzes Garn oder Stickgarn für die Gesichter, Häkelnadel 4 mm, Wollnadel, Maschenmarkierer"
+  }
+ ],
+ "abbr": [
+  "ch",
+  "sl st",
+  "sc",
+  "inc",
+  "sc2tog",
+  "sc3tog",
+  "MR",
+  "st"
+ ],
+ "notes": [
+  {
+   "text_en": "The base is worked in a continuous spiral: mark the first stitch of each round. The ears of the cat are worked flat in rows.",
+   "text_de": "Der Untersetzer wird in Spiralrunden gehäkelt: die erste Masche jeder Runde markieren. Die Katzenohren werden in Reihen gehäkelt."
+  },
+  {
+   "text_en": "Coasters are for cups, not for babies: embroider the eyes, no safety eyes or buttons.",
+   "text_de": "Untersetzer sind für Tassen, nicht für Babys: Augen aufsticken, keine Sicherheitsaugen oder Knöpfe."
+  }
+ ],
+ "sections": [
+  {
+   "title_en": "Coaster base (make 4, one in each animal colour)",
+   "title_de": "Untersetzer (4x, je eine Tierfarbe)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Inc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "*Sc in the next 1 st, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächste M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 18,
+     "prev": 12,
+     "change": 6
+    },
+    {
+     "label_en": "Round 4",
+     "label_de": "Runde 4",
+     "en": "*Sc in the next 2 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 2 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 24,
+     "prev": 18,
+     "change": 6
+    },
+    {
+     "label_en": "Round 5",
+     "label_de": "Runde 5",
+     "en": "*Sc in the next 3 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 3 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 30,
+     "prev": 24,
+     "change": 6
+    },
+    {
+     "label_en": "Round 6",
+     "label_de": "Runde 6",
+     "en": "*Sc in the next 4 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 4 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 36,
+     "prev": 30,
+     "change": 6
+    },
+    {
+     "label_en": "Round 7",
+     "label_de": "Runde 7",
+     "en": "*Sc in the next 5 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 5 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 42,
+     "prev": 36,
+     "change": 6
+    },
+    {
+     "label_en": "Round 8",
+     "label_de": "Runde 8",
+     "en": "*Sc in the next 6 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 6 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 48,
+     "prev": 42,
+     "change": 6
+    },
+    {
+     "label_en": "Round 9",
+     "label_de": "Runde 9",
+     "en": "Sc in each st around. Sl st into the next st and fasten off with a long tail for sewing.",
+     "de": "1 fM in jede M. 1 Km in die nächste M, langen Faden zum Annähen lassen.",
+     "count": 48,
+     "prev": 48,
+     "change": 0
+    }
+   ]
+  },
+  {
+   "title_en": "Cat ear (cat colour, make 2)",
+   "title_de": "Katzenohr (Katzenfarbe, 2x)",
+   "rows": [
+    {
+     "label_en": "Row 1",
+     "label_de": "Reihe 1",
+     "en": "Ch 8. Sc in the 2nd ch from the hook and in each ch across. Turn.",
+     "de": "8 Lm. 1 fM in die 2. Lm ab Nadel und in jede weitere Lm. Wenden.",
+     "count": 7
+    },
+    {
+     "label_en": "Row 2",
+     "label_de": "Reihe 2",
+     "en": "Ch 1. Sc2tog, sc in the next 3 sts, sc2tog. Turn.",
+     "de": "1 Lm. 2 M zusammen abmaschen, 1 fM in die nächsten 3 M, 2 M zusammen abmaschen. Wenden.",
+     "count": 5,
+     "prev": 7,
+     "change": -2
+    },
+    {
+     "label_en": "Row 3",
+     "label_de": "Reihe 3",
+     "en": "Ch 1. Sc2tog, sc in the next st, sc2tog. Turn.",
+     "de": "1 Lm. 2 M zusammen abmaschen, 1 fM in die nächste M, 2 M zusammen abmaschen. Wenden.",
+     "count": 3,
+     "prev": 5,
+     "change": -2
+    },
+    {
+     "label_en": "Row 4",
+     "label_de": "Reihe 4",
+     "en": "Ch 1. Sc3tog. Fasten off with a long tail.",
+     "de": "1 Lm. 3 M zusammen abmaschen. Langen Faden lassen.",
+     "count": 1,
+     "prev": 3,
+     "change": -2
+    }
+   ]
+  },
+  {
+   "title_en": "Bear ear (light brown, make 2)",
+   "title_de": "Bärenohr (hellbraun, 2x)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Inc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "Sc in each st around.",
+     "de": "1 fM in jede M.",
+     "count": 12,
+     "prev": 12,
+     "change": 0
+    },
+    {
+     "label_en": "Close",
+     "label_de": "Schließen",
+     "en": "Fold flat and work 6 sc through both layers. Fasten off with a long tail.",
+     "de": "Flach legen und 6 fM durch beide Lagen häkeln. Langen Faden lassen.",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "title_en": "Muzzle (cream, make 1 for the bear and 1 for the dog)",
+   "title_de": "Schnauze (creme, je 1x für Bär und Hund)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Inc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "Sc in each st around. Sl st into the next st and fasten off with a long tail.",
+     "de": "1 fM in jede M. 1 Km in die nächste M, langen Faden lassen.",
+     "count": 12,
+     "prev": 12,
+     "change": 0
+    }
+   ]
+  },
+  {
+   "title_en": "Dog ear (brown, make 2)",
+   "title_de": "Hundeohr (braun, 2x)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "*Sc in the next 1 st, inc.* Repeat 3 times.",
+     "de": "*1 fM in die nächste M, 1 Zunahme.* 3-mal wiederholen.",
+     "count": 9,
+     "prev": 6,
+     "change": 3
+    },
+    {
+     "label_en": "Rounds 3–6",
+     "label_de": "Runden 3–6",
+     "en": "Sc in each st around. (4 rounds)",
+     "de": "1 fM in jede M. (4 Runden)",
+     "count": 9,
+     "prev": 9,
+     "change": 0
+    },
+    {
+     "label_en": "Close",
+     "label_de": "Schließen",
+     "en": "Fold flat and work 4 sc through both layers. Fasten off with a long tail.",
+     "de": "Flach legen und 4 fM durch beide Lagen häkeln. Langen Faden lassen.",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "title_en": "Frog eye (white, then green, make 2)",
+   "title_de": "Froschauge (weiß, dann grün, 2x)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring. Use white.",
+     "de": "Fadenring, 6 fM in den Ring. In Weiß.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Inc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "Change to green. Sc in each st around. Sl st into the next st and fasten off with a long tail.",
+     "de": "Zu Grün wechseln. 1 fM in jede M. 1 Km in die nächste M, langen Faden lassen.",
+     "count": 12,
+     "prev": 12,
+     "change": 0
+    }
+   ]
+  }
+ ],
+ "finishing": [
+  {
+   "text_en": "Cat: sew the ears to the edge of the base, about 10 sts apart, so they stand up. Embroider two eyes, a small pink nose, a W-shaped mouth and three whiskers on each side.",
+   "text_de": "Katze: die Ohren mit ca. 10 M Abstand an den Rand nähen, sodass sie hochstehen. Zwei Augen, eine kleine rosa Nase, einen W-förmigen Mund und je drei Schnurrhaare aufsticken."
+  },
+  {
+   "text_en": "Bear: sew the ears flat to the edge, about 12 sts apart. Sew the muzzle a little below the centre and embroider a nose and mouth on it, then two eyes above.",
+   "text_de": "Bär: die Ohren flach mit ca. 12 M Abstand an den Rand nähen. Die Schnauze etwas unterhalb der Mitte annähen, Nase und Mund aufsticken, darüber zwei Augen."
+  },
+  {
+   "text_en": "Dog: sew the flat top of each ear to the edge, about 14 sts apart, so the ears hang down the sides. Sew on the muzzle, embroider a nose, a mouth and two eyes. Optional: a pink tongue in 3 straight stitches.",
+   "text_de": "Hund: die flache Oberkante der Ohren mit ca. 14 M Abstand an den Rand nähen, sodass sie seitlich herunterhängen. Schnauze annähen, Nase, Mund und zwei Augen aufsticken. Optional: eine rosa Zunge aus 3 Spannstichen."
+  },
+  {
+   "text_en": "Frog: sew the eyes onto the top edge so they stick up, about 8 sts apart. Embroider a black pupil in each eye and a wide smile across the base. Optional: two pink cheeks.",
+   "text_de": "Frosch: die Augen mit ca. 8 M Abstand oben an den Rand nähen, sodass sie herausstehen. In jedes Auge eine schwarze Pupille sticken und ein breites Lächeln quer über den Untersetzer. Optional: zwei rosa Wangen."
+  },
+  {
+   "text_en": "Weave in all ends. Steam lightly or press under a towel so the coasters lie flat. Happy hooking!",
+   "text_de": "Alle Fäden vernähen. Leicht dämpfen oder unter einem Handtuch pressen, damit die Untersetzer flach liegen. Viel Spaß beim Häkeln!"
+  }
+ ],
+ "figures": [
+  {
+   "fn": "circle_chart",
+   "args": {
+    "counts": [
+     6,
+     12,
+     18,
+     24,
+     30,
+     36,
+     42,
+     48
+    ]
+   },
+   "cap_hu": "Alap 1–8. kör",
+   "cap_en": "Base rounds 1–8 (6 increases per round)",
+   "cap_de": "Untersetzer Runde 1–8 (6 Zunahmen pro Runde)"
+  }
+ ],
+ "legend": [
+  "sc",
+  "inc",
+  "mr"
+ ]
+}
