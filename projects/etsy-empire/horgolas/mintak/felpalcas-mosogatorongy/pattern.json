@@ -102,7 +102,7 @@
     "w": {
      "hu": "≈ 20 cm",
      "en": "≈ 20 cm (8 in)",
-     "de": "≈ 20 cm (8 in)"
+     "de": "≈ 20 cm"
     },
     "h": {
      "hu": "≈ 20 cm",
@@ -112,7 +112,7 @@
    },
    "cap_hu": "Kész forma (szegéllyel)",
    "cap_en": "Finished shape (with border)",
-   "cap_de": "Finished shape (with border)"
+   "cap_de": "Fertige Form (mit Rand)"
   },
   {
    "fn": "row_chart",
@@ -130,7 +130,7 @@
    },
    "cap_hu": "Az első 6 sor; a 22. sorig ugyanígy (30 fp soronként)",
    "cap_en": "First 6 rows; repeat up to row 22 (30 hdc per row)",
-   "cap_de": "First 6 rows; repeat up to row 22 (30 hdc per row)"
+   "cap_de": "Die ersten 6 Reihen; bis Reihe 22 wiederholen (30 hStb pro Reihe)"
   }
  ],
  "legend": [

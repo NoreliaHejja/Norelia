@@ -90,7 +90,7 @@ def row_chart(widths, lang, stitch="sc", found_ch=None, dec_ends=True, label_eve
     if found_ch:
         for j in range(found_ch):
             body += sym("ch", 60 + (maxw - found_ch) * gap / 2 + j * gap + gap / 2 - (found_ch - maxw) * gap / 2, y0, math.pi / 2, 6)
-        body += text(20, y0 + 4, "lsz" if lang == "hu" else "ch", 9, SOFT); y0 -= rowh
+        body += text(20, y0 + 4, "lsz" if lang == "hu" else ("Lm" if lang == "de" else "ch"), 9, SOFT); y0 -= rowh
     prev = None
     for i, w in enumerate(widths):
         x0 = 60 + (maxw - w) * gap / 2; dec = prev is not None and w < prev

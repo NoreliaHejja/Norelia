@@ -4,7 +4,7 @@
 pattern.json → <slug>-EN.html/.pdf és <slug>-DE.html/.pdf (render_pdf.js-sel).
 Soronként: {"label_en","label_de","en","de","count", opcionális "prev","change"}: ha prev és change megvan,
 ellenőrzi, hogy prev + change == count (szemszám-kapu). --draft: „TEST VERSION” vízjel a tesztelőnek."""
-import json, subprocess, sys
+import json, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -76,6 +76,8 @@ def html(p, lang, folder, draft):
     hero = f'<img class="hero" src="fotok/{photos[0].name}">' if photos else ""
     if lang == "hu":
         abbr = "".join(f"<tr><td><b>{ABBR_HU[k][0]}</b></td><td>{ABBR_HU[k][1]}</td><td>{v[0]}</td><td>{v[1]}</td></tr>" for k, v in ABBR.items() if k in p["abbr"])
+    elif lang == "de":  # tisztán német PDF: csak DE rövidítés + magyarázat (Nóra, 2026-12-02)
+        abbr = "".join(f"<tr><td><b>{v[2]}</b></td><td>{v[5]}</td></tr>" for k, v in ABBR.items() if k in p["abbr"])
     else:
         abbr = "".join(f"<tr><td><b>{(v[0] if lang == 'en' else v[2])}</b></td><td>{(v[4] if lang == 'en' else v[5])}</td><td>{(v[1] if lang == 'en' else v[0])}</td><td>{ABBR_HU[k][0]}</td></tr>"
                        for k, v in ABBR.items() if k in p["abbr"])
@@ -98,9 +100,9 @@ def html(p, lang, folder, draft):
 {'<div class="draft">' + t['draft'] + '</div>' if draft else ''}
 <h1>{g(p, 'name')}</h1><div class="sub">{g(p, 'tagline')}</div>{hero}
 <div class="meta"><div><b>{t['level']}</b>{g(p, 'level')}</div><div><b>{t['size']}</b>{g(p, 'size')}</div>
-<div><b>{t['hook']}</b>{p['hook']}</div><div><b>{t['gauge']}</b>{g(p, 'gauge')}</div></div>
+<div><b>{t['hook']}</b>{re.sub(r' *\(US [^)]*\)', '', p['hook']) if lang == 'de' else p['hook']}</div><div><b>{t['gauge']}</b>{g(p, 'gauge')}</div></div>
 <h2>{t['mat']}</h2><ul>{mats}</ul>
-<h2>{t['abbr']}</h2><table><tr><th></th><th></th><th>{t['uk']}</th><th>{t['hu']}</th></tr>{abbr}</table>
+<h2>{t['abbr']}</h2><table>{'' if lang == 'de' else f"<tr><th></th><th></th><th>{t['uk']}</th><th>{t['hu']}</th></tr>"}{abbr}</table>
 {('<h2>' + t['notes'] + '</h2><ul>' + notes + '</ul>') if notes else ''}
 {figs}
 {secs}<h2>{t['fin']}</h2><ul>{fin}</ul>{('<div class="photos">' + more + '</div>') if more else ''}

@@ -165,12 +165,12 @@
     "d": {
      "hu": "≈ 10 cm",
      "en": "≈ 10 cm (4 in)",
-     "de": "≈ 10 cm (4 in)"
+     "de": "≈ 10 cm"
     }
    },
    "cap_hu": "Kész forma",
    "cap_en": "Finished shape",
-   "cap_de": "Finished shape"
+   "cap_de": "Fertige Form"
   },
   {
    "fn": "circle_chart",
@@ -188,7 +188,7 @@
    },
    "cap_hu": "Horgolásrajz körönként (a 7. kör ksz-szegély)",
    "cap_en": "Chart by round (round 7 = sl st edging)",
-   "cap_de": "Chart by round (round 7 = sl st edging)"
+   "cap_de": "Häkelschrift nach Runden (Runde 7 = Km-Rand)"
   }
  ],
  "legend": [

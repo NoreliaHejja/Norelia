@@ -210,12 +210,12 @@
     "label": {
      "hu": "36 szem a közepén",
      "en": "36 sts at the widest",
-     "de": "36 sts at the widest"
+     "de": "36 M an der breitesten Stelle"
     }
    },
    "cap_hu": "Kész forma",
    "cap_en": "Finished shape",
-   "cap_de": "Finished shape"
+   "cap_de": "Fertige Form"
   },
   {
    "fn": "circle_chart",
@@ -231,7 +231,7 @@
    },
    "cap_hu": "1–6. kör felülről nézve (szaporítás). A 13–17. kör ugyanez visszafelé, kék fogyasztással.",
    "cap_en": "Rounds 1–6 seen from above (increases). Rounds 13–17 mirror this with decreases.",
-   "cap_de": "Rounds 1–6 seen from above (increases). Rounds 13–17 mirror this with decreases."
+   "cap_de": "Runden 1–6 von oben (Zunahmen). Runden 13–17 spiegelbildlich mit Abnahmen."
   }
  ],
  "legend": [
