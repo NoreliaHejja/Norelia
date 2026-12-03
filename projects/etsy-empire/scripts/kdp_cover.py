@@ -39,7 +39,7 @@ def wrap(d, text, font, maxw):
 def main(slug, art, title, sub, color, back):
     od = ROOT / "kdp" / slug
     meta = json.loads((od / "meta.json").read_text()); pages = meta["pages"]
-    spine = pages * 0.002252
+    spine = pages * meta.get("paper_in_per_page", 0.002252)  # színes belív: 0.002347 (KDP, 2026-12-03)
     W, H = int((0.125 * 2 + 8.5 * 2 + spine) * DPI), int(11.25 * DPI)
     img = Image.new("RGB", (W, H), color)
     d = ImageDraw.Draw(img)
