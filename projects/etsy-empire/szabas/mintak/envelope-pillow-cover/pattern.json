@@ -1,0 +1,142 @@
+{
+ "slug": "envelope-pillow-cover",
+ "type": "pillow",
+ "sizes": [
+  "S",
+  "M",
+  "L"
+ ],
+ "params": {},
+ "name_en": "Envelope Pillow Cover Sewing Pattern, 3 Sizes 16, 18, 20 in",
+ "name_de": "Schnittmuster Kissenhülle mit Hotelverschluss, 3 Größen 40, 45, 50 cm",
+ "labels": {
+  "en": {
+   "front": "Front",
+   "cut_front": "1",
+   "back": "Back",
+   "cut_back": "2 (hem on dashed line)",
+   "cut": "Cut",
+   "fold": "PLACE ON FOLD",
+   "nosa": "No seam allowance – add 1.5 cm on the sides",
+   "hipline": "hem fold line",
+   "pocket": "",
+   "strap": ""
+  },
+  "de": {
+   "front": "Vorderteil",
+   "cut_front": "1x",
+   "back": "Rückenteil",
+   "cut_back": "2x (Saum an der gestrichelten Linie)",
+   "cut": "Zuschnitt",
+   "fold": "STOFFBRUCH",
+   "nosa": "Ohne Nahtzugabe – an den Seiten 1,5 cm zugeben",
+   "hipline": "Saumlinie",
+   "pocket": "",
+   "strap": ""
+  }
+ },
+ "img": {
+  "title": "Envelope Pillow Cover · Sewing Pattern",
+  "sub": "3 sizes: 16, 18, 20 in (40, 45, 50 cm)",
+  "band": "PDF PATTERN · INSTANT DOWNLOAD",
+  "included": [
+   "Nested pattern, 3 sizes",
+   "No zip: overlapping envelope back",
+   "Easiest first sewing project, 30 minutes",
+   "A4 + US Letter + A0 files",
+   "Cutting chart for every size",
+   "Sewing guide in English + German",
+   "Great for gifts and seasonal decor"
+  ]
+ },
+ "size_rows": {
+  "title": "Finished sizes",
+  "sub": "Fits a standard pillow insert",
+  "head": [
+   "Size",
+   "Insert",
+   "Front",
+   "Backs"
+  ],
+  "rows": [
+   [
+    "S",
+    "40 cm / 16\"",
+    "40 × 40",
+    "40 × 27.3"
+   ],
+   [
+    "M",
+    "45 cm / 18\"",
+    "45 × 45",
+    "45 × 30.4"
+   ],
+   [
+    "L",
+    "50 cm / 20\"",
+    "50 × 50",
+    "50 × 33.5"
+   ]
+  ]
+ },
+ "guide": {
+  "en": {
+   "sub": "3 nested sizes · no seam allowance on the sides · A4/Letter or A0",
+   "chart_title": "Sizes and cutting",
+   "chart_html": "<table><tr><th>Size</th><th>Insert</th><th>Front (cut 1)</th><th>Back (cut 2)</th><th>Overlap</th></tr><tr><td><b>S</b></td><td>40 × 40 cm (16\")</td><td>40 × 40 cm</td><td>40 × 27.3 cm</td><td>9.6 cm</td></tr><tr><td><b>M</b></td><td>45 × 45 cm (18\")</td><td>45 × 45 cm</td><td>45 × 30.4 cm</td><td>10.8 cm</td></tr><tr><td><b>L</b></td><td>50 × 50 cm (20\")</td><td>50 × 50 cm</td><td>50 × 33.5 cm</td><td>12 cm</td></tr></table>",
+   "chart_note": "Cut the cover the same size as the insert for a plump, snug pillow. Each back piece already includes its 2.5 cm hem; the two backs overlap by about a quarter of the pillow.",
+   "license": "Personal use and small-batch handmade sales. Please don't share or resell the pattern files. Drafted with the help of software.",
+   "sections": [
+    [
+     "Before you start",
+     "<ul><li>The easiest pillow cover there is: one front, two overlapping backs, no zip. About 30 minutes.</li><li>Add <b>1.5 cm (5/8 in) seam allowance on the four outer edges</b>. The hem on the backs is already included.</li><li>Fabrics: cotton, linen, canvas, velvet, flannel for winter.</li></ul>"
+    ],
+    [
+     "Printing",
+     "<ol><li>Print at <b>100% / actual size</b> and check the test square on page A1.</li><li>All pieces are rectangles: you can also measure them straight onto the fabric with the table.</li></ol>"
+    ],
+    [
+     "You will need",
+     "<ul><li>Fabric: 0.5 m (S) to 0.6 m (L) of 140 cm wide fabric</li><li>A pillow insert in the matching size</li></ul>"
+    ],
+    [
+     "Sewing steps",
+     "<ol><li>Cut 1 front and 2 back pieces.</li><li>On each back piece, fold the long edge marked with the dashed line 1 cm and then 1.5 cm, press and stitch the hem.</li><li>Lay the front right side up. Place one back on top, right side down, raw edges at the top. Place the second back at the bottom, right side down, so the hemmed edges overlap in the middle.</li><li>Pin all around and sew with 1.5 cm seam allowance. Clip the corners.</li><li>Turn right side out through the envelope opening, push the corners out, press and insert the pillow.</li></ol>"
+    ],
+    [
+     "Make it yours",
+     "<ul><li>Add piping or a ruffle into the outer seam.</li><li>Use a contrast fabric for the backs.</li><li>Sew a seasonal set: Christmas, spring, summer.</li></ul>"
+    ]
+   ]
+  },
+  "de": {
+   "sub": "3 Größen ineinander · ohne Nahtzugabe an den Außenkanten · A4/Letter oder A0",
+   "chart_title": "Größen und Zuschnitt",
+   "chart_html": "<table><tr><th>Größe</th><th>Inlett</th><th>Vorderteil (1x)</th><th>Rückenteil (2x)</th><th>Überlappung</th></tr><tr><td><b>S</b></td><td>40 × 40 cm (16\")</td><td>40 × 40 cm</td><td>40 × 27.3 cm</td><td>9.6 cm</td></tr><tr><td><b>M</b></td><td>45 × 45 cm (18\")</td><td>45 × 45 cm</td><td>45 × 30.4 cm</td><td>10.8 cm</td></tr><tr><td><b>L</b></td><td>50 × 50 cm (20\")</td><td>50 × 50 cm</td><td>50 × 33.5 cm</td><td>12 cm</td></tr></table>",
+   "chart_note": "Die Hülle so groß wie das Inlett zuschneiden, dann wird das Kissen schön prall. Jedes Rückenteil enthält schon den 2,5-cm-Saum; die beiden Rückenteile überlappen etwa ein Viertel des Kissens.",
+   "license": "Privater Gebrauch und kleine handgemachte Mengen. Schnittdateien bitte nicht weitergeben oder verkaufen. Mit Software konstruiert.",
+   "sections": [
+    [
+     "Bevor du anfängst",
+     "<ul><li>Die einfachste Kissenhülle überhaupt: ein Vorderteil, zwei überlappende Rückenteile, kein Reißverschluss. Etwa 30 Minuten.</li><li><b>An den vier Außenkanten 1,5 cm Nahtzugabe</b> zugeben. Der Saum der Rückenteile ist schon enthalten.</li><li>Stoffe: Baumwolle, Leinen, Canvas, Samt, im Winter Flanell.</li></ul>"
+    ],
+    [
+     "Drucken",
+     "<ol><li>In <b>100 % / Originalgröße</b> drucken, Testquadrat auf Seite A1 prüfen.</li><li>Alle Teile sind Rechtecke: Du kannst sie auch mit der Tabelle direkt auf den Stoff zeichnen.</li></ol>"
+    ],
+    [
+     "Du brauchst",
+     "<ul><li>Stoff: 0,5 m (S) bis 0,6 m (L) bei 140 cm Breite</li><li>Ein Inlett in passender Größe</li></ul>"
+    ],
+    [
+     "Nähschritte",
+     "<ol><li>1 Vorderteil und 2 Rückenteile zuschneiden.</li><li>An jedem Rückenteil die markierte Längskante 1 cm und dann 1,5 cm umbügeln und absteppen.</li><li>Vorderteil mit der rechten Seite nach oben legen. Ein Rückenteil rechts auf rechts oben auflegen, das zweite unten, sodass sich die gesäumten Kanten in der Mitte überlappen.</li><li>Rundherum stecken und mit 1,5 cm Nahtzugabe nähen. Ecken schräg abschneiden.</li><li>Durch die Öffnung wenden, Ecken ausformen, bügeln, Inlett einschieben.</li></ol>"
+    ],
+    [
+     "Ideen",
+     "<ul><li>Paspel oder Rüsche in die Außennaht.</li><li>Rückenteile aus Kontraststoff.</li><li>Ein saisonales Set nähen: Weihnachten, Frühling, Sommer.</li></ul>"
+    ]
+   ]
+  }
+ }
+}

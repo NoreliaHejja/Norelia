@@ -1,0 +1,66 @@
+{
+  "status": "feltoltesre_var",
+  "created": "2026-12-02",
+  "slug": "family-home-management-system",
+  "theme": "örökzöld rendszer-termék (ÚJ IRÁNY 2026-12-02)",
+  "etsy": {
+    "currency": "EUR",
+    "quantity": 999,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "type": "download",
+    "taxonomy_id": 12476,
+    "title": "Family Home Management Binder Printable, Undated Household Planner, Chore Chart, Cleaning Schedule, Budget, Meal Plan, Mom Organizer",
+    "price": 18.99,
+    "tags": [
+      "home management",
+      "household binder",
+      "family planner",
+      "home binder",
+      "chore chart kids",
+      "cleaning schedule",
+      "budget planner",
+      "meal planner",
+      "mom planner",
+      "family organizer",
+      "undated planner",
+      "adhd home planner",
+      "printable binder"
+    ],
+    "description": "One binder for the whole household: schedules, routines, chores, cleaning, meals, money and the important stuff, all in one place.\n\nIf you are the one who remembers every birthday, bill, pick-up and grocery item, this binder gets it out of your head and onto paper the whole family can see.\n\nWHAT'S INSIDE (28 pages, undated)\nFAMILY & SCHEDULE\n• Family information & emergency contacts\n• Year at a glance (undated)\n• Monthly calendar (undated)\n• Weekly family plan\n• Daily plan with time blocks\n• Family activities schedule (school, sports, pick-ups)\nKIDS & CHORES\n• Morning & evening routine chart\n• Kids' chore chart with stars\n• Who does what: fair household task list for adults\n• Reward tracker for up to 3 kids\nCLEANING\n• Daily & weekly cleaning by zone\n• Monthly & seasonal checklist\nMEALS\n• Weekly meal plan\n• Grocery list by aisle\n• Pantry & freezer inventory\nMONEY\n• Monthly budget\n• Bills tracker (12 months)\n• Expense log\n• Savings goals\nRECORDS\n• Birthdays & important dates\n• Appointments & health log\n• Home maintenance log\n• Babysitter & caregiver sheet\n• Family habit tracker\n• Brain dump & to-do\n• Notes\n\nUNDATED ON PURPOSE\nStart any day of the year and print the pages again whenever you need them.\n\nHOW IT WORKS\nINSTANT DIGITAL DOWNLOAD. No physical item will be shipped. You receive 2 PDF files: US Letter (8.5 x 11 in) and A4. Print at home or at a print shop, hole-punch into a binder, or slip the weekly pages into sheet protectors and reuse them with a dry-erase marker.\n\nPLEASE NOTE\nFor personal use only. Please do not resell or share the files. Colors may vary slightly between screens and printers. This is a planning tool, not financial or medical advice.\n\nEvery page was selected, checked and approved by the shop owner. Designed by our small shop, AureliaVenn, with the help of AI tools."
+  },
+  "files": [
+    "family-home-management-system.pdf",
+    "family-home-management-system-A4.pdf"
+  ],
+  "images": [
+    "kepek/01-cover-square.jpg",
+    "kepek/02-inside.jpg",
+    "kepek/03-kids.jpg",
+    "kepek/04-detail.jpg",
+    "kepek/05-how-it-works.jpg"
+  ],
+  "kepszoveg": {
+    "cim1": "Family Home Management Binder",
+    "cim2": "28 undated pages",
+    "al2": "Schedule · Routines · Chores · Cleaning · Meals · Budget · Records",
+    "cim3": "Kids' routines & chores",
+    "al3": "Routine chart · Chore chart with stars · Reward tracker",
+    "gyerekoldalak": [
+      8,
+      9
+    ],
+    "racs": [
+      5,
+      8,
+      12,
+      14,
+      17,
+      18
+    ]
+  },
+  "payhip": {
+    "price_usd": 19.99
+  }
+}
