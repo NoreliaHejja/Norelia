@@ -62,3 +62,5 @@ Napi rács (Budapest): 01:30 pin · 05:00 IG+FB+pin · 07:30 REEL (IG+FB+TikTok)
 - 2026-12-01 · Social: 2027 tervezők – 4 pin (dec. 2–5 14:15) + 2 reel IG/FB/TikTok (dec. 2 és 4, 20:00), Metricool #449222751, 449223411, 449224045, 449241143, 449278862, 449299811. Valentin-posztok dec. 15-i emlékeztetővel. Új horgolás-ötlet: vicces állatfejes poháralátét-szett (P5).
 - 2026-12-03 · Emily TikTok: dec. 3 18:30 Add-Your-Face (#452031428), 21:30 Kindness Advent (#452031710), IG/FB Reel kereszt; pin kihagyva (12:30 foglalt). 0 kredit (meglévő videók).
 - 2026-12-02 este · Névre szóló rendelések: orders.py nem futott – a konténer-újraindulással elveszett az Etsy-konfig (~/.config/etsy) → Etsy-kapcsolat helyreállítása kell.
+- 2026-12-04 · Emily TikTok: 18:30 Elf Kindness Bundle (#453108116), 21:30 Santa's Nice List (#453108395), IG/FB Reel kereszt; pin kihagyva (12:30 foglalt). 0 kredit. Megjegyzés: TikTok 30 nap alatt 0 megtekintés/0 követő – Nóra ellenőrzi a fiókállapotot.
+- 2026-12-03 este · Névre szóló rendelések: nem futott (Etsy-konfig hiányzik).
