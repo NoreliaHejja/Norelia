@@ -1,0 +1,66 @@
+{
+  "status": "feltoltesre_var",
+  "created": "2026-12-03",
+  "slug": "adhd-digital-planner-undated",
+  "digital_planner": true,
+  "theme": "örökzöld rendszer-termék #2 (ÚJ IRÁNY)",
+  "etsy": {
+    "currency": "EUR",
+    "quantity": 999,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "type": "download",
+    "taxonomy_id": 12476,
+    "title": "ADHD Digital Planner Undated, Hyperlinked GoodNotes Planner for iPad, Daily Focus Pages, Brain Dump, Dopamine Menu, Habit Tracker",
+    "price": 16.99,
+    "tags": [
+      "adhd planner",
+      "undated planner",
+      "digital planner",
+      "goodnotes planner",
+      "adhd daily planner",
+      "focus planner",
+      "brain dump",
+      "habit tracker",
+      "ipad planner",
+      "adhd adult planner",
+      "notability planner",
+      "dopamine menu",
+      "task planner"
+    ],
+    "description": "An undated digital planner made for brains that hate falling behind: one page at a time, big boxes, and no dates that go out of date.\n\nStart any day of the year. Write the month in yourself, tap a week, and plan only what matters.\n\nWHAT'S INSIDE (107 hyperlinked pages)\n• Index page and side tabs on every page: Index · Month 1–12 · Daily · Tools · Notes\n• 12 undated monthly calendars, each linked to 5 weekly pages (60 weekly pages)\n• Weekly pages: 3 check boxes per day, \"one big thing\" and a reward\n• 14 daily focus pages: just 3 must-dos, energy check (1–5), time blocks, don't-forget list, meals, water tracker, one small win\n• Brain dump (dot grid + today / this week / let go)\n• Task breakdown: split a big task into tiny steps with minutes\n• Dopamine menu (starters, mains, sides, desserts, specials)\n• Routines: morning, evening, leaving the house, 15-minute reset\n• Habit tracker, mood & energy tracker, meds/water/sleep tracker\n• Wins & rewards page, money check-in\n• 8 dot-grid notes pages (duplicate as often as you like)\n\nHOW IT WORKS\nINSTANT DIGITAL DOWNLOAD. No physical item will be shipped. You receive 1 hyperlinked PDF (portrait, 3:4) for GoodNotes, Notability, Noteshelf, Xodo or any PDF annotation app on iPad, Android tablet or computer. Links work in read mode or with the pointer tool. You can also print it.\n\nPLEASE NOTE\nFor personal use only. Please do not resell or share the file. This is a planning tool, not medical advice. GoodNotes and Notability are not included.\n\nEvery page was selected, checked and approved by the shop owner. Designed by our small shop, AureliaVenn, with the help of AI tools."
+  },
+  "files": [
+    "adhd-digital-planner-undated.pdf"
+  ],
+  "images": [
+    "kepek/01-cover-square.jpg",
+    "kepek/02-inside.jpg",
+    "kepek/03-kids.jpg",
+    "kepek/04-detail.jpg",
+    "kepek/05-how-it-works.jpg"
+  ],
+  "kepszoveg": {
+    "cim1": "ADHD Digital Planner · Undated",
+    "cim2": "107 hyperlinked pages",
+    "al2": "Months · weeks · daily focus · brain dump · dopamine menu · trackers",
+    "cim3": "Plan one day at a time",
+    "al3": "Daily focus page · task breakdown",
+    "gyerekoldalak": [
+      74,
+      90
+    ],
+    "racs": [
+      1,
+      2,
+      74,
+      89,
+      91,
+      93
+    ]
+  },
+  "payhip": {
+    "price_usd": 17.99
+  }
+}

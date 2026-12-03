@@ -1,0 +1,67 @@
+{
+  "status": "feltoltesre_var",
+  "created": "2026-12-03",
+  "slug": "pet-health-record-binder",
+  "theme": "örökzöld rendszer-termék #3 (ÚJ IRÁNY)",
+  "etsy": {
+    "currency": "EUR",
+    "quantity": 999,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "type": "download",
+    "taxonomy_id": 12476,
+    "title": "Pet Health Record Binder Printable, Dog and Cat Vaccination Record, Vet Visit Log, Medication Tracker, Pet Sitter Sheet, Weight Log",
+    "price": 9.49,
+    "tags": [
+      "pet health record",
+      "dog health record",
+      "cat health record",
+      "vaccination record",
+      "pet binder",
+      "pet medical record",
+      "dog vaccine card",
+      "pet care planner",
+      "pet sitter sheet",
+      "dog weight log",
+      "new puppy binder",
+      "pet organizer",
+      "vet visit log"
+    ],
+    "description": "Every vet visit, vaccine, medicine, weight and pet-sitter note in one place, for dogs and cats.\n\nPrint one set for each pet, keep it with the vet papers, and you will never again search for the date of the last rabies shot.\n\nWHAT'S INSIDE (21 pages, undated)\n• Pet profile: photo, ID, microchip, insurance, food, important contacts\n• Vaccination record\n• Flea, tick & worm prevention log\n• Vet visit log (2 pages)\n• Medication log + daily medication tracker\n• Allergies, conditions & surgeries\n• Weight log\n• Symptom tracker (to show your vet exactly what happened and when)\n• Monthly care checklist (12 months)\n• Grooming log\n• Pet-sitter sheet\n• Boarding & travel checklist\n• Emergency info cards (cut out, 4 per page)\n• Pet expense log + yearly cost summary\n• Milestones & happy moments, notes\n\nGREAT FOR\nNew puppy or kitten owners, rescue adoptions, senior pets with medicines, multi-pet families and pet sitters.\n\nHOW IT WORKS\nINSTANT DIGITAL DOWNLOAD. No physical item will be shipped. You receive 2 PDF files: US Letter (8.5 x 11 in) and A4. Print at home or at a print shop as many times as you need for your own pets.\n\nPLEASE NOTE\nFor personal use only. Please do not resell or share the files. This is a record-keeping tool only, not veterinary advice; always follow your veterinarian's instructions.\n\nEvery page was selected, checked and approved by the shop owner. Designed by our small shop, AureliaVenn, with the help of AI tools."
+  },
+  "files": [
+    "pet-health-record-binder.pdf",
+    "pet-health-record-binder-A4.pdf"
+  ],
+  "images": [
+    "kepek/01-cover-square.jpg",
+    "kepek/02-inside.jpg",
+    "kepek/03-kids.jpg",
+    "kepek/04-detail.jpg",
+    "kepek/05-how-it-works.jpg"
+  ],
+  "kepszoveg": {
+    "cim1": "Pet Health Record Binder",
+    "cim2": "21 undated pages",
+    "al2": "Vaccines · vet visits · medicines · weight · sitter sheet · costs",
+    "cim3": "For dogs and cats",
+    "al3": "Vaccination record · Pet-sitter sheet",
+    "gyerekoldalak": [
+      3,
+      14
+    ],
+    "racs": [
+      2,
+      5,
+      8,
+      10,
+      11,
+      15
+    ]
+  },
+  "payhip": {
+    "price_usd": 9.99
+  },
+  "kdp_papir": "tervezett (KDP-sor)"
+}
