@@ -18,6 +18,8 @@ Termék nyelve: US English. Riport Nórának: magyarul, tömören.
 | Emily reel (9:16 felirat) | `scripts/reel_overlay.sh`; videókönyvtár: `marketing_szovegek/emily_videok.json` |
 | posztcsomag | `social_poster.py` |
 
+> **SZÜNET (Nóra, 2026-12-03):** az Etsy-termékgyártás áll, a napi etsy-empire ütemezett futás kikapcsolva (trig_017wWfBvVT3nTqYSv8NW4z3r). Új terméket ne készíts, amíg Nóra nem indítja újra. Fut tovább: Emily social, névre szóló rendelések, könyvgyártás.
+
 ## ÚJ IRÁNY: ENGEDÉLYEZETT ÖRÖKZÖLD „RENDSZER-TERMÉKEK” (Nóra, 2026-12-02) – FELÜLÍR MINDEN LENTI RITMUST
 Ok: az Etsy 2026-10-22-i AI-szabálya (Seller Handbook „Important updates to AI use on Etsy”).
 - **TILOS (Etsy, Payhip, mindenhol):** AI-val írt **minta** (horgolás, kötés, varrás), **recept**, „hogyan csináld” útmutató/e-könyv, ötletgyűjtemény mint fő termék. Horgolás- és szabásminta-gyártás **leállítva**; a meglévő mintákat és a Toddler Recipe Cards-ot inaktiválni kell. Ribblr és TPT csatorna **ELVETVE** (mindkettő tiltja az AI-tartalmat). **Kivétel (Nóra, 2026-12-03):** a meglévő 18 horgolásminta KDP-könyvként mehet (EN + DE, `scripts/build_crochet_book.py`), KDP-n AI-közlés = Igen (szöveg + képek); új minta továbbra sem készül.
