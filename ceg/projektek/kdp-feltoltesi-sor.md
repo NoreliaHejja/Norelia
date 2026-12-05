@@ -21,6 +21,7 @@ Csomagok: `projects/etsy-empire/books/_zip/2026-11-23/` (ha a konténer újraind
 | – | **Ich wollte nicht schreien DE** (kész 11-21) | papír + keménytáblás + Kindle a **nov. 30-i héten** (az EN Yell mellé) | 150 old.; papír 12,587 × 9,25 in; keménytáblás 14,102 × 10,417 in (becsült); 15,99 / 23,99 / 5,99 €; zip: books/_zip/yell-de-kdp.zip; utána tredition-jelölt |
 | – | **Who Takes Care of Mom? EN** (kész 11-23) | papír + Kindle a **dec. 7-i héten** (a nov. 30-i hét 5 helyét a 2 Yell tölti ki) | 60 old.; papír 12,387 × 9,25 in; 10,99 / 4,99 $; zip: books/_zip/invisible-load-en-kdp.zip; DE-változat: következő német tétel |
 | – | **Und wer kümmert sich um Mama? DE** (kész 11-24) | papír + Kindle a **dec. 7-i héten** (az EN Mom mellé) | 65 old.; 10,99 € / 4,99 €; zip: books/_zip/invisible-load-de-kdp.zip |
+| – | **Kleine mutige Herzen DE** (Brave DE, kész 12-05) | papír + keménytábla + Kindle a **dec. 14-i héten** (a dec. 7-i hét helyeit a Mom EN/DE + Brave EN tölti ki) | 119 old.; 15,99 € / 23,99 € / 5,99 €; keménytábla 14,037 × 10,417 in (becsült); zip: books/_zip/brave-little-hearts-de-kdp.zip |
 
 ### Korábbi terv (2026-11-14)
 | Prior. | Könyv | Piac | Miért most | Hét | Fent? |

@@ -42,4 +42,4 @@ Fang heute Abend mit einem Blatt und einem Stift an.
 
 Dieses Buch ersetzt keine ärztliche oder psychologische Beratung.
 
-(~9376 szó)
+(~9374 szó)
