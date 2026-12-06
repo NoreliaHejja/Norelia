@@ -12,7 +12,7 @@ Szabály: a hosszú könyv „közbenső” napjain (amikor nem készül kész k
 ## Sor (felülről lefelé; ha elfogy: az új Etsy-termékekből, vagy a termekotletek.md T1–T4 trend-sorából)
 | # | Könyv | Forrás | EN | DE |
 |---|---|---|---|---|
-| 1 | Large Print Word Search for Adults (100 rejtvény, nagy betű) | T1 trend + generátor | – | – |
+| 1 | Large Print Word Search for Adults (100 rejtvény, nagy betű) | T1 trend + generátor | KÉSZ 2026-12-06 (`kdp/large-print-word-search/`, 120 old., 8,99 $) | – |
 | 2 | Self-Compassion Journal for Women (90 napos, a Gentle Life Guides mellé) | T3 trend + Still Lit gyakorlatai | – | – |
 | 3 | Bold & Easy Coloring Book for Adults (50 kép) | T4 trend + linework | – | – |
 | 4 | Cat & Dog Owner Planner (cat-enrichment-planner + ready-for-a-dog-kit bővítve) | Etsy | – | – |
