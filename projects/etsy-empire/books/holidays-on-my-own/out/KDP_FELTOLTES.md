@@ -41,4 +41,4 @@ You can't change the season. But you can change how it feels from the inside. St
 
 This book is not a substitute for professional help.
 
-(~9474 szó)
+(~9467 szó)

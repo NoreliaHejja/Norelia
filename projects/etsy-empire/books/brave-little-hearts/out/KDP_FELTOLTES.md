@@ -41,4 +41,4 @@ This book is not a substitute for professional care. It includes clear guidance 
 
 Part of the Gentle Life Guides series.
 
-(~25707 szó)
+(~25705 szó)

@@ -47,7 +47,7 @@ Cím, alcím, hátsó borító, Amazon-leírás képlete:
 | 3 | calm-mom-handbook | I Didn't Mean to Yell (HOSSZÚ) | KÉSZ (2026-11-18): 139 old., 24,2e szó (a 28e-s célnál rövidebb; töltelék helyett a hiányzó tartalom: Ten Hard Moments), 17 fejezet + Quick Finder + 30 napos terv + hűtőkártya + mondatgyűjtemény + GYIK + Further reading; papír 14,99 $, keménytáblás 22,99 $ (borító becsült 14,077×10,417 in), Kindle 5,99 $; humanizer-kör kész |
 | 4 | the-invisible-load | Who Takes Care of Mom? (rövid) | KÉSZ (2026-11-23): 60 old., 9,9e szó, 14 fejezet + hűtőkártya + 30 napos reset + GYIK + Further reading; papír 10,99 $, Kindle 4,99 $; ALAPANYAG.md kész |
 | 5 | brave-little-hearts | Brave Little Hearts – helping anxious kids build resilience (ages 4–10) | KÉSZ 2026-12-02 – 25,7e szó, 121 old. (6x9), papír 15,99 $, keménytábla 23,99 $, Kindle 5,99 $; 17 fejezet + 30 napos terv, hűtőkártya, munkalapok; zip: _zip/brave-en-kdp.zip |
-| 6 | starting-over-mom | Starting Over – a mom's guide to rebuilding life (and helping your kids) after divorce | TERV: első 90 nap, gyász és megkönnyebbülés, gyerekeknek elmondani (korosztályonként), közös szülőség határokkal, pénzügyi újraindulás (általános, nem tanácsadás), új otthon és rutin, magány, önbizalom, randizás később, 12 hónapos terv; jogi/pénzügyi tanács nélkül |
+| 6 | starting-over-mom | The Woman Who Started Over (rövid) | KÉSZ (2026-12-07): 68 old., 11,0e szó, 13 fejezet + Quick Finder + segítség/segélyvonalak + hűtőkártya + 30 napos terv + első év térkép + GYIK + Further reading; papír 10,99 $, Kindle 4,99 $; ALAPANYAG.md kész; zip: _zip/starting-over-mom-kdp.zip |
 
 Ütemezés: naponta 1 könyv (nov. 13: #2 bővítés, nov. 14: #3, nov. 15: #4, nov. 16: #5, nov. 17: #6). Minden kész könyv zip-ben Nórának + napló.
 

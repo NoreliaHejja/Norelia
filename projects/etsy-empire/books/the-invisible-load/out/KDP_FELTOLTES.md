@@ -42,4 +42,4 @@ Start tonight with one page and a pen. Feel lighter by the weekend.
 
 This book is not a substitute for medical or psychological advice.
 
-(~9885 szó)
+(~9881 szó)
