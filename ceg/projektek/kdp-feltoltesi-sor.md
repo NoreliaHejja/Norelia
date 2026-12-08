@@ -24,6 +24,7 @@ Csomagok: `projects/etsy-empire/books/_zip/2026-11-23/` (ha a konténer újraind
 | – | **Kleine mutige Herzen DE** (Brave DE, kész 12-05) | papír + keménytábla + Kindle a **dec. 14-i héten** (a dec. 7-i hét helyeit a Mom EN/DE + Brave EN tölti ki) | 119 old.; 15,99 € / 23,99 € / 5,99 €; keménytábla 14,037 × 10,417 in (becsült); zip: books/_zip/brave-little-hearts-de-kdp.zip |
 | – | **Large Print Word Search for Adults** (EN, kész 12-06) | csak papír a **dec. 14-i héten** (Brave DE 3 helye mellé; Kindle nincs) | 120 old.; 8,99 $; borító 17,520 × 11,25 in, gerincfelirattal; zip: books/_zip/large-print-word-search-kdp.zip |
 | – | **The Woman Who Started Over EN** (kész 12-07) | papír + Kindle a **dec. 21-i héten** (dec. 7: Mom EN/DE + Brave EN; dec. 14: Brave DE ×3 + Word Search + 1 szabad hely) | 68 old.; 10,99 / 4,99 $; zip: books/_zip/starting-over-mom-kdp.zip; DE-változat (Die Frau, die neu anfing) jön a héten |
+| – | **Die Frau, die neu anfing DE** (kész 12-08) | papír + Kindle a **dec. 21-i héten** (az EN Starting Over mellé; 4 hely) | 74 old.; 10,99 € / 4,99 €; zip: books/_zip/starting-over-mom-de-kdp.zip |
 
 ### Korábbi terv (2026-11-14)
 | Prior. | Könyv | Piac | Miért most | Hét | Fent? |

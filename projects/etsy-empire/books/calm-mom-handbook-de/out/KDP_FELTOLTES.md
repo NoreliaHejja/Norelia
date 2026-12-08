@@ -42,4 +42,4 @@ Stell dir einen Abend vor, an dem du die Ruhige bist. Fang heute mit einer Seite
 
 Dieses Buch ersetzt keine fachliche Hilfe. Wenn du in einer Krise bist, wende dich bitte an den Notruf 112 oder die TelefonSeelsorge (0800 111 0 111).
 
-(~23468 szó)
+(~23466 szó)

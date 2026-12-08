@@ -40,4 +40,4 @@ Stell dir vor: eine Deckenhöhle, Mehl auf der Arbeitsplatte, dein Kind lacht ü
 
 Dieses Buch ersetzt keine professionelle Beratung.
 
-(~9906 szó)
+(~9904 szó)

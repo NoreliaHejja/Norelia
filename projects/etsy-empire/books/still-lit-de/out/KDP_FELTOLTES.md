@@ -41,4 +41,4 @@ Du kannst die Jahreszeit nicht ändern. Aber du kannst ändern, wie sie sich von
 
 Dieses Buch ersetzt keine professionelle Hilfe.
 
-(~9298 szó)
+(~9296 szó)
