@@ -32,7 +32,8 @@
   ],
   "description": "Keep your small business books simple with this Small Business Bookkeeping Spreadsheet for Google Sheets and Excel. Log income and expenses in minutes and watch your profit and loss, monthly totals and dashboard update automatically.\n\nBuilt for freelancers, side hustlers, self-employed people and small service businesses who want clear numbers without expensive accounting software.\n\nWHAT'S INSIDE\n• Start Here tab with step-by-step instructions\n• Settings: choose your currency, year and your own categories\n• Income Log and Expense Log with drop-down categories\n• Mileage Log for business trips\n• Monthly Summary that totals everything for you\n• Profit and Loss for the full year\n• Dashboard with charts: income vs. expenses, profit by month, top spending categories\n• Invoice Tracker: sent, due and paid\n• Year-End Summary you can hand to your accountant\n• Example version with sample data + blank version\n\nHOW IT WORKS\n1. Download the PDF and the ZIP file after purchase.\n2. Google Sheets: click the link in the PDF and choose \"Make a copy\".\n3. Excel: unzip and open the .xlsx file.\n4. Enter your numbers. All totals, charts and reports update automatically.\n\nWHAT YOU GET\n• 1 PDF with your Google Sheets link and instructions\n• 1 ZIP file with the Excel (.xlsx) version\n\nCOMPATIBILITY\n• Google Sheets (free Google account), Microsoft Excel 2016 or newer, Mac and PC\n• Best used on a computer; viewing on phone or tablet works in the Google Sheets app\n\nGOOD TO KNOW\n• Instant digital download. No physical item will be shipped.\n• For personal or single-business use. Please do not resell or share the file.\n• This template is an organizing tool. It is not financial, tax or legal advice.\n• Because this is a digital product, returns are not accepted. If anything does not work, message us and we will help.\n\nDesigned by AureliaVenn. This template was created with the help of digital tools, including AI, and was reviewed and tested by us.",
   "state": "draft",
-  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár."
+  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár.",
+  "ar_jovahagyva": "Nóra 2026-12-08"
  },
  "files": [
   "files/Small-Business-Bookkeeping-Google-Sheets-Link-and-Instructions.pdf",
@@ -219,7 +220,7 @@
  "drive_ids": {
   "blank": "1Bou9NJydfv3Ljb0klPadKWjQr2WqGzCAT0t7KzNAQj8",
   "example": "1aT3UwzZsnt2lIRF1u7FW0AvO3Ddry2w94d8IK_-dHSQ",
-  "megosztva": false,
+  "megosztva": "anyoneWithLink reader (Nóra jóváhagyta 2026-12-08)",
   "locale": "en_US"
  },
  "video": "video/dashboard-fills-in.mp4",

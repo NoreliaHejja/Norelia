@@ -32,7 +32,8 @@
   ],
   "description": "Plan your whole wedding in one place with this all-in-one Wedding Planner Spreadsheet for Google Sheets and Excel. Track your wedding budget, guest list, RSVPs, seating plan, vendors and timeline, and see your progress on one simple dashboard.\n\nPerfect for brides, grooms, couples and anyone helping to plan a wedding. Also a thoughtful engagement gift.\n\nWHAT'S INSIDE\n• Start Here tab with step-by-step instructions\n• Dashboard with countdown, budget spent and left, and checklist progress\n• Wedding Budget Tracker: estimated vs. actual, paid and due\n• Guest List with RSVP, meal choice, table number, gift and thank-you note tracking\n• Seating Plan that counts guests per table automatically\n• 12-Month Wedding Checklist in order\n• Vendor Contacts with deposits, contracts and due dates\n• Payment Schedule so nothing is missed\n• Wedding Day Timeline, hour by hour\n• Example version with sample data + blank version\n\nHOW IT WORKS\n1. Download the PDF and the ZIP file after purchase.\n2. Google Sheets: click the link in the PDF and choose \"Make a copy\". Share it with your partner or planner.\n3. Excel: unzip and open the .xlsx file.\n4. Fill in your details. Totals, countdown and progress update automatically.\n\nWHAT YOU GET\n• 1 PDF with your Google Sheets link and instructions\n• 1 ZIP file with the Excel (.xlsx) version\n\nCOMPATIBILITY\n• Google Sheets (free Google account), Microsoft Excel 2016 or newer, Mac and PC\n• Google Sheets version can be shared and edited together on phone, tablet or computer\n\nGOOD TO KNOW\n• Instant digital download. No physical item will be shipped.\n• For personal use. Please do not resell or share the file.\n• Because this is a digital product, returns are not accepted. If anything does not work, message us and we will help.\n\nDesigned by AureliaVenn. This template was created with the help of digital tools, including AI, and was reviewed and tested by us.",
   "state": "draft",
-  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár."
+  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár.",
+  "ar_jovahagyva": "Nóra 2026-12-08"
  },
  "files": [
   "files/Wedding-Planner-Google-Sheets-Link-and-Instructions.pdf",
@@ -229,7 +230,7 @@
  "drive_ids": {
   "blank": "1TtMp2RmD-0O1QsqGIxJtqq-Z231Epezt5J9JIBzK8rw",
   "example": "10p-ITWts7GBRDLaeb3MZy5pC4WzJsnEfetGPtRmHDVE",
-  "megosztva": false,
+  "megosztva": "anyoneWithLink reader (Nóra jóváhagyta 2026-12-08)",
   "locale": "en_US"
  },
  "video": "video/dashboard-fills-in.mp4",

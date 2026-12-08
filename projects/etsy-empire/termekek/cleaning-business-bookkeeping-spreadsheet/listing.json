@@ -32,7 +32,8 @@
   ],
   "description": "Run your cleaning business with clear numbers. This Cleaning Business Bookkeeping Spreadsheet for Google Sheets and Excel tracks your clients, jobs, income, expenses and supplies, and shows your real profit automatically.\n\nMade for house cleaners, maid services, janitorial and commercial cleaning businesses that want one simple system instead of notebooks and scattered apps.\n\nWHAT'S INSIDE\n• Start Here tab with step-by-step instructions\n• Client List: address, frequency, price and access notes\n• Job Log: date, client, service, hours and income\n• Pricing Calculator: hourly rate, price per square foot, supply costs and target profit to quote with confidence\n• Recurring Clients: weekly, bi-weekly and monthly income forecast\n• Supplies Tracker: stock and cost of cleaning products\n• Income Log and Expense Log with cleaning business categories already set up\n• Mileage Log between jobs\n• Monthly Summary, Profit and Loss and a Dashboard with charts\n• Year-End Summary for your accountant\n• Example version with sample data + blank version\n\nHOW IT WORKS\n1. Download the PDF and the ZIP file after purchase.\n2. Google Sheets: click the link in the PDF and choose \"Make a copy\".\n3. Excel: unzip and open the .xlsx file.\n4. Add your clients and jobs. Totals, profit and charts update automatically.\n\nWHAT YOU GET\n• 1 PDF with your Google Sheets link and instructions\n• 1 ZIP file with the Excel (.xlsx) version\n\nCOMPATIBILITY\n• Google Sheets (free Google account), Microsoft Excel 2016 or newer, Mac and PC\n\nGOOD TO KNOW\n• Instant digital download. No physical item will be shipped.\n• For use in one business. Please do not resell or share the file.\n• This template is an organizing tool. It is not financial, tax or legal advice. Prices from the calculator are a starting point; check your local market.\n• Because this is a digital product, returns are not accepted. If anything does not work, message us and we will help.\n\nDesigned by AureliaVenn. This template was created with the help of digital tools, including AI, and was reviewed and tested by us.",
   "state": "draft",
-  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár."
+  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár.",
+  "ar_jovahagyva": "Nóra 2026-12-08"
  },
  "files": [
   "files/Cleaning-Business-Bookkeeping-Google-Sheets-Link-and-Instructions.pdf",
@@ -244,7 +245,7 @@
  "drive_ids": {
   "blank": "1_zYzX_6DmqhIwi3bbVjf89Goap64nmJGjsJEqVhgBfg",
   "example": "1TPkjykW6jmXyW2-f4oe7RJnIPc8YmDE6gNhykn6CsSo",
-  "megosztva": false,
+  "megosztva": "anyoneWithLink reader (Nóra jóváhagyta 2026-12-08)",
   "locale": "en_US"
  },
  "video": "video/dashboard-fills-in.mp4",
