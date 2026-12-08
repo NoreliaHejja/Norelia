@@ -1,5 +1,5 @@
 {
- "status": "draftra_var",
+ "status": "draft_feltoltve",
  "created": "2026-12-08",
  "slug": "cleaning-business-bookkeeping-spreadsheet",
  "spreadsheet": true,
@@ -262,5 +262,16 @@
   "kepek/10-what-you-get.jpg",
   "kepek/11-real-screenshot.jpg"
  ],
- "dizajn": "scripts/sheet_themes.py"
+ "dizajn": "scripts/sheet_themes.py",
+ "listing_id": "4635235926",
+ "etsy_listing_id": "4635235926",
+ "etsy_edit_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4635235926",
+ "feltoltes": {
+  "datum": "2026-12-08",
+  "ut": "Alura create_my_listing (draft), fajlok Drive-linkrol",
+  "kepek_feltoltve": 10,
+  "kihagyott_kep": "kepek/09-*.jpg (Alura max 10 kep)",
+  "video": true,
+  "fajlok": 2
+ }
 }
