@@ -23,8 +23,9 @@ FONTS = SITE / "fonts"
 DOMAIN = "https://reinigung-kalkulieren.de"
 MAIL = "info@reinigung-kalkulieren.de"
 
-# Digistore24-Bestellformular-Link des Kalkulations-Kits hier eintragen (leer = "Shop öffnet in Kürze")
-LINKS = {"kit": ""}
+# Digistore24-Bestellformular des Kalkulations-Kits (Nóra, 2026-12-08)
+KIT_CHECKOUT = "https://www.checkout-ds24.com/product/768122/"
+LINKS = {"kit": KIT_CHECKOUT}
 
 FACES = [("Schibsted Grotesk", "schibsted-grotesk", w) for w in (400, 500, 600, 700, 800)] + [
     ("JetBrains Mono", "jetbrains-mono", w) for w in (400, 500, 600)
@@ -229,7 +230,7 @@ def nav(current):
     )
     return (f'<nav class="nav" aria-label="Hauptnavigation"><a class="logo" href="/">{LOGO}Reinigungsfirma OS</a>'
             '<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menü</button>'
-            f'<div class="nav-links" id="nav-links">{links}<a class="nav-cta" href="/kalkulations-kit/#kaufen">Kit kaufen · 29 €</a></div></nav>')
+            f'<div class="nav-links" id="nav-links">{links}<a class="nav-cta" href="{KIT_CHECKOUT}" rel="noopener">Kit kaufen · 29 €</a></div></nav>')
 
 
 def footer():
@@ -323,7 +324,7 @@ def main() -> int:
     (SITE / "assets" / "site.css").write_text(ff + css + EXTRA_CSS + LIGHT_CSS, encoding="utf-8")
     print("OK  site/assets/site.css")
 
-    kit_url = "/kalkulations-kit/#kaufen"
+    kit_url = KIT_CHECKOUT
     shots = [("stundensatz", "Stundensatz", "Lohn, Ausfall, Gemeinkosten"),
              ("objektkalkulation", "Objektkalkulation", "Fläche, Raumart, Intervall"),
              ("angebot", "Angebot", "Füllt sich automatisch aus"),
@@ -485,7 +486,6 @@ def main() -> int:
       <a href="/kalkulations-kit/" style="font-weight:600">Alle Details ansehen →</a></div>
     <div class="instant-buy"><div class="price"><strong>29 €</strong><span>einmalig, inkl. MwSt.</span></div>
       <a class="btn btn-dark" href="{kit_url}" data-link="kit">Jetzt kaufen und sofort herunterladen</a>
-      <p class="note notice" hidden data-note="kit">Der Shop öffnet in Kürze. Schreiben Sie uns an <a href="{mailto('Kalkulations-Kit vormerken')}">{MAIL}</a>, dann melden wir uns zum Start.</p>
       <p style="font-size:.88rem;color:var(--muted)">Weniger als eine einzige Reinigungsstunde. Excel und Google Sheets, Download direkt nach dem Kauf, 30 Tage Geld-zurück-Garantie.</p></div>
   </div>
   <div class="plans">
@@ -516,7 +516,7 @@ def main() -> int:
 </section>
 
 <div class="wrap"><div class="cta cta-glass reveal"><div><h2>Saubere Arbeit. Sauberer Preis.</h2><p>Kalkulations-Kit für 29 €, sofort als Download. 30 Tage Geld-zurück-Garantie.</p></div>
-<a class="btn btn-foam" href="/kalkulations-kit/">Zum Kalkulations-Kit</a></div></div>
+<a class="btn btn-foam" href="{KIT_CHECKOUT}" rel="noopener">Zum Kalkulations-Kit</a></div></div>
 """
     hero_idx = f"""<header class="hero hero-light"><div class="wrap">{nav('/')}
 <div class="hero-grid2">
@@ -582,10 +582,9 @@ def main() -> int:
     <aside class="buybox" id="kaufen" aria-label="Kaufen">
       <p class="eyebrow">Kalkulations-Kit</p>
       <div class="price" style="border:0;padding:0"><strong>29 €</strong><span>einmalig, inkl. MwSt.</span></div>
-      <a class="btn btn-dark" href="#kaufen" data-link="kit">Jetzt kaufen und sofort herunterladen</a>
-      <p class="note notice" hidden data-note="kit">Der Shop öffnet in Kürze. Schreiben Sie uns an <a href="{mailto('Kalkulations-Kit vormerken')}">{MAIL}</a>, dann melden wir uns zum Start.</p>
+      <a class="btn btn-dark" href="{KIT_CHECKOUT}" rel="noopener" data-link="kit">Jetzt kaufen und sofort herunterladen</a>
       {ul(["Download direkt nach der Zahlung", "30 Tage Geld-zurück-Garantie", "Rechnung von Digistore24, auch mit USt-IdNr."])}
-      <small>Zahlung per PayPal, Kreditkarte, SEPA und weiteren Verfahren über Digistore24. Im Bestellformular können Sie optional das Preiserhöhungs-Paket (19 €) hinzufügen.</small>
+      <small>Zahlung per PayPal, Kreditkarte, SEPA und weiteren Verfahren über Digistore24.</small>
     </aside>
   </div>
 </section>
@@ -605,7 +604,7 @@ def main() -> int:
     <details><summary>Ersetzt das Kit meinen Steuerberater?</summary><p>Nein. Lohnnebenkosten und Steuersätze sind Richtwerte. Bitte prüfen Sie Ihre Zahlen mit Ihrem Steuerberater.</p></details>
   </div></div>
 </section>
-<div class="wrap"><div class="cta"><div><h2>Ihr nächstes Angebot, sauber kalkuliert</h2><p>29 € einmalig, sofort als Download.</p></div><a class="btn btn-foam" href="#kaufen" data-link="kit">Jetzt kaufen</a></div></div>
+<div class="wrap"><div class="cta"><div><h2>Ihr nächstes Angebot, sauber kalkuliert</h2><p>29 € einmalig, sofort als Download.</p></div><a class="btn btn-foam" href="{KIT_CHECKOUT}" rel="noopener" data-link="kit">Jetzt kaufen</a></div></div>
 """
     write("kalkulations-kit/index.html", page("/kalkulations-kit/", "Kalkulations-Kit für Reinigungsfirmen | Reinigungsfirma OS",
           "Excel- und Google-Sheets-Vorlage für Reinigungsfirmen: Stundensatz, Objektkalkulation nach m² und automatisches Angebot. 29 €, Sofort-Download, 30 Tage Geld-zurück-Garantie.",

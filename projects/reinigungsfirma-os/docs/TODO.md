@@ -43,3 +43,8 @@ A „?” jelű pontok állapotát a tulajdonostól kell megkérdezni, mert azó
 - [ ] A web-rechner anyagköltsége fix 0,90 €/h → opcionálisan bemenet.
 - [ ] Digistore24 címének ellenőrzése az Impressumban.
 - [ ] `site/` mappához `_headers` fájl (Cloudflare Pages) biztonsági fejlécekkel (opcionális).
+
+## 2026-12-08 – Preiserhöhungs-Paket ára (NYITOTT)
+- A weboldal korábban azt írta: az order bump 19 € a rendelőlapon. A Digistore24-ben viszont 27 € és 37 € ár van beállítva, és a termék még nincs jóváhagyva.
+- Amíg nincs jóváhagyva: a mondat kikerült a Kit-oldalról (build_site.py). A `digistore/DIGISTORE_FELTOLTES.md` még 19 €-t ír.
+- Ha az ár 19 € marad: a Digistore-ban 19 €-ra kell átírni, és a mondat visszakerülhet. Ha 27/37 €: a DIGISTORE_FELTOLTES.md-t és a bump-szöveget kell átírni.
