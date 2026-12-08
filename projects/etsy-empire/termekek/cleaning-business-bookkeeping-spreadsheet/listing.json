@@ -238,12 +238,12 @@
   "Unedited screenshot of the real dashboard tab of the cleaning business bookkeeping spreadsheet with sample data."
  ],
  "sheets_links": {
-  "blank": "https://docs.google.com/spreadsheets/d/12-rPKzoLJdVNi86pasnhrC3etBMmIyQZzKpoHJqj3w4/copy",
-  "example": "https://docs.google.com/spreadsheets/d/1-dQ_7mdaLEceKCKi3RWTlzsOzG9sbc15ZDr4vvFHU_U/copy"
+  "blank": "https://docs.google.com/spreadsheets/d/1_zYzX_6DmqhIwi3bbVjf89Goap64nmJGjsJEqVhgBfg/copy",
+  "example": "https://docs.google.com/spreadsheets/d/1TPkjykW6jmXyW2-f4oe7RJnIPc8YmDE6gNhykn6CsSo/copy"
  },
  "drive_ids": {
-  "blank": "12-rPKzoLJdVNi86pasnhrC3etBMmIyQZzKpoHJqj3w4",
-  "example": "1-dQ_7mdaLEceKCKi3RWTlzsOzG9sbc15ZDr4vvFHU_U",
+  "blank": "1_zYzX_6DmqhIwi3bbVjf89Goap64nmJGjsJEqVhgBfg",
+  "example": "1TPkjykW6jmXyW2-f4oe7RJnIPc8YmDE6gNhykn6CsSo",
   "megosztva": false,
   "locale": "en_US"
  },
@@ -260,5 +260,6 @@
   "kepek/09-compatibility.jpg",
   "kepek/10-what-you-get.jpg",
   "kepek/11-real-screenshot.jpg"
- ]
+ ],
+ "dizajn": "scripts/sheet_themes.py"
 }

@@ -273,3 +273,4 @@
 - Ár-javaslat EUR-ban (bolt pénzneme): 18,99 / 23,99 / 16,99 € ($19.99 / $24.99 / $17.99 helyett).
 - Blokkoló: Alura list_my_shops üres + nincs Etsy API token → draft-feltöltés nem megy. Eredmény: 0 Ft (még nincs kint).
 - Szkriptek: scripts/build_sheets.py, sheet_screens.py, build_sheet_images.py, build_sheet_pdf.py, sheet_video.py.
+- Nóra (12-08): „legyen más-más design a 3 plannerhez” → könyvelés: sötétkék+korall; takarítás: türkiz+citromsárga, buborékok; esküvő: mályva+pezsgőarany, serif, keret (scripts/sheet_themes.py). Minden újragenerálva (xlsx, képek, PDF, videó); Drive-ban új 6 fájl (en_US), a régi 6 a kukában.

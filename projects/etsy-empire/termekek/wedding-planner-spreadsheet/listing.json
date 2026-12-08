@@ -223,12 +223,12 @@
   "Unedited screenshot of the real dashboard tab of the wedding planner spreadsheet with sample data."
  ],
  "sheets_links": {
-  "blank": "https://docs.google.com/spreadsheets/d/1uZ_VynWd9jc-aZDedYM8CIPeReikW0wKJHxOQ_-qAY8/copy",
-  "example": "https://docs.google.com/spreadsheets/d/1iZDcdYNhqrRaxlFwRIob5zoQacOY00yBJaU9gNWKlQU/copy"
+  "blank": "https://docs.google.com/spreadsheets/d/1TtMp2RmD-0O1QsqGIxJtqq-Z231Epezt5J9JIBzK8rw/copy",
+  "example": "https://docs.google.com/spreadsheets/d/10p-ITWts7GBRDLaeb3MZy5pC4WzJsnEfetGPtRmHDVE/copy"
  },
  "drive_ids": {
-  "blank": "1uZ_VynWd9jc-aZDedYM8CIPeReikW0wKJHxOQ_-qAY8",
-  "example": "1iZDcdYNhqrRaxlFwRIob5zoQacOY00yBJaU9gNWKlQU",
+  "blank": "1TtMp2RmD-0O1QsqGIxJtqq-Z231Epezt5J9JIBzK8rw",
+  "example": "10p-ITWts7GBRDLaeb3MZy5pC4WzJsnEfetGPtRmHDVE",
   "megosztva": false,
   "locale": "en_US"
  },
@@ -245,5 +245,6 @@
   "kepek/09-plan-together.jpg",
   "kepek/10-what-you-get.jpg",
   "kepek/11-real-screenshot.jpg"
- ]
+ ],
+ "dizajn": "scripts/sheet_themes.py"
 }

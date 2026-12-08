@@ -9,6 +9,8 @@ Kimenet: termekek/<slug>/kepek/NN-*.jpg  + az utolsó kép a szerkesztetlen val�
 import json, sys, subprocess, tempfile, html
 from pathlib import Path
 from PIL import Image
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sheet_themes import THEMES, css as theme_css
 
 ROOT = Path(__file__).resolve().parent.parent
 slug = sys.argv[1]
@@ -51,8 +53,12 @@ h2{font-size:96px;line-height:1.05;font-weight:800;letter-spacing:-1.5px;color:#
 """
 
 
+TH = THEMES[slug]
+CSS = theme_css(CSS, slug) + "h1,h2,.step h3{" + TH["head_css"] + "}"
+
+
 def page(body):
-    return f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{body}<div class='foot'>AURELIAVENN</div></body></html>"
+    return f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{TH['deco']}<div style='position:absolute;inset:0'>{body}</div><div class='foot'>AURELIAVENN</div></body></html>"
 
 
 def esc(s):

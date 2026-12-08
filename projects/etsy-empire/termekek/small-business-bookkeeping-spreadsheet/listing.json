@@ -213,12 +213,12 @@
   "Unedited screenshot of the real dashboard tab of the small business bookkeeping spreadsheet with sample data."
  ],
  "sheets_links": {
-  "blank": "https://docs.google.com/spreadsheets/d/1udqk6gSBjgJA0n4QJe4KmvERoSUh2m4Riv87n-JLsos/copy",
-  "example": "https://docs.google.com/spreadsheets/d/1txVu3fZ0P2PFlNHL0PQTZoyutQ3LwBjzv4sH9J-Q2Lk/copy"
+  "blank": "https://docs.google.com/spreadsheets/d/1Bou9NJydfv3Ljb0klPadKWjQr2WqGzCAT0t7KzNAQj8/copy",
+  "example": "https://docs.google.com/spreadsheets/d/1aT3UwzZsnt2lIRF1u7FW0AvO3Ddry2w94d8IK_-dHSQ/copy"
  },
  "drive_ids": {
-  "blank": "1udqk6gSBjgJA0n4QJe4KmvERoSUh2m4Riv87n-JLsos",
-  "example": "1txVu3fZ0P2PFlNHL0PQTZoyutQ3LwBjzv4sH9J-Q2Lk",
+  "blank": "1Bou9NJydfv3Ljb0klPadKWjQr2WqGzCAT0t7KzNAQj8",
+  "example": "1aT3UwzZsnt2lIRF1u7FW0AvO3Ddry2w94d8IK_-dHSQ",
   "megosztva": false,
   "locale": "en_US"
  },
@@ -235,5 +235,6 @@
   "kepek/09-compatibility.jpg",
   "kepek/10-what-you-get.jpg",
   "kepek/11-real-screenshot.jpg"
- ]
+ ],
+ "dizajn": "scripts/sheet_themes.py"
 }

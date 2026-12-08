@@ -7,6 +7,8 @@ Ha még nincs link, a PDF-ben PLACEHOLDER áll, és a szkript figyelmeztet: ilye
 """
 import json, sys, subprocess, tempfile, zipfile, html
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sheet_themes import THEMES, css as theme_css
 
 ROOT = Path(__file__).resolve().parent.parent
 slug = sys.argv[1]
@@ -82,6 +84,7 @@ td{{border-bottom:1px solid #E2E6E6;padding:5pt 6pt;vertical-align:top}}
 <p class="small">Designed by AureliaVenn. This template was created with the help of digital tools, including AI, and was reviewed and tested by us.</p>
 </body></html>"""
 
+HTML = theme_css(HTML, slug).replace("h1{{", "h1{{").replace("</style>", "h1,h2{" + THEMES[slug]["head_css"].replace("letter-spacing:-2px", "").replace("letter-spacing:-1.5px", "") + "}</style>", 1)
 NODE = """const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();
 await p.goto('file://'+process.argv[1]);await p.pdf({path:process.argv[2],format:'Letter',printBackground:true});await b.close();})();"""
 with tempfile.TemporaryDirectory() as td:

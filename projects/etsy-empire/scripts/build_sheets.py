@@ -18,11 +18,23 @@ from openpyxl.chart.label import DataLabelList
 from openpyxl.formatting.rule import CellIsRule, FormulaRule
 
 ROOT = Path(__file__).resolve().parent.parent
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
 BRAND = "2F5D62"      # mély petrol
 ACCENT = "D9A441"     # meleg arany
 LIGHT = "EAF2F1"      # világos petrol
 INPUT = "FFF9EC"      # beírható cella
 CALC = "F3F4F4"       # képlet cella
+TAB, SERIES2, XLFONT = "8FB3AE", "BFD3D0", "Calibri"
+
+
+def set_theme(slug):
+    """Termékenként más dizájn (sheet_themes.py)."""
+    from sheet_themes import THEMES
+    t = THEMES[slug]
+    g = globals()
+    g.update(BRAND=t["brand"], ACCENT=t["accent"], LIGHT=t["light"], INPUT=t["input"], CALC=t["calc"],
+             TAB=t["tab"], SERIES2=t["series2"], XLFONT=t["xl_font"])
 DATEF = "mmm d, yyyy"  # egyértelmű US és nemzetközi olvasónak is
 MONEY = '#,##0.00'
 N = 500               # naplósorok
@@ -38,7 +50,7 @@ BORDER = Border(left=thin, right=thin, top=thin, bottom=thin)
 def title(ws, text, sub=None, width=8):
     ws.sheet_view.showGridLines = False
     ws["A1"] = text
-    ws["A1"].font = Font(size=18, bold=True, color=BRAND)
+    ws["A1"].font = Font(name=XLFONT, size=20 if XLFONT == "Georgia" else 18, bold=True, color=BRAND)
     if sub:
         ws["A2"] = sub
         ws["A2"].font = Font(size=10, italic=True, color="5F6B6D")
@@ -48,7 +60,7 @@ def title(ws, text, sub=None, width=8):
 def header(ws, row, labels, widths=None):
     for i, lab in enumerate(labels, 1):
         c = ws.cell(row=row, column=i, value=lab)
-        c.font = Font(bold=True, color="FFFFFF")
+        c.font = Font(name=XLFONT, bold=True, color="FFFFFF")
         c.fill = PatternFill("solid", fgColor=BRAND)
         c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
         c.border = BORDER
@@ -613,7 +625,7 @@ def bookkeeping(cleaning, example):
     wb._sheets = [wb[n] for n in order]
     wb.active = 0
     for ws in wb.worksheets:
-        ws.sheet_properties.tabColor = BRAND if ws.title in ("Start Here", "Dashboard") else (ACCENT if ws.title in ("Settings",) else "8FB3AE")
+        ws.sheet_properties.tabColor = BRAND if ws.title in ("Start Here", "Dashboard") else (ACCENT if ws.title in ("Settings",) else TAB)
         ws.page_setup.orientation = "landscape"
         ws.page_setup.fitToWidth = 1
         ws.page_setup.fitToHeight = 0
@@ -929,7 +941,7 @@ def wedding(example):
     ch.add_data(Reference(bt, min_col=11, max_col=12, min_row=5, max_row=25), titles_from_data=True)
     ch.set_categories(Reference(bt, min_col=10, min_row=6, max_row=25))
     ch.height, ch.width = 11, 30
-    ch.series[0].graphicalProperties.solidFill = "BFD3D0"
+    ch.series[0].graphicalProperties.solidFill = SERIES2
     ch.series[1].graphicalProperties.solidFill = BRAND
     db.add_chart(ch, "A14")
     protect(db)
@@ -939,7 +951,7 @@ def wedding(example):
     wb._sheets = [wb[n] for n in order]
     wb.active = 0
     for ws in wb.worksheets:
-        ws.sheet_properties.tabColor = BRAND if ws.title in ("Start Here", "Dashboard") else (ACCENT if ws.title == "Settings" else "8FB3AE")
+        ws.sheet_properties.tabColor = BRAND if ws.title in ("Start Here", "Dashboard") else (ACCENT if ws.title == "Settings" else TAB)
         ws.page_setup.orientation = "landscape"
         ws.page_setup.fitToWidth = 1
         ws.page_setup.fitToHeight = 0
@@ -1014,6 +1026,7 @@ if __name__ == "__main__":
     for slug, (fname, fn) in PRODUCTS.items():
         out = ROOT / "termekek" / slug / "files"
         out.mkdir(parents=True, exist_ok=True)
+        set_theme(slug)
         for ex, tag in ((True, "Example"), (False, "Blank")):
             wb = fn(ex)
             p = out / f"{fname}-{tag}.xlsx"
