@@ -4,7 +4,8 @@ Etsy uploader – AureliaVenn / etsy-empire
 
 Egy termékmappát (termekek/<slug>/listing.json + PDF + képek) Etsy-n
 **piszkozatként** (draft) tölt fel az Etsy Open API v3-mal; --aktival esetén
-utána élesíti is (0,20 $ díj). Nóra döntése (2026-11-10): Etsy-n automatikus élesítés.
+utána élesíti is (0,20 $ díj). 2026-12-02 óta: --aktival CSAK Nóra kifejezett "mehet"-je után.
+Kezeli: képek + alt szöveg (listing.json "alt"), videó ("video"), táblázat-termék ("spreadsheet": eredeti fájlnevek).
 
 Használat
   python3 etsy_uploader.py termekek/ready-for-a-dog-kit            # száraz futás (alapértelmezés)
@@ -52,8 +53,18 @@ def check(folder: Path, data: dict) -> list:
     for img in data.get("images", []):
         if not (folder / img).exists():
             errors.append(f"nincs meg a kép: {img}")
-    if data.get("status") not in ("kesz", "jovahagyva"):
-        errors.append(f"status = {data.get('status')} – csak 'kesz' vagy 'jovahagyva' állapotú termék tölthető fel")
+    if len(data.get("images", [])) > 20:
+        errors.append("több mint 20 kép")
+    alts = data.get("alt", [])
+    if alts and len(alts) != len(data.get("images", [])):
+        errors.append(f"alt szövegek száma ({len(alts)}) ≠ képek száma ({len(data.get('images', []))})")
+    for a in alts:
+        if len(a) > 500:
+            errors.append(f"alt szöveg > 500 karakter: {a[:40]}…")
+    if data.get("video") and not (folder / data["video"]).exists():
+        errors.append(f"nincs meg a videó: {data['video']}")
+    if data.get("status") not in ("kesz", "jovahagyva", "draftra_var"):
+        errors.append(f"status = {data.get('status')} – csak 'kesz', 'jovahagyva' vagy 'draftra_var' állapotú termék tölthető fel")
     return errors
 
 
@@ -78,15 +89,26 @@ def upload(folder: Path, data: dict) -> str:
         data["etsy_listing_id"] = listing_id
         (folder / "listing.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
+        alts = data.get("alt", [])
         for rank, img in enumerate(data.get("images", []), start=1):
+            form = {"rank": rank}
+            if rank <= len(alts):
+                form["alt_text"] = alts[rank - 1]
             with open(folder / img, "rb") as fh:
                 r = requests.post(f"{API}/shops/{shop}/listings/{listing_id}/images", headers=h,
-                                  files={"image": (Path(img).name, fh, "image/jpeg")}, data={"rank": rank}, timeout=120)
+                                  files={"image": (Path(img).name, fh, "image/jpeg")}, data=form, timeout=120)
+                r.raise_for_status()
+
+        if data.get("video"):
+            v = data["video"]
+            with open(folder / v, "rb") as fh:
+                r = requests.post(f"{API}/shops/{shop}/listings/{listing_id}/videos", headers=h,
+                                  files={"video": (Path(v).name, fh, "video/mp4")}, data={"name": Path(v).name}, timeout=300)
                 r.raise_for_status()
 
         nice = e["title"].split(",")[0].translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss", "Ä": "Ae", "Ö": "Oe", "Ü": "Ue"})).replace("?", "").replace("'", "").replace("&", "and").strip().replace(" ", "-")[:40].rstrip("-")  # Etsy: túl hosszú fájlnév → 400 (2026-11-18)
         for f in data.get("files", []):
-            fname = (Path(f).name if f.endswith((".png", ".xlsx", ".docx")) else  # Office-fájl: eredeti név (2026-12-01)
+            fname = (Path(f).name if f.endswith((".png", ".xlsx", ".docx")) or data.get("spreadsheet") else  # táblázat-termék: eredeti név (2026-12-08)  # Office-fájl: eredeti név (2026-12-01)
                      (f"{nice}-English.zip" if f.endswith("-English.zip") else f"{nice}-Deutsch.zip" if f.endswith("-Deutsch.zip") else f"{nice}-US-Letter.zip" if f.endswith("-US-Letter.zip") else f"{nice}-A4.zip" if f.endswith("-A4.zip") else f"{nice}-PNG-files.zip") if f.endswith(".zip") else
                      f"{nice}-A4.pdf" if f.endswith("-A4.pdf") else
                      f"{nice}-Hyperlinked.pdf" if data.get("digital_planner") else  # kattintható tervező (2026-12-01)
@@ -129,7 +151,10 @@ def main():
         print("Száraz futás: minden rendben. Valódi feltöltés: --feltolt")
         return
     listing_id = upload(folder, data)
-    data["status"] = "etsy_piszkozat"
+    data = load_listing(folder)  # upload() közben mentett listing_id megmarad
+    data["status"] = "draft_feltoltve"
+    data["listing_id"] = listing_id
+    data["etsy_edit_url"] = f"https://www.etsy.com/your/shops/me/listing-editor/edit/{listing_id}"
     data["etsy_listing_id"] = listing_id
     if "--aktival" in sys.argv:
         activate(listing_id)
