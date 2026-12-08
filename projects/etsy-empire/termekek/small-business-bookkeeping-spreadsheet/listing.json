@@ -1,0 +1,239 @@
+{
+ "status": "draftra_var",
+ "created": "2026-12-08",
+ "slug": "small-business-bookkeeping-spreadsheet",
+ "spreadsheet": true,
+ "forras": "Nóra 2026-12-08: Etsy-tablazatok-SEO-es-listazasok.md",
+ "etsy": {
+  "currency": "EUR",
+  "quantity": 999,
+  "who_made": "i_did",
+  "when_made": "2020_2026",
+  "is_supply": false,
+  "type": "download",
+  "taxonomy_id": 12478,
+  "title": "Small Business Bookkeeping Spreadsheet for Google Sheets and Excel, Income Expense Tracker, Profit and Loss",
+  "price": 18.99,
+  "price_usd_terv": 19.99,
+  "tags": [
+   "bookkeeping template",
+   "small business sheet",
+   "bookkeeping excel",
+   "income expense log",
+   "profit and loss",
+   "expense tracker",
+   "business budget",
+   "accounting template",
+   "self employed sheet",
+   "mileage tracker",
+   "sales tracker",
+   "bookkeeping sheets",
+   "business finance"
+  ],
+  "description": "Keep your small business books simple with this Small Business Bookkeeping Spreadsheet for Google Sheets and Excel. Log income and expenses in minutes and watch your profit and loss, monthly totals and dashboard update automatically.\n\nBuilt for freelancers, side hustlers, self-employed people and small service businesses who want clear numbers without expensive accounting software.\n\nWHAT'S INSIDE\n• Start Here tab with step-by-step instructions\n• Settings: choose your currency, year and your own categories\n• Income Log and Expense Log with drop-down categories\n• Mileage Log for business trips\n• Monthly Summary that totals everything for you\n• Profit and Loss for the full year\n• Dashboard with charts: income vs. expenses, profit by month, top spending categories\n• Invoice Tracker: sent, due and paid\n• Year-End Summary you can hand to your accountant\n• Example version with sample data + blank version\n\nHOW IT WORKS\n1. Download the PDF and the ZIP file after purchase.\n2. Google Sheets: click the link in the PDF and choose \"Make a copy\".\n3. Excel: unzip and open the .xlsx file.\n4. Enter your numbers. All totals, charts and reports update automatically.\n\nWHAT YOU GET\n• 1 PDF with your Google Sheets link and instructions\n• 1 ZIP file with the Excel (.xlsx) version\n\nCOMPATIBILITY\n• Google Sheets (free Google account), Microsoft Excel 2016 or newer, Mac and PC\n• Best used on a computer; viewing on phone or tablet works in the Google Sheets app\n\nGOOD TO KNOW\n• Instant digital download. No physical item will be shipped.\n• For personal or single-business use. Please do not resell or share the file.\n• This template is an organizing tool. It is not financial, tax or legal advice.\n• Because this is a digital product, returns are not accepted. If anything does not work, message us and we will help.\n\nDesigned by AureliaVenn. This template was created with the help of digital tools, including AI, and was reviewed and tested by us.",
+  "state": "draft",
+  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár."
+ },
+ "files": [
+  "files/Small-Business-Bookkeeping-Google-Sheets-Link-and-Instructions.pdf",
+  "files/Small-Business-Bookkeeping-Excel.zip"
+ ],
+ "tabs": [
+  [
+   "Start Here",
+   "Step-by-step instructions"
+  ],
+  [
+   "Settings",
+   "Currency, year, your categories"
+  ],
+  [
+   "Dashboard",
+   "Charts and key numbers"
+  ],
+  [
+   "Income Log",
+   "Drop-down categories"
+  ],
+  [
+   "Expense Log",
+   "Receipt check column"
+  ],
+  [
+   "Mileage Log",
+   "Deduction at your rate"
+  ],
+  [
+   "Invoice Tracker",
+   "Paid, due or overdue"
+  ],
+  [
+   "Monthly Summary",
+   "Totals by month"
+  ],
+  [
+   "Profit and Loss",
+   "By category and month"
+  ],
+  [
+   "Year-End Summary",
+   "One page for your accountant"
+  ]
+ ],
+ "kepek_terv": [
+  {
+   "nev": "cover",
+   "tipus": "cover",
+   "felirat": "Small Business Bookkeeping Spreadsheet",
+   "alfelirat": "Automated Dashboard · Income · Expenses · Profit",
+   "screen": "03-Dashboard.png"
+  },
+  {
+   "nev": "tabs",
+   "tipus": "tabs",
+   "felirat": "10 tabs inside",
+   "alfelirat": "Example version with sample data + blank version"
+  },
+  {
+   "nev": "income",
+   "tipus": "screen",
+   "felirat": "Log income in seconds",
+   "alfelirat": "Pick the category and payment method from a drop-down",
+   "screen": "04-Income-Log.png"
+  },
+  {
+   "nev": "expenses",
+   "tipus": "screen",
+   "felirat": "Track every expense by category",
+   "alfelirat": "Your own categories, set once on the Settings tab",
+   "screen": "05-Expense-Log.png"
+  },
+  {
+   "nev": "profit-loss",
+   "tipus": "screen",
+   "felirat": "Profit and Loss, done for you",
+   "alfelirat": "Every category, every month, totaled automatically",
+   "screen": "09-Profit-and-Loss.png",
+   "top": 470,
+   "crop": [
+    0,
+    0,
+    0.58,
+    1
+   ]
+  },
+  {
+   "nev": "dashboard",
+   "tipus": "screen",
+   "felirat": "See your year at a glance",
+   "alfelirat": "Key numbers and charts update as you type",
+   "screen": "03-Dashboard.png",
+   "top": 430
+  },
+  {
+   "nev": "mileage-invoices",
+   "tipus": "screen",
+   "felirat": "Mileage and invoices in one place",
+   "alfelirat": "Invoice status changes to Paid, Due or Overdue by itself",
+   "screen": "07-Invoice-Tracker.png"
+  },
+  {
+   "nev": "how-it-works",
+   "tipus": "steps",
+   "felirat": "How it works: 3 easy steps",
+   "alfelirat": "No formulas to write. No software to buy.",
+   "lepesek": [
+    [
+     "Download",
+     "Get the PDF and the ZIP file right after purchase."
+    ],
+    [
+     "Make a copy or open",
+     "Google Sheets: click the link in the PDF and choose Make a copy. Excel: unzip and open the .xlsx file."
+    ],
+    [
+     "Fill it in",
+     "Type your numbers. Totals, charts and reports update by themselves."
+    ]
+   ]
+  },
+  {
+   "nev": "compatibility",
+   "tipus": "steps",
+   "felirat": "Works on Google Sheets and Excel",
+   "alfelirat": "Mac and PC",
+   "lepesek": [
+    [
+     "Google Sheets",
+     "Free Google account. View and edit on phone or tablet with the Sheets app."
+    ],
+    [
+     "Microsoft Excel",
+     "Excel 2016 or newer, Mac and PC."
+    ],
+    [
+     "Your data stays yours",
+     "Your copy lives in your own Google Drive or on your computer."
+    ]
+   ]
+  },
+  {
+   "nev": "what-you-get",
+   "tipus": "steps",
+   "felirat": "Instant download: what you get",
+   "alfelirat": "Digital product. No physical item will be shipped.",
+   "lepesek": [
+    [
+     "1 PDF",
+     "Your Google Sheets copy link + instructions."
+    ],
+    [
+     "1 ZIP file",
+     "Excel (.xlsx) version: example and blank."
+    ],
+    [
+     "Help if you need it",
+     "Message us on Etsy and we will help."
+    ]
+   ]
+  }
+ ],
+ "valos_kepernyokep": "03-Dashboard.png",
+ "alt": [
+  "Small business bookkeeping spreadsheet dashboard shown on a laptop and phone, with income, expenses and profit charts for Google Sheets and Excel.",
+  "Small business bookkeeping spreadsheet: list of the 10 tabs inside, from Start Here to Year-End Summary.",
+  "Income log tab of the bookkeeping spreadsheet with date, client, category, payment method and amount columns.",
+  "Expense log tab with drop-down expense categories and a receipt filed column.",
+  "Profit and loss sheet showing income and expenses by category for each month of the year.",
+  "Bookkeeping dashboard with income, expenses, net profit and charts by month.",
+  "Invoice tracker showing paid, due and overdue invoices.",
+  "How the bookkeeping spreadsheet works in three steps: download, make a copy or open in Excel, fill it in.",
+  "Compatibility: Google Sheets and Microsoft Excel 2016 or newer on Mac and PC.",
+  "What you get: one PDF with the Google Sheets link and one ZIP file with the Excel version.",
+  "Unedited screenshot of the real dashboard tab of the small business bookkeeping spreadsheet with sample data."
+ ],
+ "sheets_links": {
+  "blank": "https://docs.google.com/spreadsheets/d/1udqk6gSBjgJA0n4QJe4KmvERoSUh2m4Riv87n-JLsos/copy",
+  "example": "https://docs.google.com/spreadsheets/d/1txVu3fZ0P2PFlNHL0PQTZoyutQ3LwBjzv4sH9J-Q2Lk/copy"
+ },
+ "drive_ids": {
+  "blank": "1udqk6gSBjgJA0n4QJe4KmvERoSUh2m4Riv87n-JLsos",
+  "example": "1txVu3fZ0P2PFlNHL0PQTZoyutQ3LwBjzv4sH9J-Q2Lk",
+  "megosztva": false,
+  "locale": "en_US"
+ },
+ "video": "video/dashboard-fills-in.mp4",
+ "images": [
+  "kepek/01-cover.jpg",
+  "kepek/02-tabs.jpg",
+  "kepek/03-income.jpg",
+  "kepek/04-expenses.jpg",
+  "kepek/05-profit-loss.jpg",
+  "kepek/06-dashboard.jpg",
+  "kepek/07-mileage-invoices.jpg",
+  "kepek/08-how-it-works.jpg",
+  "kepek/09-compatibility.jpg",
+  "kepek/10-what-you-get.jpg",
+  "kepek/11-real-screenshot.jpg"
+ ]
+}
