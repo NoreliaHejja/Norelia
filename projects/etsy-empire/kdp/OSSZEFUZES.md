@@ -13,7 +13,7 @@ Szabály: a hosszú könyv „közbenső” napjain (amikor nem készül kész k
 | # | Könyv | Forrás | EN | DE |
 |---|---|---|---|---|
 | 1 | Large Print Word Search for Adults (100 rejtvény, nagy betű) | T1 trend + generátor | KÉSZ 2026-12-06 (`kdp/large-print-word-search/`, 120 old., 8,99 $) | – |
-| 2 | Self-Compassion Journal for Women (90 napos, a Gentle Life Guides mellé) | T3 trend + Still Lit gyakorlatai | – | – |
+| 2 | Self-Compassion Journal for Women (90 napos, a Gentle Life Guides mellé) | T3 trend + Still Lit gyakorlatai | KÉSZ 2026-12-09 (`kdp/self-compassion-journal/`, 108 old., 9,99 $) | – |
 | 3 | Bold & Easy Coloring Book for Adults (50 kép) | T4 trend + linework | – | – |
 | 4 | Cat & Dog Owner Planner (cat-enrichment-planner + ready-for-a-dog-kit bővítve) | Etsy | – | – |
 | 5 | Reading Journal / Book Lover's Log | T2 trend | – | – |
