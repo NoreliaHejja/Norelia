@@ -28,6 +28,7 @@ Csomagok: `projects/etsy-empire/books/_zip/2026-11-23/` (ha a konténer újraind
 | – | **Die Frau, die neu anfing DE** (kész 12-08) | papír + Kindle a **dec. 21-i héten** (az EN Starting Over mellé; 4 hely) | 74 old.; 10,99 € / 4,99 €; zip: books/_zip/starting-over-mom-de-kdp.zip |
 
 | – | **Reading Journal** (EN, kész 12-10) | csak papír a **dec. 21-i héten** (5. hely: Starting Over EN ×2 + DE ×2 + ez) | 100 old.; 8,99 $; borító 17,473 × 11,25 in, gerincfelirattal; Kindle nincs; zip: books/_zip/reading-journal-kdp.zip |
+| – | **Mein Lesetagebuch** (DE, kész 12-11) | csak papír a **dec. 28-i héten** (1. hely; amazon.de) | 100 old.; 8,99 €; borító 17,473 × 11,25 in; Kindle nincs; zip: books/_zip/lesetagebuch-kdp.zip |
 ### Korábbi terv (2026-11-14)
 | Prior. | Könyv | Piac | Miért most | Hét | Fent? |
 |---|---|---|---|---|---|

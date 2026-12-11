@@ -16,7 +16,7 @@ Szabály: a hosszú könyv „közbenső” napjain (amikor nem készül kész k
 | 2 | Self-Compassion Journal for Women (90 napos, a Gentle Life Guides mellé) | T3 trend + Still Lit gyakorlatai | KÉSZ 2026-12-09 (`kdp/self-compassion-journal/`, 108 old., 9,99 $) | – |
 | 3 | Bold & Easy Coloring Book for Adults (50 kép) | T4 trend + linework | ELHALASZTVA 2026-12-10: 50 AI-vonalrajz kell (Higgsfield-kredit) → Nóra dönt | – |
 | 4 | Cat & Dog Owner Planner (cat-enrichment-planner + ready-for-a-dog-kit bővítve) | Etsy | – | – |
-| 5 | Reading Journal / Book Lover's Log | T2 trend | KÉSZ 2026-12-10 (`kdp/reading-journal/`, 100 old., 8,99 $) | – |
+| 5 | Reading Journal / Book Lover's Log | T2 trend | KÉSZ 2026-12-10 (`kdp/reading-journal/`, 100 old., 8,99 $) | KÉSZ 2026-12-11 Mein Lesetagebuch (`kdp/lesetagebuch/`, 100 old., 8,99 €) |
 | 6 | következő 3–4 új Etsy-termék tematikus csomagja | Etsy | – | – |
 
 ## KDP-kapu (Nóra, 2026-11-14) – minden összefűzött könyvre is

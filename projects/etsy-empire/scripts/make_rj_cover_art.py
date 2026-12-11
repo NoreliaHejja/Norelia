@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Borító-előlap (szöveg nélküli háttér) a Reading Journal KDP-könyvhöz: sötétkék háttér, saját rajzolású könyvkupac + bögre (nem AI).
    python3 scripts/make_rj_cover_art.py → kdp/reading-journal/front-art.png"""
+import sys
 from pathlib import Path
 from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,4 +23,4 @@ for k in range(3):
     sx = mx - 110 + k * 110
     d.arc((sx - 40, my - 640, sx + 40, my - 440), 90, 270, fill=(236, 228, 210), width=14)
     d.arc((sx - 40, my - 520, sx + 40, my - 360), 270, 90, fill=(236, 228, 210), width=14)
-out = ROOT / "kdp/reading-journal/front-art.png"; img.save(out); print(out)
+out = ROOT / "kdp" / (sys.argv[1] if len(sys.argv)>1 else "reading-journal") / "front-art.png"; img.save(out); print(out)
