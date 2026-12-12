@@ -1,0 +1,262 @@
+{
+ "status": "draft_feltoltve",
+ "created": "2026-12-08",
+ "slug": "wedding-planner-spreadsheet",
+ "spreadsheet": true,
+ "forras": "Nóra 2026-12-08: Etsy-tablazatok-SEO-es-listazasok.md",
+ "etsy": {
+  "currency": "EUR",
+  "quantity": 999,
+  "who_made": "i_did",
+  "when_made": "2020_2026",
+  "is_supply": false,
+  "type": "download",
+  "taxonomy_id": 1678,
+  "title": "Wedding Planner Spreadsheet Google Sheets and Excel, Wedding Budget Tracker, Guest List, Timeline, Seating Plan",
+  "price": 16.99,
+  "price_usd_terv": 17.99,
+  "tags": [
+   "wedding planner",
+   "wedding budget",
+   "wedding spreadsheet",
+   "wedding checklist",
+   "guest list tracker",
+   "wedding timeline",
+   "seating chart",
+   "wedding organizer",
+   "wedding planning",
+   "rsvp tracker",
+   "wedding google sheet",
+   "engagement gift",
+   "bride to be gift"
+  ],
+  "description": "Plan your whole wedding in one place with this all-in-one Wedding Planner Spreadsheet for Google Sheets and Excel. Track your wedding budget, guest list, RSVPs, seating plan, vendors and timeline, and see your progress on one simple dashboard.\n\nPerfect for brides, grooms, couples and anyone helping to plan a wedding. Also a thoughtful engagement gift.\n\nWHAT'S INSIDE\n• Start Here tab with step-by-step instructions\n• Dashboard with countdown, budget spent and left, and checklist progress\n• Wedding Budget Tracker: estimated vs. actual, paid and due\n• Guest List with RSVP, meal choice, table number, gift and thank-you note tracking\n• Seating Plan that counts guests per table automatically\n• 12-Month Wedding Checklist in order\n• Vendor Contacts with deposits, contracts and due dates\n• Payment Schedule so nothing is missed\n• Wedding Day Timeline, hour by hour\n• Example version with sample data + blank version\n\nHOW IT WORKS\n1. Download the PDF and the ZIP file after purchase.\n2. Google Sheets: click the link in the PDF and choose \"Make a copy\". Share it with your partner or planner.\n3. Excel: unzip and open the .xlsx file.\n4. Fill in your details. Totals, countdown and progress update automatically.\n\nWHAT YOU GET\n• 1 PDF with your Google Sheets link and instructions\n• 1 ZIP file with the Excel (.xlsx) version\n\nCOMPATIBILITY\n• Google Sheets (free Google account), Microsoft Excel 2016 or newer, Mac and PC\n• Google Sheets version can be shared and edited together on phone, tablet or computer\n\nGOOD TO KNOW\n• Instant digital download. No physical item will be shipped.\n• For personal use. Please do not resell or share the file.\n• Because this is a digital product, returns are not accepted. If anything does not work, message us and we will help.\n\nDesigned by AureliaVenn. This template was created with the help of digital tools, including AI, and was reviewed and tested by us.",
+  "state": "draft",
+  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár.",
+  "ar_jovahagyva": "Nóra 2026-12-08"
+ },
+ "files": [
+  "files/Wedding-Planner-Google-Sheets-Link-and-Instructions.pdf",
+  "files/Wedding-Planner-Excel.zip"
+ ],
+ "tabs": [
+  [
+   "Start Here",
+   "Step-by-step instructions"
+  ],
+  [
+   "Settings",
+   "Names, date, budget"
+  ],
+  [
+   "Dashboard",
+   "Countdown and progress"
+  ],
+  [
+   "Budget Tracker",
+   "Estimated vs. actual"
+  ],
+  [
+   "Guest List",
+   "RSVP, meal, table, gifts"
+  ],
+  [
+   "Seating Plan",
+   "Guests per table, auto"
+  ],
+  [
+   "12-Month Checklist",
+   "45 tasks in order"
+  ],
+  [
+   "Vendors",
+   "Contracts and deposits"
+  ],
+  [
+   "Payment Schedule",
+   "Due soon and overdue alerts"
+  ],
+  [
+   "Wedding Day Timeline",
+   "Hour by hour"
+  ]
+ ],
+ "kepek_terv": [
+  {
+   "nev": "cover",
+   "tipus": "cover",
+   "felirat": "All-in-One Wedding Planner Spreadsheet",
+   "alfelirat": "Budget · Guests · Seating · Timeline",
+   "screen": "03-Dashboard.png"
+  },
+  {
+   "nev": "tabs",
+   "tipus": "tabs",
+   "felirat": "10 tabs to plan everything",
+   "alfelirat": "Example version with sample data + blank version"
+  },
+  {
+   "nev": "budget",
+   "tipus": "screen",
+   "felirat": "Stay on budget",
+   "alfelirat": "Estimated vs. actual, paid and still due",
+   "screen": "04-Budget-Tracker.png",
+   "crop": [
+    0,
+    0,
+    0.64,
+    1
+   ]
+  },
+  {
+   "nev": "guests",
+   "tipus": "screen",
+   "felirat": "Guest list and RSVPs, sorted",
+   "alfelirat": "Meal choice, table number, gifts and thank-you notes",
+   "screen": "05-Guest-List.png",
+   "crop": [
+    0,
+    0,
+    0.72,
+    1
+   ]
+  },
+  {
+   "nev": "seating",
+   "tipus": "screen",
+   "felirat": "Seating plan made easy",
+   "alfelirat": "Counts guests per table and warns when a table is too full",
+   "screen": "06-Seating-Plan.png"
+  },
+  {
+   "nev": "checklist",
+   "tipus": "screen",
+   "felirat": "Your 12-month checklist",
+   "alfelirat": "Mark tasks Done and watch your progress",
+   "screen": "07-12-Month-Checklist.png",
+   "crop": [
+    0,
+    0,
+    0.75,
+    0.75
+   ]
+  },
+  {
+   "nev": "vendors",
+   "tipus": "screen",
+   "felirat": "Vendors and payments in one place",
+   "alfelirat": "Due soon and overdue payments stand out",
+   "screen": "09-Payment-Schedule.png"
+  },
+  {
+   "nev": "how-it-works",
+   "tipus": "steps",
+   "felirat": "How it works: 3 easy steps",
+   "alfelirat": "No formulas to write.",
+   "lepesek": [
+    [
+     "Download",
+     "Get the PDF and the ZIP file right after purchase."
+    ],
+    [
+     "Make a copy or open",
+     "Google Sheets: click the link in the PDF and choose Make a copy. Excel: unzip and open the .xlsx file."
+    ],
+    [
+     "Fill in your details",
+     "Totals, countdown and progress update by themselves."
+    ]
+   ]
+  },
+  {
+   "nev": "plan-together",
+   "tipus": "steps",
+   "felirat": "Plan together: share with your partner",
+   "alfelirat": "Google Sheets + Excel, Mac and PC",
+   "lepesek": [
+    [
+     "Share your copy",
+     "Invite your partner, parents or planner to edit the same Google Sheet."
+    ],
+    [
+     "On every device",
+     "Phone, tablet or computer with the free Google Sheets app."
+    ],
+    [
+     "Or use Excel",
+     "Excel 2016 or newer, Mac and PC."
+    ]
+   ]
+  },
+  {
+   "nev": "what-you-get",
+   "tipus": "steps",
+   "felirat": "Instant download: what you get",
+   "alfelirat": "Digital product. No physical item will be shipped.",
+   "lepesek": [
+    [
+     "1 PDF",
+     "Your Google Sheets copy link + instructions."
+    ],
+    [
+     "1 ZIP file",
+     "Excel (.xlsx) version: example and blank."
+    ],
+    [
+     "Help if you need it",
+     "Message us on Etsy and we will help."
+    ]
+   ]
+  }
+ ],
+ "valos_kepernyokep": "03-Dashboard.png",
+ "alt": [
+  "All-in-one wedding planner spreadsheet dashboard with countdown, wedding budget and guest list tracker on a laptop and phone, for Google Sheets and Excel.",
+  "Wedding planner spreadsheet: list of the 10 tabs inside, from budget tracker to wedding day timeline.",
+  "Wedding budget tracker with estimated and actual cost, paid so far and still due for each category.",
+  "Wedding guest list with RSVP status, meal choice, table number, gift and thank-you note columns.",
+  "Wedding seating plan that counts guests per table from the guest list.",
+  "12-month wedding checklist with tasks in order and a done column.",
+  "Wedding payment schedule with due soon and overdue status for each vendor payment.",
+  "How the wedding planner spreadsheet works in three steps.",
+  "Share the Google Sheets wedding planner with your partner and plan together on any device.",
+  "What you get: one PDF with the Google Sheets link and one ZIP file with the Excel version.",
+  "Unedited screenshot of the real dashboard tab of the wedding planner spreadsheet with sample data."
+ ],
+ "sheets_links": {
+  "blank": "https://docs.google.com/spreadsheets/d/1TtMp2RmD-0O1QsqGIxJtqq-Z231Epezt5J9JIBzK8rw/copy",
+  "example": "https://docs.google.com/spreadsheets/d/10p-ITWts7GBRDLaeb3MZy5pC4WzJsnEfetGPtRmHDVE/copy"
+ },
+ "drive_ids": {
+  "blank": "1TtMp2RmD-0O1QsqGIxJtqq-Z231Epezt5J9JIBzK8rw",
+  "example": "10p-ITWts7GBRDLaeb3MZy5pC4WzJsnEfetGPtRmHDVE",
+  "megosztva": "anyoneWithLink reader (Nóra jóváhagyta 2026-12-08)",
+  "locale": "en_US"
+ },
+ "video": "video/dashboard-fills-in.mp4",
+ "images": [
+  "kepek/01-cover.jpg",
+  "kepek/02-tabs.jpg",
+  "kepek/03-budget.jpg",
+  "kepek/04-guests.jpg",
+  "kepek/05-seating.jpg",
+  "kepek/06-checklist.jpg",
+  "kepek/07-vendors.jpg",
+  "kepek/08-how-it-works.jpg",
+  "kepek/09-plan-together.jpg",
+  "kepek/10-what-you-get.jpg",
+  "kepek/11-real-screenshot.jpg"
+ ],
+ "dizajn": "scripts/sheet_themes.py",
+ "listing_id": "4635231255",
+ "etsy_listing_id": "4635231255",
+ "etsy_edit_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4635231255",
+ "feltoltes": {
+  "datum": "2026-12-08",
+  "ut": "Alura create_my_listing (draft), fajlok Drive-linkrol",
+  "kepek_feltoltve": 10,
+  "kihagyott_kep": "kepek/09-plan-together.jpg (Alura max 10 kep)",
+  "video": true,
+  "fajlok": 2
+ }
+}

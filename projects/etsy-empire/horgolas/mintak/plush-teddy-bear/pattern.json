@@ -1,0 +1,472 @@
+{
+ "slug": "plush-teddy-bear",
+ "statusz": "kesz",
+ "langs": [
+  "en",
+  "de"
+ ],
+ "name_en": "Plush Teddy Bear – Crochet Pattern",
+ "name_de": "Plüsch-Teddybär – Häkelanleitung",
+ "tagline_en": "A cuddly teddy in chenille yarn: head and body in one piece, soft flat-closed arms and legs, a cream muzzle. About 3 hours.",
+ "tagline_de": "Ein kuscheliger Teddy aus Chenillegarn: Kopf und Körper in einem Stück, weiche flach geschlossene Arme und Beine, eine helle Schnauze. Ca. 3 Stunden.",
+ "level_en": "3/6 – Easy+",
+ "level_de": "3/6 – Leicht+",
+ "size_en": "approx. 18 cm (7 in) tall with chenille yarn and a 5 mm hook",
+ "size_de": "ca. 18 cm hoch mit Chenillegarn und Häkelnadel 5 mm",
+ "hook": "5 mm (US H/8)",
+ "gauge_en": "Not critical. Work tightly so the stuffing doesn't show.",
+ "gauge_de": "Nicht entscheidend. Fest häkeln, damit die Füllung nicht durchscheint.",
+ "materials": [
+  {
+   "text_en": "Chenille (velvet) yarn, bulky weight: main colour about 80 g (light brown), cream about 10 g for the muzzle",
+   "text_de": "Chenillegarn (Samtgarn), dick: Hauptfarbe ca. 80 g (hellbraun), creme ca. 10 g für die Schnauze"
+  },
+  {
+   "text_en": "Two 12 mm safety eyes, black yarn for the nose, fibrefill, 5 mm hook, stitch marker, tapestry needle",
+   "text_de": "Zwei 12-mm-Sicherheitsaugen, schwarzes Garn für die Nase, Füllwatte, Häkelnadel 5 mm, Maschenmarkierer, Wollnadel"
+  }
+ ],
+ "abbr": [
+  "sc",
+  "inc",
+  "sc2tog",
+  "MR",
+  "BLO",
+  "st"
+ ],
+ "notes": [
+  {
+   "text_en": "Work in a continuous spiral and mark the first stitch of each round. Chenille stitches are hard to see: count every round.",
+   "text_de": "In Spiralrunden häkeln und die erste Masche jeder Runde markieren. Chenillemaschen sind schwer zu sehen: jede Runde zählen."
+  },
+  {
+   "text_en": "For children under 3, embroider the eyes instead of using safety eyes.",
+   "text_de": "Für Kinder unter 3 Jahren die Augen aufsticken statt Sicherheitsaugen zu verwenden."
+  }
+ ],
+ "sections": [
+  {
+   "title_en": "Head and body (main colour, one piece)",
+   "title_de": "Kopf und Körper (Hauptfarbe, ein Stück)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Inc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "*Sc in the next 1 st, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächste M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 18,
+     "prev": 12,
+     "change": 6
+    },
+    {
+     "label_en": "Round 4",
+     "label_de": "Runde 4",
+     "en": "*Sc in the next 2 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 2 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 24,
+     "prev": 18,
+     "change": 6
+    },
+    {
+     "label_en": "Round 5",
+     "label_de": "Runde 5",
+     "en": "*Sc in the next 3 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 3 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 30,
+     "prev": 24,
+     "change": 6
+    },
+    {
+     "label_en": "Round 6",
+     "label_de": "Runde 6",
+     "en": "*Sc in the next 4 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 4 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 36,
+     "prev": 30,
+     "change": 6
+    },
+    {
+     "label_en": "Rounds 7–10",
+     "label_de": "Runden 7–10",
+     "en": "Sc in each st around. (4 rounds) Insert the safety eyes between rounds 8 and 9, 7 sts apart.",
+     "de": "1 fM in jede M. (4 Runden) Sicherheitsaugen zwischen Runde 8 und 9 einsetzen, 7 M Abstand.",
+     "count": 36,
+     "prev": 36,
+     "change": 0
+    },
+    {
+     "label_en": "Round 11",
+     "label_de": "Runde 11",
+     "en": "*Sc in the next 4 sts, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 4 M, 2 M zusammen abmaschen.* 6-mal wiederholen.",
+     "count": 30,
+     "prev": 36,
+     "change": -6
+    },
+    {
+     "label_en": "Round 12",
+     "label_de": "Runde 12",
+     "en": "*Sc in the next 3 sts, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 3 M, 2 M zusammen abmaschen.* 6-mal wiederholen.",
+     "count": 24,
+     "prev": 30,
+     "change": -6
+    },
+    {
+     "label_en": "Round 13",
+     "label_de": "Runde 13",
+     "en": "*Sc in the next 2 sts, sc2tog.* Repeat 6 times. Stuff the head firmly.",
+     "de": "*1 fM in die nächsten 2 M, 2 M zusammen abmaschen.* 6-mal wiederholen. Kopf fest ausstopfen.",
+     "count": 18,
+     "prev": 24,
+     "change": -6
+    },
+    {
+     "label_en": "Round 14",
+     "label_de": "Runde 14",
+     "en": "Sc in each st around. This is the neck.",
+     "de": "1 fM in jede M. Das ist der Hals.",
+     "count": 18,
+     "prev": 18,
+     "change": 0
+    },
+    {
+     "label_en": "Round 15",
+     "label_de": "Runde 15",
+     "en": "*Sc in the next 2 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 2 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 24,
+     "prev": 18,
+     "change": 6
+    },
+    {
+     "label_en": "Round 16",
+     "label_de": "Runde 16",
+     "en": "*Sc in the next 3 sts, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 3 M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 30,
+     "prev": 24,
+     "change": 6
+    },
+    {
+     "label_en": "Rounds 17–21",
+     "label_de": "Runden 17–21",
+     "en": "Sc in each st around. (5 rounds)",
+     "de": "1 fM in jede M. (5 Runden)",
+     "count": 30,
+     "prev": 30,
+     "change": 0
+    },
+    {
+     "label_en": "Round 22",
+     "label_de": "Runde 22",
+     "en": "*Sc in the next 3 sts, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 3 M, 2 M zusammen abmaschen.* 6-mal wiederholen.",
+     "count": 24,
+     "prev": 30,
+     "change": -6
+    },
+    {
+     "label_en": "Round 23",
+     "label_de": "Runde 23",
+     "en": "*Sc in the next 2 sts, sc2tog.* Repeat 6 times. Stuff the body firmly.",
+     "de": "*1 fM in die nächsten 2 M, 2 M zusammen abmaschen.* 6-mal wiederholen. Körper fest ausstopfen.",
+     "count": 18,
+     "prev": 24,
+     "change": -6
+    },
+    {
+     "label_en": "Round 24",
+     "label_de": "Runde 24",
+     "en": "*Sc in the next 1 st, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächste M, 2 M zusammen abmaschen.* 6-mal wiederholen.",
+     "count": 12,
+     "prev": 18,
+     "change": -6
+    },
+    {
+     "label_en": "Round 25",
+     "label_de": "Runde 25",
+     "en": "Sc2tog around. Close the opening and weave in the end.",
+     "de": "Immer 2 M zusammen abmaschen. Öffnung zusammenziehen, Faden vernähen.",
+     "count": 6,
+     "prev": 12,
+     "change": -6
+    }
+   ]
+  },
+  {
+   "title_en": "Muzzle (cream)",
+   "title_de": "Schnauze (creme)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Inc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "*Sc in the next 1 st, inc.* Repeat 6 times.",
+     "de": "*1 fM in die nächste M, 1 Zunahme.* 6-mal wiederholen.",
+     "count": 18,
+     "prev": 12,
+     "change": 6
+    },
+    {
+     "label_en": "Round 4",
+     "label_de": "Runde 4",
+     "en": "Sc in each st around. Fasten off with a long tail.",
+     "de": "1 fM in jede M. Langen Faden lassen.",
+     "count": 18,
+     "prev": 18,
+     "change": 0
+    }
+   ]
+  },
+  {
+   "title_en": "Ear (main colour, make 2)",
+   "title_de": "Ohr (Hauptfarbe, 2x)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Inc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "Sc in each st around.",
+     "de": "1 fM in jede M.",
+     "count": 12,
+     "prev": 12,
+     "change": 0
+    },
+    {
+     "label_en": "Close",
+     "label_de": "Schließen",
+     "en": "Fold flat and work 6 sc through both layers. Fasten off with a long tail.",
+     "de": "Flach legen und 6 fM durch beide Lagen häkeln. Langen Faden lassen.",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "title_en": "Arm (main colour, make 2)",
+   "title_de": "Arm (Hauptfarbe, 2x)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "*Sc in the next 2 sts, inc.* Repeat 2 times.",
+     "de": "*1 fM in die nächsten 2 M, 1 Zunahme.* 2-mal wiederholen.",
+     "count": 8,
+     "prev": 6,
+     "change": 2
+    },
+    {
+     "label_en": "Rounds 3–8",
+     "label_de": "Runden 3–8",
+     "en": "Sc in each st around. (6 rounds) Stuff only the lower half.",
+     "de": "1 fM in jede M. (6 Runden) Nur die untere Hälfte stopfen.",
+     "count": 8,
+     "prev": 8,
+     "change": 0
+    },
+    {
+     "label_en": "Close",
+     "label_de": "Schließen",
+     "en": "Fold flat and work 4 sc through both layers. Fasten off with a long tail.",
+     "de": "Flach legen und 4 fM durch beide Lagen häkeln. Langen Faden lassen.",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "title_en": "Leg (main colour, make 2)",
+   "title_de": "Bein (Hauptfarbe, 2x)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Inc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "*Sc in the next 1 st, inc.* Repeat 6 times. This is the sole.",
+     "de": "*1 fM in die nächste M, 1 Zunahme.* 6-mal wiederholen. Das ist die Sohle.",
+     "count": 18,
+     "prev": 12,
+     "change": 6
+    },
+    {
+     "label_en": "Round 4",
+     "label_de": "Runde 4",
+     "en": "Back loop only: sc in each st around.",
+     "de": "Nur ins hintere Maschenglied: 1 fM in jede M.",
+     "count": 18,
+     "prev": 18,
+     "change": 0
+    },
+    {
+     "label_en": "Round 5",
+     "label_de": "Runde 5",
+     "en": "Sc in each st around.",
+     "de": "1 fM in jede M.",
+     "count": 18,
+     "prev": 18,
+     "change": 0
+    },
+    {
+     "label_en": "Round 6",
+     "label_de": "Runde 6",
+     "en": "*Sc in the next 1 st, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächste M, 2 M zusammen abmaschen.* 6-mal wiederholen.",
+     "count": 12,
+     "prev": 18,
+     "change": -6
+    },
+    {
+     "label_en": "Rounds 7–9",
+     "label_de": "Runden 7–9",
+     "en": "Sc in each st around. (3 rounds) Stuff firmly.",
+     "de": "1 fM in jede M. (3 Runden) Fest ausstopfen.",
+     "count": 12,
+     "prev": 12,
+     "change": 0
+    },
+    {
+     "label_en": "Close",
+     "label_de": "Schließen",
+     "en": "Fold flat and work 6 sc through both layers. Fasten off with a long tail.",
+     "de": "Flach legen und 6 fM durch beide Lagen häkeln. Langen Faden lassen.",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "title_en": "Tail (main colour)",
+   "title_de": "Schwanz (Hauptfarbe)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring.",
+     "de": "Fadenring, 6 fM in den Ring.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "Sc in each st around. Fasten off with a long tail.",
+     "de": "1 fM in jede M. Langen Faden lassen.",
+     "count": 6,
+     "prev": 6,
+     "change": 0
+    }
+   ]
+  }
+ ],
+ "finishing": [
+  {
+   "text_en": "Muzzle: stuff lightly and sew it centred below the eyes, over rounds 9–12 of the head. Embroider a small triangle nose on the muzzle with black yarn.",
+   "text_de": "Schnauze: leicht ausstopfen und mittig unter den Augen auf Runde 9–12 des Kopfes nähen. Mit schwarzem Garn eine kleine dreieckige Nase aufsticken."
+  },
+  {
+   "text_en": "Ears: sew the flat edge to rounds 4–6 of the head, about 9 sts apart.",
+   "text_de": "Ohren: die flache Kante an Runde 4–6 des Kopfes nähen, ca. 9 M Abstand."
+  },
+  {
+   "text_en": "Arms: sew the flat top to the sides of the body at round 15, just below the neck.",
+   "text_de": "Arme: die flache Oberkante seitlich an Runde 15 des Körpers nähen, direkt unter dem Hals."
+  },
+  {
+   "text_en": "Legs: sew the flat top to the front of the body at rounds 21–22, so the bear can sit.",
+   "text_de": "Beine: die flache Oberkante vorne an Runde 21–22 des Körpers nähen, damit der Bär sitzen kann."
+  },
+  {
+   "text_en": "Tail: sew to the back of the body at round 22. Happy hooking!",
+   "text_de": "Schwanz: hinten an Runde 22 des Körpers nähen. Viel Spaß beim Häkeln!"
+  }
+ ],
+ "figures": [
+  {
+   "fn": "circle_chart",
+   "args": {
+    "counts": [
+     6,
+     12,
+     18,
+     24,
+     30,
+     36
+    ]
+   },
+   "cap_hu": "Fej 1–6. kör",
+   "cap_en": "Head rounds 1–6 (6 increases per round)",
+   "cap_de": "Kopf Runde 1–6 (6 Zunahmen pro Runde)"
+  }
+ ],
+ "legend": [
+  "sc",
+  "inc",
+  "mr"
+ ]
+}

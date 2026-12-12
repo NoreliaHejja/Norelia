@@ -1,0 +1,188 @@
+{
+ "slug": "granny-square-basket",
+ "statusz": "kesz",
+ "langs": [
+  "en",
+  "de",
+  "hu"
+ ],
+ "name_en": "Granny Square Basket – Crochet Pattern",
+ "name_de": "Granny-Square-Korb – Häkelanleitung",
+ "tagline_en": "Five classic granny squares joined into an open box basket with a sturdy single-crochet rim. About 3 hours.",
+ "tagline_de": "Fünf klassische Granny Squares, zu einem offenen Korb zusammengenäht, mit festem Rand. Ca. 3 Stunden.",
+ "level_en": "3/6 – Easy+",
+ "level_de": "3/6 – Leicht+",
+ "size_en": "approx. 13 × 13 × 13 cm (5 in cube) with worsted cotton held double",
+ "size_de": "ca. 13 × 13 × 13 cm mit doppeltem mittelstarkem Baumwollgarn",
+ "hook": "5 mm (US H/8)",
+ "gauge_en": "One 4-round square = about 13 cm with yarn held double.",
+ "gauge_de": "Ein Quadrat mit 4 Runden = ca. 13 cm mit doppeltem Faden.",
+ "materials": [
+  {
+   "text_en": "Worsted cotton yarn held double, about 150 g in total (use 2–4 colours for a scrappy look)",
+   "text_de": "Mittelstarkes Baumwollgarn doppelt, insgesamt ca. 150 g (2–4 Farben für einen bunten Look)",
+   "text_hu": "Közepes vastagságú pamutfonal duplán, összesen kb. 150 g (2–4 színnel vidámabb)"
+  },
+  {
+   "text_en": "5 mm hook, tapestry needle, scissors",
+   "text_de": "Häkelnadel 5 mm, Wollnadel, Schere",
+   "text_hu": "5 mm-es horgolótű, varrótű (tompa hegyű), olló"
+  }
+ ],
+ "abbr": [
+  "ch",
+  "sl st",
+  "dc",
+  "sc",
+  "MR",
+  "st"
+ ],
+ "notes": [
+  {
+   "text_en": "Start: each square begins with a magic ring at its centre. Make 5 squares: 1 base + 4 sides.",
+   "text_de": "Anfang: Jedes Quadrat beginnt mit einem Fadenring in der Mitte. 5 Quadrate häkeln: 1 Boden + 4 Seiten.",
+   "text_hu": "Kezdés: minden négyzet közepe egy varázsgyűrű. 5 négyzet kell: 1 alj + 4 oldal."
+  },
+  {
+   "text_en": "Change colour at the start of any round for stripes. The ch 3 at the start of a round counts as a dc.",
+   "text_de": "Für Streifen am Rundenanfang die Farbe wechseln. Die 3 Lm am Rundenanfang zählen als Stb.",
+   "text_hu": "Csíkokhoz bármelyik kör elején válthatsz színt. A kör eleji 3 lsz 1 ep-nak számít."
+  },
+  {
+   "text_en": "Bigger basket: add a 5th and 6th round to each square (one more 3-dc group per side each round); about 17 cm per side.",
+   "text_de": "Größerer Korb: jedem Quadrat eine 5. und 6. Runde geben (pro Runde eine 3-Stb-Gruppe mehr pro Seite); ca. 17 cm pro Seite.",
+   "text_hu": "Nagyobb kosár: minden négyzethez horgolj egy 5. és 6. kört (körönként oldalanként eggyel több 3 ep-os csoport); így kb. 17 cm egy oldal."
+  }
+ ],
+ "sections": [
+  {
+   "title_en": "Granny square (make 5)",
+   "title_de": "Granny Square (5x)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "en": "Magic ring. Ch 3 (counts as dc), 2 dc, ch 2, *3 dc, ch 2* 2 more times. Join with a sl st to the top of ch 3.",
+     "de": "Fadenring. 3 Lm (zählen als Stb), 2 Stb, 2 Lm, *3 Stb, 2 Lm* noch 2-mal. Mit 1 Km in die 3. Lm schließen.",
+     "count": 12,
+     "label_de": "Runde 1",
+     "label_hu": "1. kör",
+     "hu": "Varázsgyűrű. 3 lsz (1 ep-nak számít), 2 ep, 2 lsz, *3 ep, 2 lsz* még 2-szer. Zárd 1 ksz-mel a 3. lsz-be."
+    },
+    {
+     "label_en": "Round 2",
+     "en": "Sl st into the first corner space. Ch 3, 2 dc, ch 2, 3 dc in the same space (corner). In every other corner space: 3 dc, ch 2, 3 dc. Ch 1 between the corner groups. Join with a sl st.",
+     "de": "Mit Km in den ersten Eckbogen. 3 Lm, 2 Stb, 2 Lm, 3 Stb in denselben Bogen (Ecke). In jeden weiteren Eckbogen: 3 Stb, 2 Lm, 3 Stb. Zwischen den Eckgruppen 1 Lm. Mit 1 Km schließen.",
+     "count": 24,
+     "label_de": "Runde 2",
+     "prev": 12,
+     "change": 12,
+     "label_hu": "2. kör",
+     "hu": "Ksz-mel menj az első sarokívbe. 3 lsz, 2 ep, 2 lsz, 3 ep ugyanabba az ívbe (sarok). Minden további sarokívbe: 3 ep, 2 lsz, 3 ep. A sarokcsoportok közé 1 lsz. Zárd 1 ksz-mel."
+    },
+    {
+     "label_en": "Round 3",
+     "en": "Sl st into the first corner space. Ch 3, 2 dc, ch 2, 3 dc in the same space (corner). In every other corner space: 3 dc, ch 2, 3 dc. Ch 1 between all groups; along each side work 3 dc in every ch-1 space (1 group(s) per side). Join with a sl st.",
+     "de": "Mit Km in den ersten Eckbogen. 3 Lm, 2 Stb, 2 Lm, 3 Stb in denselben Bogen (Ecke). In jeden weiteren Eckbogen: 3 Stb, 2 Lm, 3 Stb. Zwischen allen Gruppen 1 Lm; an den Seiten in jeden 1-Lm-Bogen 3 Stb (1 Gruppe(n) pro Seite). Mit 1 Km schließen.",
+     "count": 36,
+     "label_de": "Runde 3",
+     "prev": 24,
+     "change": 12,
+     "label_hu": "3. kör",
+     "hu": "Ksz-mel menj az első sarokívbe. 3 lsz, 2 ep, 2 lsz, 3 ep ugyanabba az ívbe (sarok). Minden további sarokívbe: 3 ep, 2 lsz, 3 ep. Minden csoport közé 1 lsz; az oldalakon minden 1 lsz-es ívbe 3 ep (oldalanként 1 csoport). Zárd 1 ksz-mel."
+    },
+    {
+     "label_en": "Round 4",
+     "en": "Sl st into the first corner space. Ch 3, 2 dc, ch 2, 3 dc in the same space (corner). In every other corner space: 3 dc, ch 2, 3 dc. Ch 1 between all groups; along each side work 3 dc in every ch-1 space (2 group(s) per side). Join with a sl st. Fasten off. Make 5 squares.",
+     "de": "Mit Km in den ersten Eckbogen. 3 Lm, 2 Stb, 2 Lm, 3 Stb in denselben Bogen (Ecke). In jeden weiteren Eckbogen: 3 Stb, 2 Lm, 3 Stb. Zwischen allen Gruppen 1 Lm; an den Seiten in jeden 1-Lm-Bogen 3 Stb (2 Gruppe(n) pro Seite). Mit 1 Km schließen. Faden abschneiden. 5 Quadrate häkeln.",
+     "count": 48,
+     "label_de": "Runde 4",
+     "prev": 36,
+     "change": 12,
+     "label_hu": "4. kör",
+     "hu": "Ksz-mel menj az első sarokívbe. 3 lsz, 2 ep, 2 lsz, 3 ep ugyanabba az ívbe (sarok). Minden további sarokívbe: 3 ep, 2 lsz, 3 ep. Minden csoport közé 1 lsz; az oldalakon minden 1 lsz-es ívbe 3 ep (oldalanként 2 csoport). Zárd 1 ksz-mel. Vágd el a fonalat. Készíts 5 négyzetet."
+    }
+   ],
+   "title_hu": "Granny négyzet (5 db)"
+  },
+  {
+   "title_en": "Rim (after joining)",
+   "title_de": "Rand (nach dem Zusammennähen)",
+   "rows": [
+    {
+     "label_en": "Top edge",
+     "label_de": "Oberer Rand",
+     "en": "Join yarn at the top of one side. Ch 1, sc in each dc, each ch-1 space and each corner ch-2 space along all 4 sides (17 sc per side: 12 dc + 3 ch-1 spaces + 2 corner spaces), join. (68 sc) Work 2 more rounds of sc. Fasten off.",
+     "de": "Garn oben an einer Seite anschlingen. 1 Lm, 1 fM in jedes Stb, jeden 1-Lm-Bogen und jeden 2-Lm-Eckbogen an allen 4 Seiten (17 fM pro Seite: 12 Stb + 3 Lm-Bögen + 2 Eckbögen), schließen. (68 fM) Noch 2 Runden fM. Faden abschneiden.",
+     "count": 68,
+     "label_hu": "Felső perem",
+     "hu": "Csatold be a fonalat az egyik oldal tetején. 1 lsz, majd mind a 4 oldalon 1 rp minden ep-ba, minden 1 lsz-es ívbe és minden 2 lsz-es sarokívbe (oldalanként 17 rp: 12 ep + 3 ív + 2 sarokív), zárd. (68 rp) Horgolj még 2 kör rp-t. Vágd el a fonalat."
+    }
+   ],
+   "title_hu": "Perem (összevarrás után)"
+  }
+ ],
+ "finishing": [
+  {
+   "text_en": "Join: lay the base square in the middle and sew one side square to each of its 4 edges along round 4 with a whip stitch through the back loops.",
+   "text_de": "Zusammennähen: Das Bodenquadrat in die Mitte legen und an jede seiner 4 Kanten ein Seitenquadrat entlang Runde 4 im Überwendlingsstich durch die hinteren Maschenglieder nähen.",
+   "text_hu": "Összevarrás: tedd középre az alj négyzetét, és mind a 4 széléhez varrj egy oldalnégyzetet a 4. kör mentén, áthurkoló öltéssel a hátsó szálakon át."
+  },
+  {
+   "text_en": "Fold the sides up and sew the 4 corner seams, matching round 4 to round 4 from the base to the top.",
+   "text_de": "Die Seiten hochklappen und die 4 Ecknähte schließen, Runde 4 an Runde 4 vom Boden bis oben.",
+   "text_hu": "Hajtsd fel az oldalakat, és varrd össze a 4 sarokvarrást: 4. kört a 4. körhöz, az aljtól a tetejéig."
+  },
+  {
+   "text_en": "Work the rim, weave in all ends on the inside. Happy hooking!",
+   "text_de": "Den Rand häkeln, alle Fäden innen vernähen. Viel Spaß beim Häkeln!",
+   "text_hu": "Horgold meg a peremet, a szálvégeket belül dolgozd el. Jó horgolást!"
+  }
+ ],
+ "figures": [
+  {
+   "fn": "shape",
+   "args": {
+    "kind": "basket",
+    "d": {
+     "hu": "≈ 13 cm",
+     "en": "≈ 13 cm (5 in)",
+     "de": "≈ 13 cm"
+    },
+    "h": {
+     "hu": "≈ 13 cm",
+     "en": "≈ 13 cm",
+     "de": "≈ 13 cm"
+    },
+    "base": {
+     "hu": "alj: 1 négyzet",
+     "en": "base: 1 granny square",
+     "de": "Boden: 1 Granny Square"
+    },
+    "handles": "no"
+   },
+   "cap_hu": "Kész forma",
+   "cap_en": "Finished shape",
+   "cap_de": "Fertige Form"
+  },
+  {
+   "fn": "granny_chart",
+   "args": {
+    "rounds": 4
+   },
+   "cap_hu": "Négyzet: a sarkokban 3 ep, 2 lsz, 3 ep; a csoportok között 1 lsz",
+   "cap_en": "Square: corners 3 dc, ch 2, 3 dc; ch 1 between groups",
+   "cap_de": "Quadrat: Ecken 3 Stb, 2 Lm, 3 Stb; 1 Lm zwischen den Gruppen"
+  }
+ ],
+ "legend": [
+  "ch",
+  "sl",
+  "dc",
+  "mr"
+ ],
+ "name_hu": "Granny square kosár – horgolásminta",
+ "tagline_hu": "Öt klasszikus nagymama-négyzet, nyitott dobozkosárrá összevarrva, erős rövidpálcás peremmel. Kb. 3 óra.",
+ "level_hu": "3/6 – Könnyű+",
+ "size_hu": "kb. 13 × 13 × 13 cm, közepes vastagságú pamutfonallal duplán",
+ "gauge_hu": "Egy 4 körös négyzet ≈ 13 cm dupla szállal."
+}
