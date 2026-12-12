@@ -1,5 +1,15 @@
 # Márka: AureliaVenn + Emily
 
+## ÚJ FORMÁTUM (Nóra, 2026-12-12) – FELÜLÍR MINDEN LENTI TARTALOM- ÉS VIDEÓSZABÁLYT
+Ok (Metricool, nov. 12–dec. 12): ~160 poszt → Pinterest ~3 900 megjelenés, **2 bolti kattintás**; TikTok 18 videó, 0 lájk, 1 követő; Instagram 0 követő. Az AI-arcos, reklámszerű posztok nem hoznak látogatót.
+1. **Emily = hang, nem arc.** Új AI-arcos Emily-kép/videó NEM készül. Emily első személyben ír (szöveg, felirat), a kép VALÓDI: Nóra kezei, fonal, horgolás folyamata, kinyomtatott lapok asztalon, valódi PDF-előnézet. AI-címke csak ott, ahol AI-t használtunk (pl. AI-hang, AI-kép).
+2. **80/20:** 80% hasznos tartalom (egy sor/lépés megmutatva, hibajavítás, „3 Valentine classroom idea”, mini-tipp, ingyenes mini-ábra), 20% termék. A termék a végén: „Full pattern / printable → link in bio”.
+3. **Videó (TikTok + IG/FB Reel):** heti 3 (H/Sze/P 19:30), csak Nóra valódi klipjeiből (7–15 mp, 9:16, telefon, természetes fény, arc nem kell). Első 1 mp: felirat-hook (`scripts/reel_overlay.sh`), loopolható vég, természetes hang (horgolás-ASMR) – zene nélkül. Ha nincs új klip: nincs videó (AI-videó helyett kimarad).
+4. **Pinterest = fő forgalomcsatorna:** napi 1 pin, 2:3, valódi kép (kész darab fotója / PDF-oldal közelről) + előny-cím; ugyanarra a listingre 3 változat. Horgolásnál „step” pin (pl. „How to join two lobes for a 3D heart”).
+5. **Közösség (Nóra, napi max. 5 perc, opcionális):** a kommentekre válasz; heti 3 horgolós/szülős fiók követése. Claude válasz-szövegjavaslatot ad.
+6. **Mérés hetente:** profilmegtekintés, Pinterest outbound click, Etsy-látogatás a social forrásból. Cél jan. 31-ig: ≥ 30 outbound click/hó; ha nincs meg, a csatornát újratervezzük.
+7. Témarend: dec. 16–febr. 10 Valentin (horgolt szív, Classroom Cards, Cupid Kit) + 2027 tervezők; jan. 15-től húsvéti előkészítés.
+
 ## Szerepek
 - **AureliaVenn** — az Etsy-bolt, semleges esernyőmárka. Több karakter is befér.
 - **Emily** — AI-generált közösségimédia-arc (Higgsfield), US-célpiac. Nem új persona — mindig ezt a meglévő karaktert jelenti.
