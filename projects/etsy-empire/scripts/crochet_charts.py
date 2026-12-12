@@ -261,6 +261,12 @@ def shape(kind, lang, **k):
               + f'<rect x="104" y="176" width="212" height="12" rx="6" fill="{L2}" stroke="{S}" stroke-width="2"/>'
               f'<circle cx="80" cy="150" r="30" fill="{L2}" stroke="{S}" stroke-width="2"/><circle cx="70" cy="142" r="4" fill="#222"/>'
               + dim(50, 236, 352, 236, k["w"]) + dim(380, 66, 380, 212, k["h"], 26))
+    elif kind == "heart3d":
+        R = "#d9535f"
+        b += (f'<path d="M210,250 C150,210 98,170 98,118 C98,80 126,58 156,58 C182,58 200,74 210,94 C220,74 238,58 264,58 C294,58 322,80 322,118 C322,170 270,210 210,250 Z" fill="{R}" stroke="{S}" stroke-width="2"/>'
+              f'<path d="M156,62 C140,78 140,100 156,116 M264,62 C280,78 280,100 264,116" stroke="#f3b3b8" stroke-width="2" fill="none" opacity=".8"/>'
+              + text(156, 92, k.get("lobe", ""), 10, "#fff") + text(264, 92, k.get("lobe", ""), 10, "#fff")
+              + dim(98, 274, 322, 274, k["w"]) + dim(350, 58, 350, 250, k["h"], 26))
     elif kind == "basket":
         b += (f'<path d="M90,70 L330,70 L330,240 Q330,250 320,250 L100,250 Q90,250 90,240z" fill="{F}" stroke="{S}" stroke-width="2"/>'
               + ('' if k.get("handles") == "no" else f'<rect x="130" y="82" width="40" height="14" rx="7" fill="white" stroke="{S}"/><rect x="250" y="82" width="40" height="14" rx="7" fill="white" stroke="{S}"/>')
