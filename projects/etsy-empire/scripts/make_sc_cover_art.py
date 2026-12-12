@@ -2,6 +2,7 @@
 """Borító-előlap (szöveg nélküli háttér) a Self-Compassion Journal KDP-könyvhöz: zsálya háttér, saját rajzolású ágak és szív (nem AI).
    python3 scripts/make_sc_cover_art.py → kdp/self-compassion-journal/front-art.png"""
 import math
+import sys
 from pathlib import Path
 from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,4 +30,4 @@ branch(W // 2 + 120, H - 300, math.radians(68), 1250, 7)
 cx, cy, s = W // 2, H - 1050, 15
 pts = [(cx + s * 16 * math.sin(t) ** 3, cy - s * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t))) for t in [i / 200 * 2 * math.pi for i in range(200)]]
 d.polygon(pts, fill=ACC)
-out = ROOT / "kdp/self-compassion-journal/front-art.png"; img.save(out); print(out)
+out = ROOT / "kdp" / (sys.argv[1] if len(sys.argv) > 1 else "self-compassion-journal") / "front-art.png"; img.save(out); print(out)

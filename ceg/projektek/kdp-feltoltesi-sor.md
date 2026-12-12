@@ -29,6 +29,7 @@ Csomagok: `projects/etsy-empire/books/_zip/2026-11-23/` (ha a konténer újraind
 
 | – | **Reading Journal** (EN, kész 12-10) | csak papír a **dec. 21-i héten** (5. hely: Starting Over EN ×2 + DE ×2 + ez) | 100 old.; 8,99 $; borító 17,473 × 11,25 in, gerincfelirattal; Kindle nincs; zip: books/_zip/reading-journal-kdp.zip |
 | – | **Mein Lesetagebuch** (DE, kész 12-11) | csak papír a **dec. 28-i héten** (1. hely; amazon.de) | 100 old.; 8,99 €; borító 17,473 × 11,25 in; Kindle nincs; zip: books/_zip/lesetagebuch-kdp.zip |
+| – | **Selbstmitgefühl-Tagebuch für Frauen** (DE, kész 12-12) | csak papír a **dec. 28-i héten** (2. hely; amazon.de; januári újévi önmagunkra figyelés) | 108 old.; 9,99 €; borító 17,490 × 11,25 in; Kindle nincs; zip: books/_zip/selbstmitgefuehl-tagebuch-kdp.zip |
 ### Korábbi terv (2026-11-14)
 | Prior. | Könyv | Piac | Miért most | Hét | Fent? |
 |---|---|---|---|---|---|

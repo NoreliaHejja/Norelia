@@ -199,7 +199,7 @@ def main():
                      "Three things that calm my body:", "Three people I can reach out to:", "Kind words that work for me:",
                      "What I will tell my inner critic:", "One small thing I can always do for myself:"])
                  + "<p class='sub' style='margin-top:auto;font-size:10.5pt'>If you would like more support, the Gentle Life Guides by Clara Linden "
-                   "(for example <i>Still Lit</i> and <i>Who Takes Care of Mom?</i>) offer practical, gentle help for hard seasons.</p></div>")
+                   "(for example <i>Who Takes Care of Mom?</i> and <i>The Woman Who Started Over</i>) offer practical, gentle help for hard seasons.</p></div>")
     K.paros_vege(pages)
     out = K.KDP / SLUG / "tmp" / "interior.html"; K.html(pages, out)
     np = K.render(out, K.KDP / SLUG / "interior.pdf")
