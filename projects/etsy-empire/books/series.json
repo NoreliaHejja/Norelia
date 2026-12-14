@@ -68,6 +68,18 @@
     "still-lit"
    ],
    "status_de": "ready"
+  },
+  "siblings": {
+   "en": "Room Enough for Both of You",
+   "de": "Platz für euch beide",
+   "status": "soon",
+   "hook_en": "for parents who are tired of refereeing sibling fights",
+   "hook_de": "für Eltern, die nicht mehr Schiedsrichter sein wollen",
+   "next": [
+    "yell",
+    "brave"
+   ],
+   "status_de": "soon"
   }
  }
 }
