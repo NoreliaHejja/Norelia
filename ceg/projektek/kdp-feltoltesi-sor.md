@@ -63,3 +63,13 @@ Ami már fent van (Nóra jelöli): ______________________________
 | 3 | **Teachers Pay Teachers** | gyerek karácsonyi foglalkoztatók, kifestők, Kindness Elf osztály-verzió (US tanárok/szülők) | 1–2 nap | **ELVETVE 2026-12-02**: a TPT tiltja az AI-val készült anyagot |
 | 4 | **Payhip** | közvetlen PDF-eladás Emily „link in bio”-jából (5% díj ingyenes csomagban) | azonnal | később (ha Emily-forgalom nő) |
 | – | Lulu / epubli / BoD (papírkönyv máshol) | idén karácsonyra túl lassú és kevés a forgalom | – | ELVETNI (januárban újranézni) |
+
+## Papírkönyves platformok az Amazonon kívül (kutatás 2026-12-14; másodlagos forrásokból, feltöltés előtt a platform saját oldalán ellenőrizni)
+| Platform | AI-szabály | Egyéb feltétel | Nekünk |
+|---|---|---|---|
+| Draft2Digital | igazolt szakértelem nélküli, AI-val készült ismeretterjesztő könyvet NEM fogad el; 40–75% elutasítás | 20 $ belépési díj; főleg e-könyv | ELVETVE a Gentle-könyvekre |
+| Barnes & Noble Press | nem tiltja; AI-készítés/AI-segítség közlése kötelező (e-könyv és papír) | max. 100 cím/fiók (2026-05-14 óta); papír min. 14,99 $ | MEGCSINÁLNI: a 3 hosszú angol könyv (Yell 14,99, Brave 15,99, Room Enough 15,99), papír + keménytábla |
+| IngramSpark | AI-segítség OK, csak AI-val készült könyv nem; közlés: közreműködő „Assisted By: Generative AI”; a „mass-produced” tartalmat elutasíthatja; a továbbadó boltok (Kobo, Apple) saját szabályt alkalmaznak | saját ISBN kell (a KDP-s ISBN nem használható) | TESZTELNI később, saját ISBN után |
+| Lulu | AI-szabályt nem találtunk; a cég maga is AI-s személyre szabott könyveket népszerűsít | saját bolt + kiskereskedelmi terjesztés | MÓDOSÍTANI: csak a naplókra/rejtvényekre, ha kell (kis forgalom) |
+| BoD (DE) | önkéntes AI-jelölést javasol, kötelező szabály nem ismert | DACH-könyvesbolti terjesztés | TESZTELNI: német Gentle-könyvek |
+| tredition (DE) | AI-áltudományos könyveket törölt, szigorított AI-nyilatkozat, bejelentő űrlap | – | ELVETNI egyelőre (a Gentle-könyvek kockázatosak) |
