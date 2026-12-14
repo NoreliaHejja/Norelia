@@ -122,3 +122,15 @@ Készült: 2026-12-14 · Forrás: WebSearch (hivatalos Apple/Google oldalak + sz
 - [Apple EU változások 2026.08](https://www.apple.com/uk/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/) · [TechCrunch](https://techcrunch.com/2026/08/18/apple-overhauls-its-eu-app-store-fees-loosens-rules-for-alternative-app-stores/)
 - [Apple képernyőkép-specifikáció](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications)
 - [4.2 elutasítások (Apple fórum)](https://developer.apple.com/forums/thread/812889) · [Capgo: review 2026](https://capgo.app/blog/how-to-pass-app-store-review-2026/)
+
+## 7. Frissítés 2026-12-14: Knowtech-fiók vagy EV?
+- Tény (Nóra): a Knowtech-nek van D-U-N-S száma, és van Google-fejlesztői fiókja.
+- Számítás 100 Ft nettó bevételre (durva becslés, a könyvelővel ellenőrizni):
+  - **Knowtech:** 9% társasági adó → 91. A Nórára eső 74% → 67,3. Osztalékadó 15% + szocho 13% → **~48 Ft** marad.
+  - **EV átalányadóval** (40% költséghányad; szja 15% + TB 18,5% + szocho 13% a jövedelem 60%-ára) → **~72 Ft** marad.
+- A Knowtech előnye: nincs 12 tesztelős kör, és a cég címe jelenik meg nyilvánosan.
+- Az EV előnye: ~+50% marad Nórának, és a jogi papírok (Impressum, Digistore) már az EV-re szólnak.
+- **Javaslat:** az EV-re kérjünk saját D-U-N-S számot (ingyenes, 5–30 nap), és Google-nél azzal szervezeti fiókot.
+  - Ehhez meg kell nézni, hogy egyéni vállalkozóként nyitható-e szervezeti fiók.
+  - A várakozás alatt készül az app.
+  - A Knowtech-fiók csak tartalék.
