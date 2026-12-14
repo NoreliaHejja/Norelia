@@ -134,3 +134,14 @@ Készült: 2026-12-14 · Forrás: WebSearch (hivatalos Apple/Google oldalak + sz
   - Ehhez meg kell nézni, hogy egyéni vállalkozóként nyitható-e szervezeti fiók.
   - A várakozás alatt készül az app.
   - A Knowtech-fiók csak tartalék.
+
+### 7b. Javított számítás (Nóra: a nyereség a cégben marad, nincs osztalék)
+- **Knowtech:** 100 Ft bevétel → 9% társasági adó után **91 Ft a cégben** marad. Ebből a Nórára jutó rész (74%) **~67 Ft**, de ez nem az ő zsebében van.
+  - A valós költségek (fejlesztés, hirdetés, eszközök) levonhatók a társasági adó alapjából.
+- **EV:** **~72 Ft** készpénz Nórának, a költségeket nem vonhatja le külön.
+- **Új döntés:** a **Knowtech-fiókról indul** a teszt és az élesítés.
+  - Előnyök: gyorsabb (nincs 12 tesztelő, kész fiók), nincs otthoni cím, és a cégnél ~91 Ft marad visszaforgatásra.
+  - Újra kell nézni, ha az app tartósan **>100 000 Ft/hó** bevételt hoz. Akkor kérdés, hogy a pénz Nóra személyes jövedelmi céljához kell-e. Ha igen, az appot át kell vinni az EV fiókjába (az átvitel feltételeit akkor ellenőrizni).
+- **Teendő:**
+  - A Knowtech TEÁOR-jai között legyen 5829 (Egyéb szoftverkiadás) vagy 6201. Ha nincs, a könyvelő online felveszi.
+  - Az app Impressuma és adatvédelmi nyilatkozata a Knowtech-re szól (külön az apphoz; a weboldal és a Digistore marad az EV-n).
