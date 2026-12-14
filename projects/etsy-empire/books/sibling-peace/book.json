@@ -9,14 +9,35 @@
  "price_hardcover": "23.99",
  "price_kindle": "5.99",
  "color": "#C0703F",
- "chapters": ["00-quickfinder.md", "01-part1a.md", "01-part1b.md", "02-part2a.md", "02-part2b.md", "03-part3a.md", "03-part3b.md", "04-back.md"],
+ "chapters": [
+  "00-quickfinder.md",
+  "01-part1a.md",
+  "01-part1b.md",
+  "02-part2a.md",
+  "02-part2b.md",
+  "03-part3a.md",
+  "03-part3b.md",
+  "04-back.md"
+ ],
  "series_key": "siblings",
- "status": "FOLYAMATBAN 1/3",
+ "status": "kész",
  "cover_style": "photo",
  "cover_motif": "house",
  "cover_prompt": "Photorealistic book cover photograph, natural documentary style, shot on 50mm film: two young siblings seen from behind sitting side by side on a wooden window seat, sharing one blanket, looking out at a soft winter garden, warm lamp light inside, soft natural colors, real fabric texture, slight film grain. The upper 40 percent of the frame is calm, softly out of focus (window light, pale wall) for a title. No text, no logos, faces not visible.",
  "back": "\"He started it!\" \"It's not FAIR!\"|If you spend your afternoons running between two shouting children, trying to work out who had the toy first, you are not doing it wrong. You are doing the hardest job in a family with more than one child, and nobody gave you the rules.|This warm, practical guide shows you how to stop being the referee without letting anyone get hurt. Inside: two tools you can try tonight, the green-yellow-red system for when to step in, how to escape the fairness trap, the words to say about jealousy, problem-solving steps children can actually use, and clear plans for new babies, big age gaps, car rides, screens and blended families.|Plus a 30-day plan, a fridge card and a library of calm words for ages 2 to 12.|A calmer home is possible. There is room enough for both of them.",
  "description": "They fight in the car. They fight over the window seat, the tablet, the last cookie and the way he is LOOKING at her. And you are always the one called in to decide.\n\nRoom Enough for Both of You is a warm, practical guide for parents of brothers and sisters aged 2 to 12. It explains, in plain words, why siblings fight (mostly over you, not the toy) and what actually helps: stepping out of the judge's chair, keeping everyone safe, and teaching children to solve problems themselves.\n\nInside you will find:\n- Two tools you can use tonight: Describe, Don't Decide and Ten Minutes Each\n- The green-yellow-red system: when to stay out, when to coach and when to protect\n- How to escape the fairness trap without counting crackers\n- What to say when your child says \"I hate my brother\"\n- Step-by-step problem-solving for each age\n- Hitting, biting and the repair that heals after a fight\n- Clear plans for a new baby, big age gaps, car rides, screens, mealtimes, a child who needs extra care, and blended families\n- When sibling fighting is no longer normal, and where to get help\n- A 30-day plan, a fridge card, word-for-word scripts and a quick finder by situation\n\nWritten in the gentle, no-blame voice of the Gentle Life Guides series. Not a substitute for professional help.\n\nThis book was written with the help of AI tools and carefully reviewed and edited by a human.",
- "keywords": ["sibling rivalry book for parents", "siblings fighting help", "how to stop kids fighting", "sibling jealousy new baby", "gentle parenting siblings", "parenting book brothers sisters", "kids fighting all the time"],
- "categories": ["Family & Relationships › Parenting › General", "Family & Relationships › Siblings", "Family & Relationships › Parenting › Child Rearing"]
+ "keywords": [
+  "sibling rivalry book for parents",
+  "siblings fighting help",
+  "how to stop kids fighting",
+  "sibling jealousy new baby",
+  "gentle parenting siblings",
+  "parenting book brothers sisters",
+  "kids fighting all the time"
+ ],
+ "categories": [
+  "Family & Relationships › Parenting › General",
+  "Family & Relationships › Siblings",
+  "Family & Relationships › Parenting › Child Rearing"
+ ]
 }

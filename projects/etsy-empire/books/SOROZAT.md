@@ -1,6 +1,6 @@
 # Gentle Life Guides – tartalmas (high-content) könyvsorozat
 
-> **SZÜNET (Nóra, 2026-12-14):** a könyvgyártás áll (KDP heti keret szűk, 4 hétnyi kész könyv vár feltöltésre). A napi Gentle-futás (trig_01N6mLtVg6bvR5rGhQQYCUyG) kikapcsolva. Nóra más platformokra is feltölti a kész könyveket. A #7 Room Enough for Both of You 1/3-nál áll. Újraindítás csak Nóra szavára.
+> **SZÜNET (Nóra, 2026-12-14):** a könyvgyártás áll (KDP heti keret szűk, 4 hétnyi kész könyv vár feltöltésre). A napi Gentle-futás (trig_01N6mLtVg6bvR5rGhQQYCUyG) kikapcsolva. Nóra más platformokra is feltölti a kész könyveket. A #7 Room Enough for Both of You Nóra kérésére befejezve (2026-12-14); a DE-változat NEM készül, amíg Nóra újra nem indítja. Újraindítás csak Nóra szavára.
 
 Nóra döntése (2026-11-12): angol (német fordítás jan.-tól), 6x9 papírkönyv ff belívvel + Kindle EPUB színes képekkel, írói álnév: ~~Clara Whitfield~~ → **Clara Linden** (Nóra, 2026-12-01; a Whitfield név foglalt; a már kiadott Still Lit / Noch brennt das Licht / Wonder / Staunen Whitfield néven maradnak), sorozat: **Gentle Life Guides**. Cél 90–120 oldal / könyv.
 
@@ -51,7 +51,7 @@ Cím, alcím, hátsó borító, Amazon-leírás képlete:
 | 4 | the-invisible-load | Who Takes Care of Mom? (rövid) | KÉSZ (2026-11-23): 60 old., 9,9e szó, 14 fejezet + hűtőkártya + 30 napos reset + GYIK + Further reading; papír 10,99 $, Kindle 4,99 $; ALAPANYAG.md kész |
 | 5 | brave-little-hearts | Brave Little Hearts – helping anxious kids build resilience (ages 4–10) | KÉSZ 2026-12-02 – 25,7e szó, 121 old. (6x9), papír 15,99 $, keménytábla 23,99 $, Kindle 5,99 $; 17 fejezet + 30 napos terv, hűtőkártya, munkalapok; zip: _zip/brave-en-kdp.zip |
 | 6 | starting-over-mom | The Woman Who Started Over (rövid) | KÉSZ (2026-12-07): 68 old., 11,0e szó, 13 fejezet + Quick Finder + segítség/segélyvonalak + hűtőkártya + 30 napos terv + első év térkép + GYIK + Further reading; papír 10,99 $, Kindle 4,99 $; ALAPANYAG.md kész; zip: _zip/starting-over-mom-kdp.zip |
-| 7 | sibling-peace | Room Enough for Both of You (HOSSZÚ; testvérveszekedés, 2–12 év) | FOLYAMATBAN 1/3 – 8,3e szó (2026-12-14): ALAPANYAG.md + book.json kész; levél + 1–5. fejezet. Következő: 6–11. fejezet (2/3), majd 12–17 + függelék + képek + build (3/3) |
+| 7 | sibling-peace | Room Enough for Both of You (HOSSZÚ; testvérveszekedés, 2–12 év) | KÉSZ (2026-12-14): 122 old., 23,4e szó (a 28e-s célnál rövidebb; töltelék helyett Ten Hard Moments + gyerek-munkalapok), 17 fejezet + Quick Finder + 30 napos terv + hűtőkártya + Calm Words Library + GYIK + Further reading; papír 15,99 $, keménytábla 23,99 $ (becsült 14,040×10,417 in), Kindle 5,99 $; fotós borító (borító-ellenőrzés: kontraszt 0,91 OK) + 4 akvarell; zip: _zip/sibling-peace-kdp.zip |
 
 Ütemezés: naponta 1 könyv (nov. 13: #2 bővítés, nov. 14: #3, nov. 15: #4, nov. 16: #5, nov. 17: #6). Minden kész könyv zip-ben Nórának + napló.
 

@@ -31,6 +31,7 @@ Csomagok: `projects/etsy-empire/books/_zip/2026-11-23/` (ha a konténer újraind
 | – | **Mein Lesetagebuch** (DE, kész 12-11) | csak papír a **dec. 28-i héten** (1. hely; amazon.de) | 100 old.; 8,99 €; borító 17,473 × 11,25 in; Kindle nincs; zip: books/_zip/lesetagebuch-kdp.zip |
 | – | **Selbstmitgefühl-Tagebuch für Frauen** (DE, kész 12-12) | csak papír a **dec. 28-i héten** (2. hely; amazon.de; januári újévi önmagunkra figyelés) | 108 old.; 9,99 €; borító 17,490 × 11,25 in; Kindle nincs; zip: books/_zip/selbstmitgefuehl-tagebuch-kdp.zip |
 | – | **Wortsuchrätsel in Großdruck** (DE, kész 12-13) | csak papír a **dec. 28-i héten** (3. hely; amazon.de) | 120 old.; 8,99 €; borító 17,520 × 11,25 in, gerincfelirattal; Kindle nincs; zip: books/_zip/wortsuche-grossdruck-kdp.zip |
+| – | **Room Enough for Both of You** (EN, kész 12-14) | papír + keménytábla + Kindle: a **jan. 4-i héttől** (a valós heti KDP-keret szerint; Nóra ellenőrzi a keretet) – más platformra (papír) azonnal mehet | 122 old.; 15,99 / 23,99 / 5,99 $; keménytábla 14,040 × 10,417 in (becsült); zip: books/_zip/sibling-peace-kdp.zip |
 ### Korábbi terv (2026-11-14)
 | Prior. | Könyv | Piac | Miért most | Hét | Fent? |
 |---|---|---|---|---|---|

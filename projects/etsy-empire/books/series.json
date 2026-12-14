@@ -32,7 +32,8 @@
    "hook_de": "für Mütter, die ihre Kinder lieben und trotzdem laut werden",
    "next": [
     "mom",
-    "brave"
+    "brave",
+    "siblings"
    ],
    "status_de": "ready"
   },
@@ -65,14 +66,15 @@
    "hook_en": "rebuilding your life and your children's sense of home after divorce",
    "hook_de": "nach der Trennung dein Leben und das Zuhause deiner Kinder neu aufbauen",
    "next": [
-    "still-lit"
+    "still-lit",
+    "siblings"
    ],
    "status_de": "ready"
   },
   "siblings": {
    "en": "Room Enough for Both of You",
    "de": "Platz für euch beide",
-   "status": "soon",
+   "status": "ready",
    "hook_en": "for parents who are tired of refereeing sibling fights",
    "hook_de": "für Eltern, die nicht mehr Schiedsrichter sein wollen",
    "next": [

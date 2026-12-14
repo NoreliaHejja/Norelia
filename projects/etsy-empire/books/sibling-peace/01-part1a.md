@@ -184,7 +184,6 @@ Be practical about this.
 
 # Chapter 2: Why Brothers and Sisters Fight
 
-![](ch2.jpg)
 
 If you grew up with siblings, you probably remember a few of your own fights. Who got the front seat. Who touched whose things. Who was allowed to stay up later. If you grew up as an only child, sibling fighting may look alarming: so much anger, so often, between people who are supposed to love each other.
 

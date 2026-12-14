@@ -1,6 +1,5 @@
 # Chapter 3: Stop Being the Referee
 
-![](ch3.jpg)
 
 By now you know the basic idea: you stop deciding who is right. But that raises an obvious question. If you are not the referee, what are you? Do you just let them fight it out?
 
@@ -118,7 +117,6 @@ When a child reports something unsafe: "Thank you for coming to get me. That was
 
 # Chapter 4: The Fairness Trap
 
-![](ch4.jpg)
 
 "It's not FAIR!"
 
@@ -207,7 +205,6 @@ If you notice this, don't try to equalize everything. Instead, protect the other
 
 # Chapter 5: Jealousy: All Feelings Allowed, Not All Actions
 
-![](ch5.jpg)
 
 Jealousy is the feeling underneath many sibling fights. A three-year-old who suddenly needs a diaper again after the baby comes. A six-year-old who "accidentally" knocks over a little sister's drawing. A ten-year-old who goes quiet every time their sibling gets praised for sports. These children are not bad. They are jealous, and they don't know what to do with it.
 
