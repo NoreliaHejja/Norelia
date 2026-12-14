@@ -299,3 +299,4 @@
 - 2026-12-14 · operacio/ecommerce · Reinigungs-Kalkulator app (Google Play + App Store): követelmény-checklista kész (fiókok, 12 tesztelő/14 nap, API 36, Xcode 26, DSA nyilvános cím, IAP-jutalék, HIG/Material design, store-anyagok, 5–7 hetes ütemterv): projects/reinigungsfirma-os/docs/07-app-store-kovetelmenyek.md · 0 Ft
 - 2026-12-14 · penzugy · App-kiadó: Knowtech (van D-U-N-S + Google-fiók) vs EV → EV javasolva (100 Ft bevételből ~72 vs ~48 Ft Nórának; jogi papírok már EV-n). Knowtech-fiók tartalék. · 0 Ft
 - 2026-12-14 · penzugy · App-kiadó javítva (Nóra: nyereség a cégben marad): Knowtech 91 Ft/100 Ft a cégben vs EV ~72 Ft → Knowtech-fiókról indul; újranézni >100e Ft/hó app-bevételnél. · 0 Ft
+- 2026-12-14 · Etsy-munkamenet · Központ 'etsy' sor kiegészítve: 3 táblázat-piszkozat élesítésre vár, dec. 10-i kiértékelés döntésre vár, Ads-leállítás, token. · 0 Ft
