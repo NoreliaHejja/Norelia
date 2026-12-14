@@ -300,3 +300,5 @@
 - 2026-12-14 · penzugy · App-kiadó: Knowtech (van D-U-N-S + Google-fiók) vs EV → EV javasolva (100 Ft bevételből ~72 vs ~48 Ft Nórának; jogi papírok már EV-n). Knowtech-fiók tartalék. · 0 Ft
 - 2026-12-14 · penzugy · App-kiadó javítva (Nóra: nyereség a cégben marad): Knowtech 91 Ft/100 Ft a cégben vs EV ~72 Ft → Knowtech-fiókról indul; újranézni >100e Ft/hó app-bevételnél. · 0 Ft
 - 2026-12-14 · App-munkamenet · Központ 'app' sora pontosítva (Apple szervezeti fiók, Google Console-hozzáférés, kódstart jóváhagyása a Nóra-teendőkben). App v1 terv elküldve Nórának, kódstart jóváhagyásra vár. · 0 Ft
+- 2026-12-14 · Főnök · Szétválasztás (Nóra): központ (https://claude.ai/artifact/DJqQTA2k3u1P65Q5rSknuT – havi bevétel vs 1 M Ft cél + projektenként következő lépés és Nóra-teendő) + 3 projekt-munkamenet: Könyv (session_01JLjX6m5kxEtz7MNe44VX8E), Etsy (session_01JLjX6npFrDCYm5Gvk5FxDV), App · Reinigungsfirma (session_01JLjX6jzrVKrj9phiqf4C9n). Szabály: ceg/kozpont.md. · 0 Ft
+- 2026-12-14 · Etsy-munkamenet · Központ 'etsy' sor kiegészítve: 3 táblázat-piszkozat élesítésre vár, dec. 10-i kiértékelés döntésre vár, Ads-leállítás, token. · 0 Ft
