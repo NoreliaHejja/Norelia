@@ -1,5 +1,7 @@
 # Gentle Life Guides – tartalmas (high-content) könyvsorozat
 
+> **SZÜNET (Nóra, 2026-12-14):** a könyvgyártás áll (KDP heti keret szűk, 4 hétnyi kész könyv vár feltöltésre). A napi Gentle-futás (trig_01N6mLtVg6bvR5rGhQQYCUyG) kikapcsolva. Nóra más platformokra is feltölti a kész könyveket. A #7 Room Enough for Both of You 1/3-nál áll. Újraindítás csak Nóra szavára.
+
 Nóra döntése (2026-11-12): angol (német fordítás jan.-tól), 6x9 papírkönyv ff belívvel + Kindle EPUB színes képekkel, írói álnév: ~~Clara Whitfield~~ → **Clara Linden** (Nóra, 2026-12-01; a Whitfield név foglalt; a már kiadott Still Lit / Noch brennt das Licht / Wonder / Staunen Whitfield néven maradnak), sorozat: **Gentle Life Guides**. Cél 90–120 oldal / könyv.
 
 ## Minőségi szabályok
