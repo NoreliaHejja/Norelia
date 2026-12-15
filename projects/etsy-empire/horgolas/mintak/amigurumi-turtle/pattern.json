@@ -1,0 +1,326 @@
+{
+ "slug": "amigurumi-turtle",
+ "statusz": "kesz",
+ "langs": [
+  "en",
+  "de"
+ ],
+ "name_en": "Small Amigurumi Turtle – Crochet Pattern",
+ "name_de": "Kleine Amigurumi-Schildkröte – Häkelanleitung",
+ "tagline_en": "A dome shell, a flat belly, a head, four legs and a tail, all in single crochet. About 3 hours.",
+ "tagline_de": "Gewölbter Panzer, flacher Bauch, Kopf, vier Beine und Schwanz, alles in festen Maschen. Ca. 3 Stunden.",
+ "level_en": "4/6 – Intermediate",
+ "level_de": "4/6 – Mittel",
+ "size_en": "approx. 12 cm (4.75 in) long with worsted yarn",
+ "size_de": "ca. 12 cm lang mit mittelstarkem Garn",
+ "hook": "3.5 mm (US E/4)",
+ "gauge_en": "Work tightly so the stuffing doesn't show.",
+ "gauge_de": "Fest häkeln, damit die Füllung nicht durchscheint.",
+ "materials": [
+  {
+   "text_en": "Worsted cotton or acrylic yarn: dark green (about 20 g) for the shell, light green (about 15 g) for belly, head, legs and tail",
+   "text_de": "Mittelstarkes Garn: dunkelgrün (ca. 20 g) für den Panzer, hellgrün (ca. 15 g) für Bauch, Kopf, Beine und Schwanz"
+  },
+  {
+   "text_en": "Two 6 mm safety eyes (or black yarn), fibrefill, 3.5 mm hook, stitch marker, tapestry needle",
+   "text_de": "Zwei 6-mm-Sicherheitsaugen (oder schwarzes Garn), Füllwatte, Häkelnadel 3,5 mm, Maschenmarkierer, Wollnadel"
+  }
+ ],
+ "abbr": [
+  "sc",
+  "inc",
+  "sc2tog",
+  "MR",
+  "st"
+ ],
+ "notes": [
+  {
+   "text_en": "Start: every piece begins with a magic ring at its centre. Worked in a continuous spiral: mark the first stitch of each round.",
+   "text_de": "Anfang: Jedes Teil beginnt mit einem Fadenring in der Mitte (Panzerspitze, Kopfspitze, Beinende). In Spiralrunden häkeln: ersten Masche jeder Runde markieren."
+  },
+  {
+   "text_en": "For children under 3, embroider the eyes instead of using safety eyes.",
+   "text_de": "Für Kinder unter 3 Jahren die Augen aufsticken statt Sicherheitsaugen zu verwenden."
+  }
+ ],
+ "sections": [
+  {
+   "title_en": "Shell (dark green)",
+   "title_de": "Panzer (dunkelgrün)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring. Pull tight.",
+     "de": "Fadenring, 6 fM in den Ring. Festziehen.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "2 sc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "*Sc in the next 1 st, 2 sc in the next st.* Repeat 6 times.",
+     "de": "*1 fM, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 18,
+     "prev": 12,
+     "change": 6
+    },
+    {
+     "label_en": "Round 4",
+     "label_de": "Runde 4",
+     "en": "*Sc in the next 2 sts, 2 sc in the next st.* Repeat 6 times.",
+     "de": "*2 fM, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 24,
+     "prev": 18,
+     "change": 6
+    },
+    {
+     "label_en": "Round 5",
+     "label_de": "Runde 5",
+     "en": "*Sc in the next 3 sts, 2 sc in the next st.* Repeat 6 times.",
+     "de": "*3 fM, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 30,
+     "prev": 24,
+     "change": 6
+    },
+    {
+     "label_en": "Round 6",
+     "label_de": "Runde 6",
+     "en": "*Sc in the next 4 sts, 2 sc in the next st.* Repeat 6 times.",
+     "de": "*4 fM, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 36,
+     "prev": 30,
+     "change": 6
+    },
+    {
+     "label_en": "Rounds 7–10",
+     "label_de": "Runden 7–10",
+     "en": "Sc in each st around (4 rounds). Fasten off with a long tail.",
+     "de": "In jede M 1 fM (4 Runden). Mit langem Faden abschneiden.",
+     "count": 36,
+     "prev": 36,
+     "change": 0
+    }
+   ]
+  },
+  {
+   "title_en": "Belly (light green)",
+   "title_de": "Bauch (hellgrün)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc into the ring. Pull tight.",
+     "de": "Fadenring, 6 fM in den Ring. Festziehen.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "2 sc in each st around.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "*Sc in the next 1 st, 2 sc in the next st.* Repeat 6 times.",
+     "de": "*1 fM, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 18,
+     "prev": 12,
+     "change": 6
+    },
+    {
+     "label_en": "Round 4",
+     "label_de": "Runde 4",
+     "en": "*Sc in the next 2 sts, 2 sc in the next st.* Repeat 6 times.",
+     "de": "*2 fM, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 24,
+     "prev": 18,
+     "change": 6
+    },
+    {
+     "label_en": "Round 5",
+     "label_de": "Runde 5",
+     "en": "*Sc in the next 3 sts, 2 sc in the next st.* Repeat 6 times.",
+     "de": "*3 fM, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 30,
+     "prev": 24,
+     "change": 6
+    },
+    {
+     "label_en": "Round 6",
+     "label_de": "Runde 6",
+     "en": "*Sc in the next 4 sts, 2 sc in the next st.* Repeat 6 times. Fasten off.",
+     "de": "*4 fM, 2 fM in die nächste M.* 6-mal wiederholen. Faden abschneiden.",
+     "count": 36,
+     "prev": 30,
+     "change": 6
+    }
+   ]
+  },
+  {
+   "title_en": "Head (light green)",
+   "title_de": "Kopf (hellgrün)",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc.",
+     "de": "Fadenring, 6 fM.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "2 sc in each st.",
+     "de": "In jede M 2 fM.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "en": "*Sc in the next st, 2 sc in the next st.* Repeat 6 times.",
+     "de": "*1 fM, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 18,
+     "prev": 12,
+     "change": 6
+    },
+    {
+     "label_en": "Rounds 4–7",
+     "label_de": "Runden 4–7",
+     "en": "Sc in each st around (4 rounds). Insert the eyes between rounds 4 and 5, 6 sts apart.",
+     "de": "In jede M 1 fM (4 Runden). Die Augen zwischen Runde 4 und 5 einsetzen, 6 M Abstand.",
+     "count": 18,
+     "prev": 18,
+     "change": 0
+    },
+    {
+     "label_en": "Round 8",
+     "label_de": "Runde 8",
+     "en": "*Sc in the next st, sc2tog.* Repeat 6 times. Stuff the head firmly. Fasten off with a long tail, leave open.",
+     "de": "*1 fM, 2 fM zus abm.* 6-mal wiederholen. Kopf fest ausstopfen. Mit langem Faden abschneiden, offen lassen.",
+     "count": 12,
+     "prev": 18,
+     "change": -6
+    }
+   ]
+  },
+  {
+   "title_en": "Legs (make 4) and tail, light green",
+   "title_de": "Beine (4x) und Schwanz, hellgrün",
+   "rows": [
+    {
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "en": "Magic ring, 6 sc.",
+     "de": "Fadenring, 6 fM.",
+     "count": 6
+    },
+    {
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "en": "*Sc in the next st, 2 sc in the next st.* Repeat 3 times.",
+     "de": "*1 fM, 2 fM in die nächste M.* 3-mal wiederholen.",
+     "count": 9,
+     "prev": 6,
+     "change": 3
+    },
+    {
+     "label_en": "Rounds 3–4",
+     "label_de": "Runden 3–4",
+     "en": "Sc in each st around (2 rounds). Fasten off with a long tail; stuff lightly.",
+     "de": "In jede M 1 fM (2 Runden). Mit langem Faden abschneiden; leicht ausstopfen.",
+     "count": 9,
+     "prev": 9,
+     "change": 0
+    },
+    {
+     "label_en": "Tail round 1",
+     "label_de": "Schwanz Runde 1",
+     "en": "Magic ring, 4 sc.",
+     "de": "Fadenring, 4 fM.",
+     "count": 4
+    },
+    {
+     "label_en": "Tail round 2",
+     "label_de": "Schwanz Runde 2",
+     "en": "*Sc in the next st, 2 sc in the next st.* Repeat 2 times. Fasten off with a long tail.",
+     "de": "*1 fM, 2 fM in die nächste M.* 2-mal wiederholen. Mit langem Faden abschneiden.",
+     "count": 6,
+     "prev": 4,
+     "change": 2
+    }
+   ]
+  }
+ ],
+ "finishing": [
+  {
+   "text_en": "Sew the head to the front of the belly edge, between rounds 5 and 6 of the belly, so it sticks out.",
+   "text_de": "Den Kopf vorne an den Bauchrand nähen, zwischen Runde 5 und 6 des Bauchs, sodass er herausschaut."
+  },
+  {
+   "text_en": "Sew the 4 legs to round 6 of the belly: two at the front, two at the back, evenly spaced. Sew the tail to round 6 opposite the head.",
+   "text_de": "Die 4 Beine an Runde 6 des Bauchs nähen: zwei vorne, zwei hinten, gleichmäßig verteilt. Den Schwanz gegenüber dem Kopf an Runde 6 nähen."
+  },
+  {
+   "text_en": "Place the shell over the belly and sew the last round of the shell (round 10) to round 6 of the belly, stuffing the shell lightly before you close it. Happy hooking!",
+   "text_de": "Den Panzer über den Bauch legen und die letzte Panzerrunde (Runde 10) an Runde 6 des Bauchs nähen; den Panzer vor dem Schließen leicht ausstopfen. Viel Spaß beim Häkeln!"
+  }
+ ],
+ "figures": [
+  {
+   "fn": "shape",
+   "args": {
+    "kind": "turtle",
+    "w": {
+     "hu": "≈ 12 cm",
+     "en": "≈ 12 cm (4.75 in)",
+     "de": "≈ 12 cm"
+    },
+    "h": {
+     "hu": "≈ 6 cm",
+     "en": "≈ 6 cm",
+     "de": "≈ 6 cm"
+    }
+   },
+   "cap_hu": "Kész forma",
+   "cap_en": "Finished shape and assembly",
+   "cap_de": "Fertige Form und Zusammennähen"
+  },
+  {
+   "fn": "circle_chart",
+   "args": {
+    "counts": [
+     6,
+     12,
+     18,
+     24,
+     30,
+     36
+    ]
+   },
+   "cap_hu": "Páncél és has 1–6. kör",
+   "cap_en": "Shell and belly rounds 1–6 (6 increases per round)",
+   "cap_de": "Panzer und Bauch Runde 1–6 (6 Zunahmen pro Runde)"
+  }
+ ],
+ "legend": [
+  "sc",
+  "inc",
+  "dec",
+  "mr"
+ ]
+}

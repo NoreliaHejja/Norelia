@@ -1,0 +1,277 @@
+{
+ "status": "draft_feltoltve",
+ "created": "2026-12-08",
+ "slug": "cleaning-business-bookkeeping-spreadsheet",
+ "spreadsheet": true,
+ "forras": "Nóra 2026-12-08: Etsy-tablazatok-SEO-es-listazasok.md",
+ "etsy": {
+  "currency": "EUR",
+  "quantity": 999,
+  "who_made": "i_did",
+  "when_made": "2020_2026",
+  "is_supply": false,
+  "type": "download",
+  "taxonomy_id": 12478,
+  "title": "Cleaning Business Bookkeeping Spreadsheet, Google Sheets Excel, Client Tracker, Income Expense, Pricing Calculator for Cleaners",
+  "price": 23.99,
+  "price_usd_terv": 24.99,
+  "tags": [
+   "cleaning business",
+   "cleaning templates",
+   "cleaning bookkeeping",
+   "janitorial business",
+   "cleaning pricing",
+   "cleaner client log",
+   "maid service forms",
+   "bookkeeping template",
+   "income expense log",
+   "small business sheet",
+   "profit and loss",
+   "cleaning company",
+   "residential cleaning"
+  ],
+  "description": "Run your cleaning business with clear numbers. This Cleaning Business Bookkeeping Spreadsheet for Google Sheets and Excel tracks your clients, jobs, income, expenses and supplies, and shows your real profit automatically.\n\nMade for house cleaners, maid services, janitorial and commercial cleaning businesses that want one simple system instead of notebooks and scattered apps.\n\nWHAT'S INSIDE\n• Start Here tab with step-by-step instructions\n• Client List: address, frequency, price and access notes\n• Job Log: date, client, service, hours and income\n• Pricing Calculator: hourly rate, price per square foot, supply costs and target profit to quote with confidence\n• Recurring Clients: weekly, bi-weekly and monthly income forecast\n• Supplies Tracker: stock and cost of cleaning products\n• Income Log and Expense Log with cleaning business categories already set up\n• Mileage Log between jobs\n• Monthly Summary, Profit and Loss and a Dashboard with charts\n• Year-End Summary for your accountant\n• Example version with sample data + blank version\n\nHOW IT WORKS\n1. Download the PDF and the ZIP file after purchase.\n2. Google Sheets: click the link in the PDF and choose \"Make a copy\".\n3. Excel: unzip and open the .xlsx file.\n4. Add your clients and jobs. Totals, profit and charts update automatically.\n\nWHAT YOU GET\n• 1 PDF with your Google Sheets link and instructions\n• 1 ZIP file with the Excel (.xlsx) version\n\nCOMPATIBILITY\n• Google Sheets (free Google account), Microsoft Excel 2016 or newer, Mac and PC\n\nGOOD TO KNOW\n• Instant digital download. No physical item will be shipped.\n• For use in one business. Please do not resell or share the file.\n• This template is an organizing tool. It is not financial, tax or legal advice. Prices from the calculator are a starting point; check your local market.\n• Because this is a digital product, returns are not accepted. If anything does not work, message us and we will help.\n\nDesigned by AureliaVenn. This template was created with the help of digital tools, including AI, and was reviewed and tested by us.",
+  "state": "draft",
+  "megjegyzes": "Élesítés csak Nóra 'mehet'-je után. 14 napig nincs árváltozás, nincs áthúzott ár.",
+  "ar_jovahagyva": "Nóra 2026-12-08"
+ },
+ "files": [
+  "files/Cleaning-Business-Bookkeeping-Google-Sheets-Link-and-Instructions.pdf",
+  "files/Cleaning-Business-Bookkeeping-Excel.zip"
+ ],
+ "tabs": [
+  [
+   "Start Here",
+   "Step-by-step instructions"
+  ],
+  [
+   "Settings",
+   "Categories and services"
+  ],
+  [
+   "Dashboard",
+   "Charts and key numbers"
+  ],
+  [
+   "Client List",
+   "Address, frequency, access notes"
+  ],
+  [
+   "Job Log",
+   "Date, client, service, hours"
+  ],
+  [
+   "Recurring Clients",
+   "Weekly to monthly forecast"
+  ],
+  [
+   "Pricing Calculator",
+   "Quote with confidence"
+  ],
+  [
+   "Income Log",
+   "Tips and other income"
+  ],
+  [
+   "Expense Log",
+   "Cleaning categories set up"
+  ],
+  [
+   "Mileage Log",
+   "Trips between jobs"
+  ],
+  [
+   "Invoice Tracker",
+   "Paid, due or overdue"
+  ],
+  [
+   "Supplies Tracker",
+   "Stock and reorder alerts"
+  ],
+  [
+   "Monthly Summary",
+   "Totals by month"
+  ],
+  [
+   "Profit and Loss",
+   "By category and month"
+  ],
+  [
+   "Year-End Summary",
+   "For your accountant"
+  ]
+ ],
+ "kepek_terv": [
+  {
+   "nev": "cover",
+   "tipus": "cover",
+   "felirat": "Cleaning Business Bookkeeping Spreadsheet",
+   "alfelirat": "Clients · Jobs · Profit",
+   "screen": "03-Dashboard.png"
+  },
+  {
+   "nev": "tabs",
+   "tipus": "tabs",
+   "felirat": "Everything your cleaning business needs: 15 tabs",
+   "alfelirat": "Example version with sample data + blank version"
+  },
+  {
+   "nev": "pricing",
+   "tipus": "screen",
+   "felirat": "Price every job with confidence",
+   "alfelirat": "Hourly, size-based and target-margin price side by side",
+   "screen": "07-Pricing-Calculator.png"
+  },
+  {
+   "nev": "clients",
+   "tipus": "screen",
+   "felirat": "All your clients in one place",
+   "alfelirat": "Frequency, price per visit, keys and alarm notes",
+   "screen": "04-Client-List.png",
+   "crop": [
+    0,
+    0,
+    0.62,
+    1
+   ]
+  },
+  {
+   "nev": "jobs",
+   "tipus": "screen",
+   "felirat": "Log jobs, see income instantly",
+   "alfelirat": "Job income flows into every report",
+   "screen": "05-Job-Log.png"
+  },
+  {
+   "nev": "profit-loss",
+   "tipus": "screen",
+   "felirat": "Know your real profit",
+   "alfelirat": "Profit and Loss by category and month",
+   "screen": "14-Profit-and-Loss.png",
+   "top": 470,
+   "crop": [
+    0,
+    0,
+    0.58,
+    1
+   ]
+  },
+  {
+   "nev": "supplies",
+   "tipus": "screen",
+   "felirat": "Never run out of supplies",
+   "alfelirat": "Reorder alerts and stock value",
+   "screen": "12-Supplies-Tracker.png"
+  },
+  {
+   "nev": "how-it-works",
+   "tipus": "steps",
+   "felirat": "How it works: 3 easy steps",
+   "alfelirat": "No formulas to write. No software to buy.",
+   "lepesek": [
+    [
+     "Download",
+     "Get the PDF and the ZIP file right after purchase."
+    ],
+    [
+     "Make a copy or open",
+     "Google Sheets: click the link in the PDF and choose Make a copy. Excel: unzip and open the .xlsx file."
+    ],
+    [
+     "Add clients and jobs",
+     "Totals, profit and charts update by themselves."
+    ]
+   ]
+  },
+  {
+   "nev": "compatibility",
+   "tipus": "steps",
+   "felirat": "Google Sheets + Excel, Mac and PC",
+   "alfelirat": "Use it at your desk or check it between jobs",
+   "lepesek": [
+    [
+     "Google Sheets",
+     "Free Google account. Check clients on your phone with the Sheets app."
+    ],
+    [
+     "Microsoft Excel",
+     "Excel 2016 or newer, Mac and PC."
+    ],
+    [
+     "Your data stays yours",
+     "Your copy lives in your own Google Drive or on your computer."
+    ]
+   ]
+  },
+  {
+   "nev": "what-you-get",
+   "tipus": "steps",
+   "felirat": "Instant download: what you get",
+   "alfelirat": "Digital product. No physical item will be shipped.",
+   "lepesek": [
+    [
+     "1 PDF",
+     "Your Google Sheets copy link + instructions."
+    ],
+    [
+     "1 ZIP file",
+     "Excel (.xlsx) version: example and blank."
+    ],
+    [
+     "Help if you need it",
+     "Message us on Etsy and we will help."
+    ]
+   ]
+  }
+ ],
+ "valos_kepernyokep": "03-Dashboard.png",
+ "alt": [
+  "Cleaning business bookkeeping spreadsheet with client list, job log, pricing calculator and profit dashboard for Google Sheets and Excel.",
+  "Cleaning business bookkeeping spreadsheet: list of the 15 tabs inside, including client list, job log and pricing calculator.",
+  "Pricing calculator for cleaners comparing hourly, size-based and target-margin prices for one job.",
+  "Client list tab with address, cleaning frequency, price per visit and access notes.",
+  "Job log tab with date, client, service, hours, amount and paid status for each cleaning job.",
+  "Profit and loss sheet for a cleaning business with job income and expenses by month.",
+  "Supplies tracker with stock levels, reorder alerts and stock value for cleaning products.",
+  "How the cleaning business spreadsheet works in three steps.",
+  "Compatibility: Google Sheets and Microsoft Excel 2016 or newer on Mac and PC.",
+  "What you get: one PDF with the Google Sheets link and one ZIP file with the Excel version.",
+  "Unedited screenshot of the real dashboard tab of the cleaning business bookkeeping spreadsheet with sample data."
+ ],
+ "sheets_links": {
+  "blank": "https://docs.google.com/spreadsheets/d/1_zYzX_6DmqhIwi3bbVjf89Goap64nmJGjsJEqVhgBfg/copy",
+  "example": "https://docs.google.com/spreadsheets/d/1TPkjykW6jmXyW2-f4oe7RJnIPc8YmDE6gNhykn6CsSo/copy"
+ },
+ "drive_ids": {
+  "blank": "1_zYzX_6DmqhIwi3bbVjf89Goap64nmJGjsJEqVhgBfg",
+  "example": "1TPkjykW6jmXyW2-f4oe7RJnIPc8YmDE6gNhykn6CsSo",
+  "megosztva": "anyoneWithLink reader (Nóra jóváhagyta 2026-12-08)",
+  "locale": "en_US"
+ },
+ "video": "video/dashboard-fills-in.mp4",
+ "images": [
+  "kepek/01-cover.jpg",
+  "kepek/02-tabs.jpg",
+  "kepek/03-pricing.jpg",
+  "kepek/04-clients.jpg",
+  "kepek/05-jobs.jpg",
+  "kepek/06-profit-loss.jpg",
+  "kepek/07-supplies.jpg",
+  "kepek/08-how-it-works.jpg",
+  "kepek/09-compatibility.jpg",
+  "kepek/10-what-you-get.jpg",
+  "kepek/11-real-screenshot.jpg"
+ ],
+ "dizajn": "scripts/sheet_themes.py",
+ "listing_id": "4635235926",
+ "etsy_listing_id": "4635235926",
+ "etsy_edit_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4635235926",
+ "feltoltes": {
+  "datum": "2026-12-08",
+  "ut": "Alura create_my_listing (draft), fajlok Drive-linkrol",
+  "kepek_feltoltve": 10,
+  "kihagyott_kep": "kepek/09-*.jpg (Alura max 10 kep)",
+  "video": true,
+  "fajlok": 2
+ }
+}

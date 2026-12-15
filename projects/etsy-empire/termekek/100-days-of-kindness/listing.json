@@ -1,0 +1,63 @@
+{
+  "status": "feltoltesre_var",
+  "created": "2026-12-03",
+  "slug": "100-days-of-kindness",
+  "theme": "szezonális: 100th Day of School (febr.)",
+  "etsy": {
+    "currency": "EUR",
+    "quantity": 999,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "type": "download",
+    "taxonomy_id": 12476,
+    "title": "100 Days of Kindness Challenge, 100th Day of School Printable, 100 Kindness Cards, Color-In Tracker, Certificate, Classroom and Home",
+    "price": 4.99,
+    "tags": [
+      "100 days of school",
+      "100th day of school",
+      "kindness challenge",
+      "100 days kindness",
+      "kindness cards",
+      "classroom kindness",
+      "100 day activity",
+      "kindness tracker",
+      "kids kindness",
+      "100th day printable",
+      "kindness chart",
+      "random acts kids",
+      "school kindness"
+    ],
+    "description": "The 100th Day of School, made kind. No glue, no glitter, just 100 little acts of kindness and one big celebration.\n\nPick a card each morning, do the kind act, color a number on the 100 chart. On day 100, hand out the certificate.\n\nWHAT'S INSIDE (17 pages)\n• How it works page\n• 100 chart color-in tracker\n• 100 kindness cards (10 per page, easy for ages 4–9)\n• 10 blank cards to add your own\n• \"We Are 100 Days Kind!\" class goal poster\n• My Favorite Kind Act (draw & write)\n• 100 Days of Kindness certificate\n\nPERFECT FOR\n• Kindergarten to 3rd grade classrooms counting to the 100th Day of School\n• Homeschool families and parents who want a simple daily kindness habit\n• A 100-day family challenge any time of the year\n\nPAIR IT WITH our Valentine Kindness Cupid Kit and Kindness Snowman Kit.\n\nHOW IT WORKS\nINSTANT DIGITAL DOWNLOAD. No physical item will be shipped. You receive 2 PDF files: US Letter and A4. Print at home or at school.\n\nPLEASE NOTE\nFor personal and single-classroom use. Please do not resell or share the files.\n\nEvery page was selected, checked and approved by the shop owner. Designed by our small shop, AureliaVenn, with the help of AI tools."
+  },
+  "files": [
+    "100-days-of-kindness.pdf",
+    "100-days-of-kindness-A4.pdf"
+  ],
+  "images": [
+    "kepek/01-cover-square.jpg",
+    "kepek/02-inside.jpg",
+    "kepek/03-kids.jpg",
+    "kepek/04-detail.jpg",
+    "kepek/05-how-it-works.jpg"
+  ],
+  "kepszoveg": {
+    "cim1": "100 Days of Kindness",
+    "cim2": "17 pages · 100 kindness cards",
+    "al2": "100 chart tracker · cards · class poster · certificate",
+    "cim3": "Made for little helpers",
+    "al3": "Color a number for every kind act",
+    "gyerekoldalak": [
+      2,
+      16
+    ],
+    "racs": [
+      2,
+      3,
+      9,
+      13,
+      14,
+      16
+    ]
+  }
+}

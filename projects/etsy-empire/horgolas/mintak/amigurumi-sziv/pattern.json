@@ -1,0 +1,273 @@
+{
+ "langs": [
+  "en",
+  "de",
+  "hu"
+ ],
+ "statusz": "tesztre_var",
+ "slug": "amigurumi-sziv",
+ "name_hu": "Amigurumi szív – horgolásminta",
+ "name_en": "Amigurumi Heart – Crochet Pattern",
+ "name_de": "Amigurumi-Herz – Häkelanleitung",
+ "tagline_hu": "Két kis dombból összekötött, tömött szív Valentin-napra. Kulcstartónak is. Kb. 1 óra.",
+ "tagline_en": "A plump stuffed heart made from two joined lobes. Perfect for Valentine's Day or as a keychain. About 1 hour.",
+ "tagline_de": "Ein prall gefülltes Herz aus zwei verbundenen Bögen. Für den Valentinstag oder als Schlüsselanhänger. Ca. 1 Stunde.",
+ "level_hu": "3/6 – Könnyű–közepes",
+ "level_en": "3/6 – Easy–intermediate",
+ "level_de": "3/6 – Leicht bis mittel",
+ "size_hu": "kb. 6 × 6 cm (vékony fonallal és 2,5 mm-es tűvel kb. 4 cm, kulcstartónak)",
+ "size_en": "approx. 6 × 6 cm (2.4 in); about 4 cm (1.6 in) with fingering yarn and a 2.5 mm hook for a keychain",
+ "size_de": "ca. 6 × 6 cm; mit dünnem Garn und Nadel 2,5 mm ca. 4 cm (Schlüsselanhänger)",
+ "hook": "3,5 mm",
+ "gauge_hu": "Horgolj szorosan, hogy ne látsszon át a tömés. A pontos méret nem fontos.",
+ "gauge_en": "Work tightly so the stuffing doesn't show. Exact size is not critical.",
+ "gauge_de": "Fest häkeln, damit die Füllung nicht durchscheint. Die genaue Größe ist nicht entscheidend.",
+ "materials": [
+  {
+   "text_hu": "Közepes vastagságú pamut- vagy akrilfonal pirosban vagy rózsaszínben, kb. 15 g",
+   "text_en": "Worsted cotton or acrylic yarn in red or pink, about 15 g",
+   "text_de": "Mittelstarkes Baumwoll- oder Acrylgarn in Rot oder Rosa, ca. 15 g"
+  },
+  {
+   "text_hu": "3,5 mm horgolótű, szemjelölő, tömőanyag (kb. 8 g), varrótű",
+   "text_en": "3.5 mm hook, stitch marker, fibrefill (about 8 g), tapestry needle",
+   "text_de": "Häkelnadel 3,5 mm, Maschenmarkierer, Füllwatte (ca. 8 g), Wollnadel"
+  },
+  {
+   "text_hu": "Kulcstartóhoz: kulcskarika és vékony fonal (2,5 mm-es tű)",
+   "text_en": "For a keychain: a key ring and fingering yarn (2.5 mm hook)",
+   "text_de": "Für den Schlüsselanhänger: Schlüsselring und dünnes Garn (Nadel 2,5 mm)"
+  }
+ ],
+ "abbr": [
+  "sc",
+  "inc",
+  "sc2tog",
+  "MR",
+  "st"
+ ],
+ "notes": [
+  {
+   "text_hu": "Csigavonalban (spirálban) horgolunk, a köröket nem zárjuk. Jelöld a kör elejét szemjelölővel.",
+   "text_en": "Worked in a continuous spiral; do not join rounds. Use a stitch marker for the first stitch.",
+   "text_de": "In Spiralrunden häkeln, Runden nicht schließen. Den Rundenanfang mit einem Markierer kennzeichnen."
+  },
+  {
+   "text_hu": "Két dombot készítesz (1–6. kör), ezeket a 7. körben kötöd össze, és onnan lefelé fogyasztva horgolod a szív alját.",
+   "text_en": "You make two lobes (Rounds 1–6), join them in Round 7, then decrease down to the tip of the heart.",
+   "text_de": "Du häkelst zwei Bögen (Runden 1–6), verbindest sie in Runde 7 und nimmst dann bis zur Herzspitze ab."
+  }
+ ],
+ "sections": [
+  {
+   "title_hu": "Domb (2 db)",
+   "title_en": "Lobe (make 2)",
+   "title_de": "Bogen (2 Stück)",
+   "rows": [
+    {
+     "label_hu": "1. kör",
+     "label_en": "Round 1",
+     "label_de": "Runde 1",
+     "hu": "Varázsgyűrű, 1 lsz, 6 rp a gyűrűbe. Húzd össze.",
+     "en": "Magic ring, ch 1, 6 sc into the ring. Pull tight.",
+     "de": "Fadenring, 1 Lm, 6 fM in den Ring. Festziehen.",
+     "count": 6
+    },
+    {
+     "label_hu": "2. kör",
+     "label_en": "Round 2",
+     "label_de": "Runde 2",
+     "hu": "Minden szembe szaporítás.",
+     "en": "Inc in each st around.",
+     "de": "2 fM in jede Masche.",
+     "count": 12,
+     "prev": 6,
+     "change": 6
+    },
+    {
+     "label_hu": "3. kör",
+     "label_en": "Round 3",
+     "label_de": "Runde 3",
+     "hu": "*1 rp, 1 szap.* Ismételd 6-szor.",
+     "en": "*Sc in the next st, inc in the next st.* Repeat 6 times.",
+     "de": "*1 fM in die nächste M, 2 fM in die nächste M.* 6-mal wiederholen.",
+     "count": 18,
+     "prev": 12,
+     "change": 6
+    },
+    {
+     "label_hu": "4–6. kör",
+     "label_en": "Rounds 4–6",
+     "label_de": "Runden 4–6",
+     "hu": "Minden szembe 1 rp (3 kör). Az 1. dombnál vágd el a fonalat 15 cm-es véggel, a 2. dombnál NE vágd el.",
+     "en": "Sc in each st around (3 rounds). Lobe 1: fasten off, leaving a 15 cm (6 in) tail. Lobe 2: do NOT fasten off.",
+     "de": "1 fM in jede Masche (3 Runden). Bogen 1: Faden mit 15 cm Ende abschneiden. Bogen 2: Faden NICHT abschneiden.",
+     "count": 18,
+     "prev": 18,
+     "change": 0
+    }
+   ]
+  },
+  {
+   "title_hu": "Összekötés és test",
+   "title_en": "Join and body",
+   "title_de": "Verbinden und Körper",
+   "rows": [
+    {
+     "label_hu": "7. kör (összekötés)",
+     "label_en": "Round 7 (joining)",
+     "label_de": "Runde 7 (Verbinden)",
+     "hu": "Tedd egymás mellé a két dombot. A 2. domb fonalával horgolj 1 rp-t az 1. domb bármelyik szemébe (ez köti össze őket), majd 1 rp az 1. domb következő 17 szemébe. Térj át a 2. dombra: 1 rp mind a 18 szemébe.",
+     "en": "Place the lobes side by side. With the yarn from Lobe 2, work 1 sc into any st of Lobe 1 (this joins them), then sc in the next 17 sts of Lobe 1. Continue onto Lobe 2: sc in all 18 sts.",
+     "de": "Beide Bögen nebeneinanderlegen. Mit dem Faden von Bogen 2 1 fM in eine beliebige M von Bogen 1 häkeln (das verbindet sie), dann 1 fM in die nächsten 17 M von Bogen 1. Weiter auf Bogen 2: 1 fM in alle 18 M.",
+     "count": 36
+    },
+    {
+     "label_hu": "8. kör",
+     "label_en": "Round 8",
+     "label_de": "Runde 8",
+     "hu": "Minden szembe 1 rp.",
+     "en": "Sc in each st around.",
+     "de": "1 fM in jede Masche.",
+     "count": 36,
+     "prev": 36,
+     "change": 0
+    },
+    {
+     "label_hu": "9. kör",
+     "label_en": "Round 9",
+     "label_de": "Runde 9",
+     "hu": "*4 rp, 1 fogy.* Ismételd 6-szor.",
+     "en": "*Sc in the next 4 sts, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 4 M, 2 fM zus abm.* 6-mal wiederholen.",
+     "count": 30,
+     "prev": 36,
+     "change": -6
+    },
+    {
+     "label_hu": "10. kör",
+     "label_en": "Round 10",
+     "label_de": "Runde 10",
+     "hu": "Minden szembe 1 rp.",
+     "en": "Sc in each st around.",
+     "de": "1 fM in jede Masche.",
+     "count": 30,
+     "prev": 30,
+     "change": 0
+    },
+    {
+     "label_hu": "11. kör",
+     "label_en": "Round 11",
+     "label_de": "Runde 11",
+     "hu": "*3 rp, 1 fogy.* Ismételd 6-szor.",
+     "en": "*Sc in the next 3 sts, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 3 M, 2 fM zus abm.* 6-mal wiederholen.",
+     "count": 24,
+     "prev": 30,
+     "change": -6
+    },
+    {
+     "label_hu": "12. kör",
+     "label_en": "Round 12",
+     "label_de": "Runde 12",
+     "hu": "Minden szembe 1 rp. Varrd össze a két domb közti kis rést az 1. domb fonalvégével, és kezdd tömni.",
+     "en": "Sc in each st around. Sew the small gap between the lobes closed with the Lobe 1 tail, then start stuffing.",
+     "de": "1 fM in jede Masche. Die kleine Lücke zwischen den Bögen mit dem Fadenende von Bogen 1 zunähen und mit dem Füllen beginnen.",
+     "count": 24,
+     "prev": 24,
+     "change": 0
+    },
+    {
+     "label_hu": "13. kör",
+     "label_en": "Round 13",
+     "label_de": "Runde 13",
+     "hu": "*2 rp, 1 fogy.* Ismételd 6-szor.",
+     "en": "*Sc in the next 2 sts, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 2 M, 2 fM zus abm.* 6-mal wiederholen.",
+     "count": 18,
+     "prev": 24,
+     "change": -6
+    },
+    {
+     "label_hu": "14. kör",
+     "label_en": "Round 14",
+     "label_de": "Runde 14",
+     "hu": "*1 rp, 1 fogy.* Ismételd 6-szor.",
+     "en": "*Sc in the next 1 st, sc2tog.* Repeat 6 times.",
+     "de": "*1 fM in die nächsten 1 M, 2 fM zus abm.* 6-mal wiederholen.",
+     "count": 12,
+     "prev": 18,
+     "change": -6
+    },
+    {
+     "label_hu": "15. kör",
+     "label_en": "Round 15",
+     "label_de": "Runde 15",
+     "hu": "Tömd ki szorosan. Minden második szemet fogyaszd: 6-szor fogy.",
+     "en": "Stuff firmly. Sc2tog around.",
+     "de": "Fest füllen. Je 2 fM zus abm, rundherum.",
+     "count": 6,
+     "prev": 12,
+     "change": -6
+    }
+   ]
+  }
+ ],
+ "finishing": [
+  {
+   "text_hu": "Fűzd át a fonalat a maradék 6 szem elülső szálán, húzd össze, és dolgozd el. A szív alja puha, kerekded csúcs lesz: tömés közben ujjal formáld hegyesebbre.",
+   "text_en": "Thread the tail through the front loops of the last 6 sts, pull tight and weave in. The bottom forms a soft, rounded point: pinch it into shape while stuffing.",
+   "text_de": "Den Faden durch die vorderen Maschenglieder der letzten 6 M ziehen, festziehen und vernähen. Die Spitze wird weich und leicht rund: beim Füllen mit den Fingern formen."
+  },
+  {
+   "text_hu": "Kulcstartó: a két domb közötti mélyedésbe húzz be fonalat, horgolj 10 lsz-t, és rögzítsd ugyanoda, majd fűzd rá a kulcskarikát. 3 év alattiaknak kulcskarika nélkül, minden szálat biztonságosan elvarrva.",
+   "text_en": "Keychain: at the dip between the lobes, join yarn, ch 10 and attach back in the same spot; add the key ring. For under 3s, skip the key ring and sew everything securely.",
+   "text_de": "Schlüsselanhänger: In der Mulde zwischen den Bögen Faden anschlingen, 10 Lm häkeln und an derselben Stelle befestigen; Schlüsselring einhängen. Für Kinder unter 3 Jahren ohne Ring und alles sicher vernähen."
+  }
+ ],
+ "figures": [
+  {
+   "fn": "shape",
+   "args": {
+    "kind": "heart3d",
+    "w": {
+     "hu": "≈ 6 cm",
+     "en": "≈ 6 cm (2.4 in)",
+     "de": "≈ 6 cm"
+    },
+    "h": {
+     "hu": "≈ 6 cm",
+     "en": "≈ 6 cm",
+     "de": "≈ 6 cm"
+    },
+    "lobe": {
+     "hu": "18 szem",
+     "en": "18 sts",
+     "de": "18 M"
+    }
+   },
+   "cap_hu": "Kész forma: két domb, 7. kör = 36 szem",
+   "cap_en": "Finished shape: two lobes, Round 7 = 36 sts",
+   "cap_de": "Fertige Form: zwei Bögen, Runde 7 = 36 M"
+  },
+  {
+   "fn": "circle_chart",
+   "args": {
+    "counts": [
+     6,
+     12,
+     18
+    ]
+   },
+   "cap_hu": "Egy domb 1–3. köre felülről nézve. A 4–6. kör szaporítás nélkül.",
+   "cap_en": "Rounds 1–3 of one lobe seen from above. Rounds 4–6 have no increases.",
+   "cap_de": "Runden 1–3 eines Bogens von oben. Runden 4–6 ohne Zunahmen."
+  }
+ ],
+ "legend": [
+  "sc",
+  "inc",
+  "dec",
+  "mr"
+ ]
+}
