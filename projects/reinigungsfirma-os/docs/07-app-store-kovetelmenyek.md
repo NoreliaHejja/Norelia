@@ -165,3 +165,8 @@ Készült: 2026-12-14 · Forrás: WebSearch (hivatalos Apple/Google oldalak + sz
 - Az Apple szervezeti fiókhoz ugyanez a Knowtech D-U-N-S szám kell.
 
 **Support e-mail:** info@reinigung-kalkulieren.de (ugyanaz, mint a landingen). ⚠ A domain még nincs megvéve; a beküldés előtt működnie kell.
+
+**Frissítés 2026-12-16 (az élő oldal ellenőrzése után):**
+- A reinigung-kalkulieren.de él. Az Impressum az **EV**-re szól: Pócz-Héjja Nóra Aurélia, Farkastó u. 82., Tatabánya, nyilvántartási szám 57628169, HU59581086.
+- A Play-fiók D-U-N-S száma (987872741) ugyanerre a névre és címre szól. Tehát nagy valószínűséggel **az EV D-U-N-S száma**, és a Play-fiók már ma is az EV szervezeti fiókja. Ellenőrizni kell a D&B-ben vagy az Apple D-U-N-S Lookupban.
+- Az app adatvédelmi URL-je kerülhet a meglévő oldalra: `/datenschutz/#app`, vagy egy külön `/app/datenschutz/` oldalra. A felelős fél ugyanaz legyen, mint az app kiadója.
