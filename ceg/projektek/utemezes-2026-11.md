@@ -64,3 +64,8 @@ Napi rács (Budapest): 01:30 pin · 05:00 IG+FB+pin · 07:30 REEL (IG+FB+TikTok)
 - 2026-12-02 este · Névre szóló rendelések: orders.py nem futott – a konténer-újraindulással elveszett az Etsy-konfig (~/.config/etsy) → Etsy-kapcsolat helyreállítása kell.
 - 2026-12-04 · Emily TikTok: 18:30 Elf Kindness Bundle (#453108116), 21:30 Santa's Nice List (#453108395), IG/FB Reel kereszt; pin kihagyva (12:30 foglalt). 0 kredit. Megjegyzés: TikTok 30 nap alatt 0 megtekintés/0 követő – Nóra ellenőrzi a fiókállapotot.
 - 2026-12-03 este · Névre szóló rendelések: nem futott (Etsy-konfig hiányzik).
+
+## 2026-12-16 – Emily Pinterest (dec15.md pin-tábla)
+- Képek: projects/etsy-empire/bolt/pinek/2026-12-15/ (d15–d21), Higgsfield-tárhely.
+- Ütemezve: dec 16 12:30 Cupid Kit pin (Metricool id 470950353).
+- Kimaradt: dec 15 (lejárt időpont). Függőben: dec 17–21 (jóváhagyás újraindulás miatt nem futott le).
