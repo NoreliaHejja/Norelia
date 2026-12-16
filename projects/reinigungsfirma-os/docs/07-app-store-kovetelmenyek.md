@@ -145,3 +145,28 @@ Készült: 2026-12-14 · Forrás: WebSearch (hivatalos Apple/Google oldalak + sz
 - **Teendő:**
   - A Knowtech TEÁOR-jai között legyen 5829 (Egyéb szoftverkiadás) vagy 6201. Ha nincs, a könyvelő online felveszi.
   - Az app Impressuma és adatvédelmi nyilatkozata a Knowtech-re szól (külön az apphoz; a weboldal és a Digistore marad az EV-n).
+
+## 8. Frissítés 2026-12-16
+**Google Play „Product Requirements” (bejelentés: 2026.12.09, határidő: 2027.02.15).** Nóra képernyőképei alapján.
+- Memória: a P90 memória- és bitmaphasználat a megadott küszöb alatt legyen. Ellenőrzés: Android vitals.
+- DEX: a >10 MB DEX-kódú appoknál min. 25% optimalizálás kell (R8).
+- Nálunk: a Capacitor-app DEX-mérete jóval 10 MB alatt lesz, ezért a szabály nem vonatkozik ránk. Az R8 (`minifyEnabled true`) mégis bekapcsolva kerül a buildbe.
+- Sanktion: 2027.02.15-től gyengébb láthatóság, frissítési korlát, szüneteltetett telepítés.
+
+**D-U-N-S ellenőrzés (Play Console, Nóra adatai):**
+- A fiókhoz kötött D-U-N-S: **987872741**. A szervezet neve **„Pócz-Héjja Nóra Aurélia”**, a cím Farkastó u. 82., Tatabánya.
+- Ez **nem a Knowtech Hungary Kft.**: a cégnév helyén Nóra neve áll.
+- A D&B-ben van külön Knowtech Hungary Kft. profil, a kapcsolattartó ott Pócz János.
+- Következmény: a mostani fiókkal az app kiadója Nóra (EV/magánszemély) lenne, nem a Knowtech.
+- Javítás:
+  1. Lekérni a Knowtech saját D-U-N-S számát (Apple D-U-N-S Lookup, ingyenes).
+  2. Ezzel **új Google payments profilt** nyitni a Knowtech adataival, majd hozzákapcsolni a fejlesztői fiókhoz.
+  - A D-U-N-S szám egy meglévő payments profilban nem módosítható.
+- Az Apple szervezeti fiókhoz ugyanez a Knowtech D-U-N-S szám kell.
+
+**Support e-mail:** info@reinigung-kalkulieren.de (ugyanaz, mint a landingen). ⚠ A domain még nincs megvéve; a beküldés előtt működnie kell.
+
+**Frissítés 2026-12-16 (az élő oldal ellenőrzése után):**
+- A reinigung-kalkulieren.de él. Az Impressum az **EV**-re szól: Pócz-Héjja Nóra Aurélia, Farkastó u. 82., Tatabánya, nyilvántartási szám 57628169, HU59581086.
+- A Play-fiók D-U-N-S száma (987872741) ugyanerre a névre és címre szól. Tehát nagy valószínűséggel **az EV D-U-N-S száma**, és a Play-fiók már ma is az EV szervezeti fiókja. Ellenőrizni kell a D&B-ben vagy az Apple D-U-N-S Lookupban.
+- Az app adatvédelmi URL-je kerülhet a meglévő oldalra: `/datenschutz/#app`, vagy egy külön `/app/datenschutz/` oldalra. A felelős fél ugyanaz legyen, mint az app kiadója.

@@ -1,0 +1,12 @@
+# Chart – Reinigungs-Kalkulator (app/)
+- Platforms: iOS + Android (Capacitor WebView), iPhone only (no iPad in v1). Light theme only (brand decision, Nóra 2026-11-17).
+- Stack: Vite + TypeScript, vanilla DOM, no framework. Source: app/src.
+- Top tasks: 1) Stundensatz berechnen, 2) Objekt anlegen und Monatspreis ablesen, 3) Angebot (PDF) teilen.
+- Users: Inhaber kleiner Reinigungsfirmen in DACH, German (Sie-form), often on site, one hand.
+- Brand: petrol #0F4C5C, hab #9FE3D1, papier #F5F7F7, tinte #0C1B2A; Schibsted Grotesk + JetBrains Mono; result as receipt ("Bon").
+- Accepted exceptions:
+  - tracked-caps-label on .bon-titel: brand receipt header, same as landing page.
+  - glow-shadow on .bon: subtle petrol shadow (8% alpha), receipt lift; brand.
+  - focus-removed on .eingabe input: ring is drawn on the parent via :focus-within (verified with keyboard 2026-12-16).
+- Off limits: calc.ts numbers must equal the Excel kit (tests).
+- Visits: on
