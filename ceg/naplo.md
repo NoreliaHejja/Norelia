@@ -304,3 +304,4 @@
 - 2026-12-14 · Etsy-munkamenet · Központ 'etsy' sor kiegészítve: 3 táblázat-piszkozat élesítésre vár, dec. 10-i kiértékelés döntésre vár, Ads-leállítás, token. · 0 Ft
 - 2026-12-15 · App-munkamenet · App v0.1 kész (projects/reinigungsfirma-os/app): Rechner, Objekte, Angebote-áttekintés, Einstellungen, jogi szövegek; számítás = Excel-Kit (teszt: 29,75 €/h, 1 046,71 €/hó). Mobil E2E: 0 hiba. Következő: PDF + IAP (v0.2). · 0 Ft
 - 2026-12-16 · App-munkamenet · App Impressum kitöltve a Knowtech adataival (Nóra adta). Hiányzik: support e-mail; a HU24296476 közösségi adószám érvényességét ellenőrizni. · 0 Ft
+- 2026-12-16 · App-munkamenet · Play Console D-U-N-S 987872741 Nóra nevére szól, nem a Knowtech-re → a Knowtech-kiadáshoz új payments profil kell a Knowtech D-U-N-S-ével. Google Product Requirements (2027.02.15) felvéve, ránk nem kritikus. App support e-mail: info@reinigung-kalkulieren.de. · 0 Ft
