@@ -1,13 +1,14 @@
-// Texte in der App. Platzhalter in [eckigen Klammern] vor der Store-Einreichung ausfüllen (Knowtech-Daten).
+// Texte in der App. Offene Platzhalter in [eckigen Klammern] vor der Store-Einreichung ausfüllen.
 export const RECHTLICHES = {
   impressum: [
     "# Impressum",
     "Angaben gemäß § 5 DDG",
-    "Knowtech Hungary Kft.",
-    "[Straße, Hausnummer], [PLZ] [Ort], Ungarn",
-    "Vertreten durch die Geschäftsführerin: [Name]",
-    "Handelsregister: Cégjegyzékszám [Nummer], [Registergericht]",
-    "USt-IdNr.: [HU…]",
+    "Knowtech Hungary Korlátolt Felelősségű Társaság (Knowtech Hungary Kft.)",
+    "Farkastó utca 82, 2800 Tatabánya, Ungarn",
+    "Vertreten durch die Geschäftsführerin: Nóra Aurélia Pócz-Héjja",
+    "Handelsregister: Cégjegyzékszám 11-09-029522, Tatabányai Törvényszék Cégbírósága (Registergericht Tatabánya)",
+    "Ungarische Steuernummer: 24296476-2-11",
+    "USt-IdNr.: HU24296476",
     "E-Mail: [support@…]",
     "EU-Streitschlichtung: Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
   ],
