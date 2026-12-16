@@ -20,8 +20,16 @@ let offenesObjekt: string | null = null;
 const main = h("main", { id: "inhalt" });
 
 const nav = {
-  oeffneObjekt(id: string | null) { offenesObjekt = id; render(); },
-  tab(t: string) { tab = t as Tab; offenesObjekt = null; render(); },
+  oeffneObjekt(id: string | null) {
+    // Detailansicht als eigener Verlaufseintrag: System-Zurück (Android-Geste, Browser) führt zur Liste.
+    if (id && !offenesObjekt) history.pushState({ objekt: id }, "");
+    else if (!id && offenesObjekt && history.state?.objekt) { history.back(); return; }
+    offenesObjekt = id; render();
+  },
+  tab(t: string) {
+    if (offenesObjekt && history.state?.objekt) history.replaceState(null, "");
+    tab = t as Tab; offenesObjekt = null; render();
+  },
 };
 
 const tabbar = h("nav", { class: "tabbar", "aria-label": "Hauptnavigation" },
@@ -45,6 +53,10 @@ function render() {
     if (aktiv) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
   });
 }
+
+window.addEventListener("popstate", () => {
+  if (offenesObjekt) { offenesObjekt = null; render(); }
+});
 
 document.getElementById("app")!.append(main, tabbar);
 render();

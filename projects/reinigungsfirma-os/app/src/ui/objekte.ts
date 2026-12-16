@@ -95,7 +95,10 @@ export function objektDetail(id: string, nav: Nav): HTMLElement {
       return h("div", { class: "bereich" },
         h("div", { class: "bereich-kopf" },
           textFeld({ label: "Bereich", wert: b.name, onChange: (v) => set((y) => (y.bereiche[i].name = v)) }),
-          h("button", { class: "icon-knopf", "aria-label": "Bereich löschen", onclick: () => set((y) => y.bereiche.splice(i, 1), true) }, "×"),
+          h("button", { class: "icon-knopf", "aria-label": "Bereich löschen", onclick: () => {
+            if (b.flaeche > 0 && !confirm(`Bereich „${b.name || "ohne Namen"}“ löschen?`)) return;
+            set((y) => y.bereiche.splice(i, 1), true);
+          } }, "×"),
         ),
         h("div", { class: "feld" }, h("label", {}, "Raumart"), h("div", { class: "eingabe" }, sel)),
         h("div", { class: "reihe3" },

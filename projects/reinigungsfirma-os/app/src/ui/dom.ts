@@ -25,19 +25,23 @@ export function zahlFeld(opts: {
   const anzeige = opts.pct ? +(opts.wert * 100).toFixed(2) : opts.wert;
   const input = h("input", {
     id, type: "text", inputmode: "decimal", value: String(anzeige).replace(".", ","),
-    autocomplete: "off", "aria-describedby": opts.hinweis ? id + "h" : undefined,
+    autocomplete: "off", "aria-describedby": (opts.hinweis ? id + "h " : "") + id + "e",
   });
+  const fehler = h("p", { class: "fehler", id: id + "e", role: "alert" });
   input.addEventListener("input", () => {
-    const v = parseFloat(input.value.replace(/\s/g, "").replace(",", "."));
+    const roh = input.value.replace(/\s/g, "").replace(/\.(?=\d{3}(\D|$))/g, "").replace(",", ".");
+    const v = roh === "" ? 0 : Number(roh);
     const ok = Number.isFinite(v) && v >= 0;
-    input.toggleAttribute("aria-invalid", !ok && input.value !== "");
-    opts.onChange(ok ? (opts.pct ? v / 100 : v) : 0);
+    input.toggleAttribute("aria-invalid", !ok);
+    fehler.textContent = ok ? "" : "Bitte eine Zahl eingeben, z. B. 12,50. Es wird mit dem letzten gültigen Wert gerechnet.";
+    if (ok) opts.onChange(opts.pct ? v / 100 : v);
   });
   input.addEventListener("focus", () => input.select());
   return h("div", { class: "feld" },
     h("label", { for: id }, opts.label),
     h("div", { class: "eingabe" }, input, opts.einheit || opts.pct ? h("span", { class: "einheit" }, opts.pct ? "%" : opts.einheit!) : null),
     opts.hinweis ? h("p", { class: "hinweis", id: id + "h" }, opts.hinweis) : null,
+    fehler,
   );
 }
 
