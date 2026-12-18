@@ -69,3 +69,4 @@ Napi rács (Budapest): 01:30 pin · 05:00 IG+FB+pin · 07:30 REEL (IG+FB+TikTok)
 - Képek: projects/etsy-empire/bolt/pinek/2026-12-15/ (d15–d21), Higgsfield-tárhely.
 - Ütemezve: dec 16 12:30 Cupid Kit pin (Metricool id 470950353).
 - Kimaradt: dec 15 (lejárt időpont). Függőben: dec 17–21 (jóváhagyás újraindulás miatt nem futott le).
+- 2026-12-18 · Pótlás (Nóra jóváhagyta): dec 18 20:30 Classroom (#474897824), dec 19 Crochet heart (#474897903), dec 20 Kindness (#474897972), dec 21 Planner (#474898033), mind 12:30 kivéve dec 18. Dec 17 planner-pin kimaradt.
